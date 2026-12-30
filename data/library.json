@@ -5809,6 +5809,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/mechanical-watch/",
+"note":"Move each spring and gear yourself, and see how a watch keeps time.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":4298,
@@ -5824,6 +5825,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/moon/",
+"note":"Interactive drawings show why the Moon changes its shape in the sky.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":3128,
@@ -5839,6 +5841,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/sound/",
+"note":"Hear and move sound waves, and learn why instruments sound different.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":3053,
@@ -5854,6 +5857,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/bicycle/",
+"note":"A bicycle is simple to ride and hard to explain. These drawings explain it.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":3014,
@@ -5869,6 +5873,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/gps/",
+"note":"Your phone finds its place with clocks in space. Build the idea step by step.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":2900,
@@ -5884,6 +5889,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/gears/",
+"note":"Turn the gears on the page, and see why their teeth have that shape.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":2760,
@@ -5899,6 +5905,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/airfoil/",
+"note":"Why does a wing lift an airplane? Change the wing and look at the air.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":2544,
@@ -5914,6 +5921,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/internal-combustion-engine/",
+"note":"Take an engine apart on the page, one part at a time.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":2333,
@@ -5929,6 +5937,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/cameras-and-lenses/",
+"note":"Build a camera from a small hole, then add a lens.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":2132,
@@ -5944,6 +5953,7 @@
 "craft"
 ],
 "url":"https://overreacted.io/goodbye-clean-code/",
+"note":"He made ugly code beautiful. His manager asked him to undo it, and the manager was correct.",
 "site":"overreacted.io",
 "min":6,
 "pts":1678,
@@ -5959,6 +5969,7 @@
 "people"
 ],
 "url":"http://danluu.com/programmer-moneyball/",
+"note":"Companies ignore excellent people because their history does not look fashionable.",
 "site":"danluu.com",
 "min":18,
 "pts":1615,
@@ -5974,6 +5985,7 @@
 "craft"
 ],
 "url":"http://bost.ocks.org/mike/algorithms/",
+"note":"See how a computer sorts, samples, and builds a maze.",
 "site":"bost.ocks.org",
 "min":0,
 "pts":1557,
@@ -5990,6 +6002,7 @@
 "time"
 ],
 "url":"https://jeffhuang.com/productivity_text_file/",
+"note":"One text file replaced all his apps. He shows how he uses it each day.",
 "site":"jeffhuang.com",
 "min":7,
 "pts":1545,
@@ -6005,6 +6018,7 @@
 "time"
 ],
 "url":"https://apenwarr.ca/log/20211201",
+"note":"What do many strange technology trends add up to? A long look at the past and the future.",
 "site":"apenwarr.ca",
 "min":7,
 "pts":1475,
@@ -6020,6 +6034,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/how-to-ship/",
+"note":"To ship is a separate skill from writing code. He explains what large companies call done.",
 "site":"seangoedecke.com",
 "min":10,
 "pts":1425,
@@ -6035,6 +6050,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/llms-reward-expertise/",
+"note":"Language models help experts more than beginners, because experts know what to ask.",
 "site":"seangoedecke.com",
 "min":4,
 "pts":1416,
@@ -6050,6 +6066,7 @@
 "craft"
 ],
 "url":"https://samwho.dev/memory-allocation/",
+"note":"Move the blocks of memory yourself, and see what a program does behind your code.",
 "site":"samwho.dev",
 "min":0,
 "pts":1360,
@@ -6065,6 +6082,7 @@
 "craft"
 ],
 "url":"https://matklad.github.io//2021/02/06/ARCHITECTURE.md.html",
+"note":"One short file can help a new person to understand a large project in minutes.",
 "site":"matklad.github.io",
 "min":3,
 "pts":1349,
@@ -6081,6 +6099,7 @@
 "time"
 ],
 "url":"https://sahillavingia.com/work",
+"note":"He runs a company with no meetings. He explains the good parts and the bad parts.",
 "site":"sahillavingia.com",
 "min":10,
 "pts":1329,
@@ -6096,6 +6115,7 @@
 "craft"
 ],
 "url":"https://jeffhuang.com/designed_to_last/",
+"note":"Web pages die quickly. Seven simple rules can keep yours alive for ten years.",
 "site":"jeffhuang.com",
 "min":10,
 "pts":1321,
@@ -6111,6 +6131,7 @@
 "think"
 ],
 "url":"http://www.ribbonfarm.com/2016/06/29/the-daredevil-camera/",
+"note":"The person who films the daredevil does the same dangerous thing. What else do we not see?",
 "site":"ribbonfarm.com",
 "min":12,
 "pts":1302,
@@ -6126,6 +6147,7 @@
 "craft"
 ],
 "url":"https://blog.jim-nielsen.com/2024/sanding-ui/",
+"note":"Click your own work many times, as a carpenter feels wood for rough spots.",
 "site":"blog.jim-nielsen.com",
 "min":2,
 "pts":1300,
@@ -6141,6 +6163,7 @@
 "craft"
 ],
 "url":"https://danluu.com/web-bloat/",
+"note":"He measures how badly large websites work for people with slow internet.",
 "site":"danluu.com",
 "min":19,
 "pts":1269,
@@ -6156,6 +6179,7 @@
 "focus"
 ],
 "url":"https://blog.samaltman.com/productivity",
+"note":"Select the correct work first. Then sleep, move, and make lists.",
 "site":"blog.samaltman.com",
 "min":9,
 "pts":1264,
@@ -6171,6 +6195,7 @@
 "focus"
 ],
 "url":"https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/",
+"note":"He stopped reading news years ago. He became calmer, and he missed almost nothing.",
 "site":"raptitude.com",
 "min":88,
 "pts":1256,
@@ -6186,6 +6211,7 @@
 "time"
 ],
 "url":"https://jacobian.org/2021/apr/7/embrace-the-grind/",
+"note":"Sometimes the magic trick is only a boring job that other people will not do.",
 "site":"jacobian.org",
 "min":4,
 "pts":1167,
@@ -6201,6 +6227,7 @@
 "hard"
 ],
 "url":"https://jvns.ca/blog/2023/10/06/new-talk--making-hard-things-easy/",
+"note":"Some tools are hard for all people. She shows how to share what you learn about them.",
 "site":"jvns.ca",
 "min":27,
 "pts":1134,
@@ -6216,6 +6243,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/",
+"note":"Start with the simplest system that works. Add parts only when you must.",
 "site":"seangoedecke.com",
 "min":9,
 "pts":1111,
@@ -6231,6 +6259,7 @@
 "craft"
 ],
 "url":"https://blog.pragmaticengineer.com/on-writing-well/",
+"note":"Clear writing helps your ideas to travel when you are not in the room.",
 "site":"blog.pragmaticengineer.com",
 "min":3,
 "pts":1109,
@@ -6247,6 +6276,7 @@
 "lead"
 ],
 "url":"https://jvns.ca/blog/2020/07/14/when-your-coworker-does-great-work-tell-their-manager/",
+"note":"One short message to a manager can change the career of a friend.",
 "site":"jvns.ca",
 "min":6,
 "pts":1074,
@@ -6262,6 +6292,7 @@
 "start"
 ],
 "url":"https://www.joelonsoftware.com/2016/12/09/developers-side-projects/",
+"note":"Who owns the program that you write at home? He explains the law in simple words.",
 "site":"joelonsoftware.com",
 "min":8,
 "pts":1052,
@@ -6277,6 +6308,7 @@
 "think"
 ],
 "url":"https://jsomers.net/i-should-have-loved-biology/",
+"note":"School gave him facts to remember. Nobody told him that biology is full of mysteries.",
 "site":"jsomers.net",
 "min":17,
 "pts":1048,
@@ -6293,6 +6325,7 @@
 "time"
 ],
 "url":"https://training.kalzumeus.com/newsletters/archive/consulting_1",
+"note":"He changed how he described his work, and his price increased many times.",
 "site":"training.kalzumeus.com",
 "min":17,
 "pts":1034,
@@ -6309,6 +6342,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/ambitious.html",
+"note":"The best ideas can frighten you. He lists some that are waiting for a founder.",
 "site":"paulgraham.com",
 "min":17,
 "pts":1032,
@@ -6324,6 +6358,7 @@
 "craft"
 ],
 "url":"https://blog.pragmaticengineer.com/data-structures-and-algorithms-i-actually-used-day-to-day/",
+"note":"He shows where trees, graphs, and queues appeared in his real work at Uber and Skype.",
 "site":"blog.pragmaticengineer.com",
 "min":14,
 "pts":1025,
@@ -6339,6 +6374,7 @@
 "start"
 ],
 "url":"https://patrickcollison.com/pollution",
+"note":"A collection of studies shows that dirty air makes people think less well.",
 "site":"patrickcollison.com",
 "min":4,
 "pts":1020,
@@ -6355,6 +6391,7 @@
 "think"
 ],
 "url":"http://danluu.com/programming-books/",
+"note":"He tells you which programming books are worth your time, and for whom.",
 "site":"danluu.com",
 "min":26,
 "pts":1019,
@@ -6370,6 +6407,7 @@
 "craft"
 ],
 "url":"https://antirez.com/news/145",
+"note":"A short list of the habits that make software worse. It is an angry and sad letter.",
 "site":"antirez.com",
 "min":0,
 "pts":1012,
@@ -6385,6 +6423,7 @@
 "people"
 ],
 "url":"https://stephango.com/ramblings",
+"note":"A channel for small thoughts keeps a remote team close, without more meetings.",
 "site":"stephango.com",
 "min":1,
 "pts":976,
@@ -6400,6 +6439,7 @@
 "think"
 ],
 "url":"https://dynomight.net/thanks/",
+"note":"Thirty strange reasons to be glad. One is that the air does not burn.",
 "site":"dynomight.net",
 "min":7,
 "pts":971,
@@ -6415,6 +6455,7 @@
 "think"
 ],
 "url":"http://slatestarcodex.com/2018/08/29/bullst-jobs-part-1-of-%E2%88%9E/",
+"note":"A doctor asks why so many people have jobs that seem to have no purpose.",
 "site":"slatestarcodex.com",
 "min":0,
 "pts":964,
@@ -6430,6 +6471,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/good-system-design/",
+"note":"Good system design looks boring. He explains which simple parts to use.",
 "site":"seangoedecke.com",
 "min":18,
 "pts":957,
@@ -6445,6 +6487,7 @@
 "think"
 ],
 "url":"http://www.lettersofnote.com/2012/03/i-am-very-real.html",
+"note":"A school burned his novel. Vonnegut wrote to the man who did it.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":943,
@@ -6460,6 +6503,7 @@
 "time"
 ],
 "url":"https://www.raptitude.com/2025/12/maybe-the-default-settings-are-too-high/",
+"note":"He reads a novel very slowly, and it gets better. Try to use less speed.",
 "site":"raptitude.com",
 "min":18,
 "pts":937,
@@ -6475,6 +6519,7 @@
 "craft"
 ],
 "url":"https://tonsky.me/blog/disenchantment/",
+"note":"Computers are faster than ever, and programs are slower. He asks why we accept this.",
 "site":"tonsky.me",
 "min":13,
 "pts":934,
@@ -6491,6 +6536,7 @@
 "courage"
 ],
 "url":"https://danluu.com/ambitious/",
+"note":"New tools let small teams try work that was too large before.",
 "site":"danluu.com",
 "min":32,
 "pts":919,
@@ -6506,6 +6552,7 @@
 "craft"
 ],
 "url":"https://blog.jim-nielsen.com/2023/temporarily-abled/",
+"note":"Each of us will lose an ability for a time. Design for that day.",
 "site":"blog.jim-nielsen.com",
 "min":2,
 "pts":919,
@@ -6521,6 +6568,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/2019/10/03/sql-queries-don-t-start-with-select/",
+"note":"The parts of an SQL query do not run in the sequence that you write them.",
 "site":"jvns.ca",
 "min":5,
 "pts":905,
@@ -6536,6 +6584,7 @@
 "craft"
 ],
 "url":"https://fasterthanli.me/articles/the-http-crash-course-nobody-asked-for",
+"note":"A long and funny lesson that starts with a simple request and goes to the lowest layer.",
 "site":"fasterthanli.me",
 "min":95,
 "pts":902,
@@ -6552,6 +6601,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/newideas.html",
+"note":"When an expert has a crazy idea, do not laugh. It is probably worth a look.",
 "site":"paulgraham.com",
 "min":6,
 "pts":901,
@@ -6567,6 +6617,7 @@
 "think"
 ],
 "url":"https://blog.jim-nielsen.com/2024/you-are-what-you-read/",
+"note":"You forget most of a book, but it still changes how you think.",
 "site":"blog.jim-nielsen.com",
 "min":1,
 "pts":887,
@@ -6582,6 +6633,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/curves-and-surfaces/",
+"note":"Move points on the page, and see how computers draw smooth shapes.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":876,
@@ -6597,6 +6649,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/2022/03/08/tiny-programs/",
+"note":"A program can be for one person. She shows some small ones that made her happy.",
 "site":"jvns.ca",
 "min":5,
 "pts":873,
@@ -6612,6 +6665,7 @@
 "think"
 ],
 "url":"https://www.experimental-history.com/p/i-like-em-thick",
+"note":"He thanks his English teachers, many years late, for the hard books.",
 "site":"experimental-history.com",
 "min":16,
 "pts":873,
@@ -6627,6 +6681,7 @@
 "craft"
 ],
 "url":"https://tonsky.me/blog/every-frame-perfect/",
+"note":"A small wrong movement on a screen makes people trust a product less.",
 "site":"tonsky.me",
 "min":3,
 "pts":869,
@@ -6642,6 +6697,7 @@
 "craft"
 ],
 "url":"https://sive.rs/1s",
+"note":"Put each sentence on its own line when you write. You will see the weak ones.",
 "site":"sive.rs",
 "min":0,
 "pts":849,
@@ -6657,6 +6713,7 @@
 "hard"
 ],
 "url":"https://danluu.com/nothing-works/",
+"note":"Why do bad products stay in the market? The usual answer is wrong.",
 "site":"danluu.com",
 "min":39,
 "pts":848,
@@ -6672,6 +6729,7 @@
 "think"
 ],
 "url":"https://dynomight.net/plans/",
+"note":"Some plans fail as soon as you say them aloud.",
 "site":"dynomight.net",
 "min":8,
 "pts":846,
@@ -6688,6 +6746,7 @@
 "time"
 ],
 "url":"http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/",
+"note":"Pictures of the future show glass screens. He asks us to remember our hands.",
 "site":"worrydream.com",
 "min":7,
 "pts":830,
@@ -6704,6 +6763,7 @@
 "time"
 ],
 "url":"https://training.kalzumeus.com/newsletters/archive/do-not-end-the-week-with-nothing",
+"note":"Make something each week that you can own and show.",
 "site":"training.kalzumeus.com",
 "min":17,
 "pts":824,
@@ -6719,6 +6779,7 @@
 "craft"
 ],
 "url":"https://martinfowler.com/bliki/MonolithFirst.html",
+"note":"Start with one program. Divide it only when you understand it well.",
 "site":"martinfowler.com",
 "min":5,
 "pts":820,
@@ -6734,6 +6795,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/large-established-codebases/",
+"note":"In old and large code, consistency is more important than beauty.",
 "site":"seangoedecke.com",
 "min":7,
 "pts":811,
@@ -6749,6 +6811,7 @@
 "craft"
 ],
 "url":"https://martinfowler.com/architecture/",
+"note":"What is software architecture? A leading writer collects the best answers here.",
 "site":"martinfowler.com",
 "min":12,
 "pts":803,
@@ -6764,6 +6827,7 @@
 "think"
 ],
 "url":"https://dynomight.net/teaching/",
+"note":"He hated some habits of his teachers. Then he became a teacher.",
 "site":"dynomight.net",
 "min":10,
 "pts":801,
@@ -6780,6 +6844,7 @@
 "money"
 ],
 "url":"https://training.kalzumeus.com/newsletters/archive/investing-for-geeks?__s=esaiz3kazigwidftsigk",
+"note":"A short guide to saving and investing for people who like systems.",
 "site":"training.kalzumeus.com",
 "min":10,
 "pts":797,
@@ -6795,6 +6860,7 @@
 "craft"
 ],
 "url":"https://blog.jim-nielsen.com/2022/what-work-looks-like/",
+"note":"Working alone in silence can also be teamwork.",
 "site":"blog.jim-nielsen.com",
 "min":2,
 "pts":788,
@@ -6811,6 +6877,7 @@
 "focus"
 ],
 "url":"http://antirez.com/news/112",
+"note":"The creator of Redis lists what makes some programmers much faster.",
 "site":"antirez.com",
 "min":7,
 "pts":782,
@@ -6827,6 +6894,7 @@
 "money"
 ],
 "url":"http://paulgraham.com/richnow.html",
+"note":"In 1982, most rich people inherited their money. He shows what changed.",
 "site":"paulgraham.com",
 "min":11,
 "pts":779,
@@ -6842,6 +6910,7 @@
 "craft"
 ],
 "url":"https://danluu.com/people-matter/",
+"note":"Averages hide how much one person can change a company.",
 "site":"danluu.com",
 "min":17,
 "pts":774,
@@ -6858,6 +6927,7 @@
 "people"
 ],
 "url":"https://aeon.co/ideas/what-i-learned-as-a-hired-consultant-for-autodidact-physicists",
+"note":"A physicist answers calls from people with wild theories, and she learns from them.",
 "site":"aeon.co",
 "min":7,
 "pts":765,
@@ -6873,6 +6943,7 @@
 "courage"
 ],
 "url":"https://www.experimental-history.com/p/face-it-youre-a-crazy-person",
+"note":"Before you want a job, ask what the person does all day.",
 "site":"experimental-history.com",
 "min":15,
 "pts":760,
@@ -6888,6 +6959,7 @@
 "start"
 ],
 "url":"https://apenwarr.ca/log/20211229",
+"note":"Free software is a gift. It does not come with a promise to help you.",
 "site":"apenwarr.ca",
 "min":12,
 "pts":756,
@@ -6903,6 +6975,7 @@
 "think"
 ],
 "url":"https://overreacted.io/things-i-dont-know-as-of-2018/",
+"note":"A famous programmer lists the things that he does not know.",
 "site":"overreacted.io",
 "min":5,
 "pts":753,
@@ -6918,6 +6991,7 @@
 "craft"
 ],
 "url":"https://danluu.com/keyboard-latency/",
+"note":"He measures how slow keyboards are. Some are slower than a message across the country.",
 "site":"danluu.com",
 "min":17,
 "pts":747,
@@ -6933,6 +7007,7 @@
 "start"
 ],
 "url":"https://paulgraham.com/earn.html",
+"note":"He spoke at Oxford about how a person can earn a billion dollars honestly.",
 "site":"paulgraham.com",
 "min":10,
 "pts":739,
@@ -6949,6 +7024,7 @@
 "focus"
 ],
 "url":"https://sive.rs/plaintext",
+"note":"Your words can last fifty years if you keep them in the simplest format.",
 "site":"sive.rs",
 "min":0,
 "pts":739,
@@ -6964,6 +7040,7 @@
 "focus"
 ],
 "url":"https://www.calnewport.com/blog/2022/05/16/taking-a-break-from-social-media-makes-you-happier-and-less-anxious/",
+"note":"A careful study asked people to stop. He explains what happened.",
 "site":"calnewport.com",
 "min":10,
 "pts":734,
@@ -6979,6 +7056,7 @@
 "craft"
 ],
 "url":"http://danluu.com/hn-comments/",
+"note":"Between the bad comments, he finds some of the best technical writing on the web.",
 "site":"danluu.com",
 "min":78,
 "pts":733,
@@ -6994,6 +7072,7 @@
 "think"
 ],
 "url":"http://worrydream.com/LadderOfAbstraction/",
+"note":"Move between one example and all the examples. This is a method to understand any system.",
 "site":"worrydream.com",
 "min":29,
 "pts":733,
@@ -7010,6 +7089,7 @@
 "people"
 ],
 "url":"http://rachelbythebay.com/w/2021/01/17/woe/",
+"note":"Eight short facts about work that nobody tells you on the first day.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":730,
@@ -7026,6 +7106,7 @@
 "hard"
 ],
 "url":"https://blog.samaltman.com/hard-startups",
+"note":"A hard company can be easier to build, because good people want to join it.",
 "site":"blog.samaltman.com",
 "min":3,
 "pts":728,
@@ -7042,6 +7123,7 @@
 "craft"
 ],
 "url":"http://www.ianbicking.org/blog/2019/03/open-source-doesnt-make-money-by-design.html",
+"note":"He explains why free software and income do not go together by accident.",
 "site":"ianbicking.org",
 "min":16,
 "pts":724,
@@ -7057,6 +7139,7 @@
 "craft"
 ],
 "url":"http://antirez.com/news/129",
+"note":"The creator of Redis tells you what it costs to help strangers each day.",
 "site":"antirez.com",
 "min":7,
 "pts":719,
@@ -7072,6 +7155,7 @@
 "craft"
 ],
 "url":"https://ciechanow.ski/naval-architecture/",
+"note":"Load a ship on the page, and learn why it does not fall over.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":717,
@@ -7087,6 +7171,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/work.html",
+"note":"Find the work that feels easy to you and hard to other people.",
 "site":"paulgraham.com",
 "min":2,
 "pts":712,
@@ -7102,6 +7187,7 @@
 "time"
 ],
 "url":"http://danluu.com/sounds-easy/",
+"note":"A search website looks simple. He lists the work that you cannot see.",
 "site":"danluu.com",
 "min":9,
 "pts":712,
@@ -7117,6 +7203,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/swan.html",
+"note":"Almost all the profit comes from a few companies, and at first they look bad.",
 "site":"paulgraham.com",
 "min":9,
 "pts":703,
@@ -7132,6 +7219,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/before.html",
+"note":"Do not learn how to start a company. Learn to work on something that you love.",
 "site":"paulgraham.com",
 "min":20,
 "pts":703,
@@ -7147,6 +7235,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/earth-and-sun/",
+"note":"See why we have seasons, days, and long shadows.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":701,
@@ -7162,6 +7251,7 @@
 "think"
 ],
 "url":"http://raganwald.com/2018/02/23/forde.html",
+"note":"A clear drawing of the states can make confusing code simple.",
 "site":"raganwald.com",
 "min":20,
 "pts":700,
@@ -7177,6 +7267,7 @@
 "craft"
 ],
 "url":"http://antirez.com/news/86",
+"note":"Redis started as a side project. He explains why such projects matter.",
 "site":"antirez.com",
 "min":3,
 "pts":698,
@@ -7192,6 +7283,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/smart.html",
+"note":"Many smart people do nothing new. What do the others have?",
 "site":"paulgraham.com",
 "min":6,
 "pts":695,
@@ -7207,6 +7299,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/know.html",
+"note":"You forget what you read, but it changes your picture of the world.",
 "site":"paulgraham.com",
 "min":3,
 "pts":686,
@@ -7222,6 +7315,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/todo.html",
+"note":"He takes the regrets of dying people and turns them into five orders.",
 "site":"paulgraham.com",
 "min":0,
 "pts":683,
@@ -7237,6 +7331,7 @@
 "craft"
 ],
 "url":"https://rachelbythebay.com/w/2013/06/05/duck/",
+"note":"A designer adds a silly duck so that the boss has something to remove.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":682,
@@ -7252,6 +7347,7 @@
 "think"
 ],
 "url":"https://aeon.co/essays/what-if-jobs-are-not-the-solution-but-the-problem",
+"note":"What if work does not give us an income or a purpose anymore?",
 "site":"aeon.co",
 "min":14,
 "pts":680,
@@ -7267,6 +7363,7 @@
 "money"
 ],
 "url":"https://danluu.com/startup-options/",
+"note":"Is a share in a startup worth more than a salary? He calculates it.",
 "site":"danluu.com",
 "min":25,
 "pts":679,
@@ -7282,6 +7379,7 @@
 "craft"
 ],
 "url":"https://danluu.com/perf-opt/",
+"note":"He shows that slow programs are a choice now, not a law of nature.",
 "site":"danluu.com",
 "min":20,
 "pts":669,
@@ -7297,6 +7395,7 @@
 "start"
 ],
 "url":"http://paulbuchheit.blogspot.com/2012/12/the-gift.html",
+"note":"He lost his brother. He writes about how to use the days that remain.",
 "site":"paulbuchheit.blogspot.com",
 "min":7,
 "pts":669,
@@ -7312,6 +7411,7 @@
 "lead"
 ],
 "url":"https://apenwarr.ca/log/20190926",
+"note":"A leader of thousands cannot decide everything. This explains what is left to do.",
 "site":"apenwarr.ca",
 "min":10,
 "pts":666,
@@ -7327,6 +7427,7 @@
 "craft"
 ],
 "url":"https://matklad.github.io/2023/11/15/push-ifs-up-and-fors-down.html",
+"note":"Two small rules make many functions easier to read and faster.",
 "site":"matklad.github.io",
 "min":4,
 "pts":662,
@@ -7342,6 +7443,7 @@
 "craft"
 ],
 "url":"https://www.jefftk.com/p/why-i-work-on-ads",
+"note":"He gives an honest answer to a question that friends ask him about his job.",
 "site":"jefftk.com",
 "min":7,
 "pts":657,
@@ -7357,6 +7459,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/2018/09/18/build-impossible-programs/",
+"note":"Try to write the program that you think only a genius can write.",
 "site":"jvns.ca",
 "min":0,
 "pts":652,
@@ -7372,6 +7475,7 @@
 "money"
 ],
 "url":"http://www.kalzumeus.com/2015/05/01/talking-about-money/",
+"note":"He tells you his real numbers, because silence helps only the companies.",
 "site":"kalzumeus.com",
 "min":0,
 "pts":650,
@@ -7387,6 +7491,7 @@
 "courage"
 ],
 "url":"https://www.raptitude.com/2024/08/do-quests-not-goals/",
+"note":"A goal feels like a chore. A quest feels like an adventure, and you finish it.",
 "site":"raptitude.com",
 "min":20,
 "pts":649,
@@ -7402,6 +7507,7 @@
 "craft"
 ],
 "url":"https://danluu.com/discontinuities/",
+"note":"Strange jumps in the data show where a rule changes how people act.",
 "site":"danluu.com",
 "min":16,
 "pts":644,
@@ -7417,6 +7523,7 @@
 "focus"
 ],
 "url":"http://danluu.com/wat/",
+"note":"Bad habits become normal, one small step at a time. He explains how to see them.",
 "site":"danluu.com",
 "min":24,
 "pts":631,
@@ -7432,6 +7539,7 @@
 "craft"
 ],
 "url":"https://jalammar.github.io/illustrated-stable-diffusion/",
+"note":"Drawings show how a computer makes a picture from a sentence.",
 "site":"jalammar.github.io",
 "min":0,
 "pts":629,
@@ -7447,6 +7555,7 @@
 "think"
 ],
 "url":"https://terrytao.wordpress.com/2020/04/12/john-conway/",
+"note":"A great mathematician remembers another one, who was also full of play.",
 "site":"terrytao.wordpress.com",
 "min":20,
 "pts":627,
@@ -7462,6 +7571,7 @@
 "craft"
 ],
 "url":"http://rachelbythebay.com/w/2018/03/23/ducttape/",
+"note":"When a thing is held together with tape, ask what the tape is hiding.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":616,
@@ -7478,6 +7588,7 @@
 "think"
 ],
 "url":"https://blog.pragmaticengineer.com/the-product-minded-engineer/",
+"note":"Some engineers ask why before how. He lists what they do each week.",
 "site":"blog.pragmaticengineer.com",
 "min":8,
 "pts":616,
@@ -7494,6 +7605,7 @@
 "time"
 ],
 "url":"http://worrydream.com/dbx/",
+"note":"He pretends that it is 1973 and tells you the future. Then you see the joke.",
 "site":"worrydream.com",
 "min":11,
 "pts":614,
@@ -7509,6 +7621,7 @@
 "time"
 ],
 "url":"https://seths.blog/2021/12/dont-waste-the-good-days/",
+"note":"A good day is a chance. Do not use it only to complete small tasks.",
 "site":"seths.blog",
 "min":0,
 "pts":611,
@@ -7524,6 +7637,7 @@
 "money"
 ],
 "url":"https://martinfowler.com/bliki/TechnicalDebt.html",
+"note":"Messy code is like a loan. You pay interest on it each time you change it.",
 "site":"martinfowler.com",
 "min":5,
 "pts":610,
@@ -7539,6 +7653,7 @@
 "craft"
 ],
 "url":"https://blog.pragmaticengineer.com/software-architecture-is-overrated/",
+"note":"He built large systems at Uber without famous patterns. A clear discussion was sufficient.",
 "site":"blog.pragmaticengineer.com",
 "min":10,
 "pts":608,
@@ -7554,6 +7669,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/addicted-to-being-useful/",
+"note":"He loves to be needed. He asks if this is a gift or a problem.",
 "site":"seangoedecke.com",
 "min":4,
 "pts":603,
@@ -7569,6 +7685,7 @@
 "think"
 ],
 "url":"https://aeon.co/ideas/why-speaking-to-yourself-in-the-third-person-makes-you-wiser",
+"note":"Say your own name when you think about a problem. You can decide better.",
 "site":"aeon.co",
 "min":6,
 "pts":589,
@@ -7584,6 +7701,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/growth.html",
+"note":"A startup is a company that grows fast. All its other parts come from that.",
 "site":"paulgraham.com",
 "min":24,
 "pts":586,
@@ -7599,6 +7717,7 @@
 "think"
 ],
 "url":"https://fs.blog/2021/05/slack/",
+"note":"A team with no free time cannot change direction. Keep some space empty.",
 "site":"fs.blog",
 "min":9,
 "pts":584,
@@ -7614,6 +7733,7 @@
 "craft"
 ],
 "url":"https://apenwarr.ca/log/20260316",
+"note":"Each approval adds much more time than you expect. He shows the arithmetic.",
 "site":"apenwarr.ca",
 "min":13,
 "pts":577,
@@ -7629,6 +7749,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/model-on-a-mbp/",
+"note":"He trains the best small model that he can before his coffee is cold.",
 "site":"seangoedecke.com",
 "min":10,
 "pts":571,
@@ -7644,6 +7765,7 @@
 "craft"
 ],
 "url":"http://rachelbythebay.com/w/2019/07/21/reliability/",
+"note":"Small rules that keep a service alive, learned from many bad nights.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":567,
@@ -7659,6 +7781,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public/",
+"note":"You do not need to be an expert to write. She shares how she does it.",
 "site":"jvns.ca",
 "min":9,
 "pts":566,
@@ -7674,6 +7797,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/confusing-explanations/",
+"note":"She lists the habits that make a lesson hard, and she repairs each one.",
 "site":"jvns.ca",
 "min":18,
 "pts":566,
@@ -7690,6 +7814,7 @@
 "think"
 ],
 "url":"http://jsomers.net/blog/gettiers",
+"note":"Was it true, or did you only have luck? Philosophy meets bugs.",
 "site":"jsomers.net",
 "min":5,
 "pts":566,
@@ -7705,6 +7830,7 @@
 "people"
 ],
 "url":"http://rachelbythebay.com/w/2018/12/29/age/",
+"note":"She writes about what happens to experienced engineers in Silicon Valley.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":554,
@@ -7721,6 +7847,7 @@
 "think"
 ],
 "url":"https://herbertlui.net/dont-think-to-write-write-to-think/",
+"note":"Do not wait for a clear idea. Write, and the idea becomes clear.",
 "site":"herbertlui.net",
 "min":9,
 "pts":553,
@@ -7736,6 +7863,7 @@
 "craft"
 ],
 "url":"https://www.seangoedecke.com/how-i-estimate-work/",
+"note":"Estimates are a discussion about choices, not a prediction.",
 "site":"seangoedecke.com",
 "min":12,
 "pts":548,
@@ -7751,6 +7879,7 @@
 "think"
 ],
 "url":"https://sive.rs/slow",
+"note":"He does not answer quickly, and he explains why that is fine.",
 "site":"sive.rs",
 "min":0,
 "pts":547,
@@ -7766,6 +7895,7 @@
 "think"
 ],
 "url":"https://kk.org/thetechnium/how-will-the-miracle-happen-today/",
+"note":"He traveled for years with help from strangers. He says that you can expect kindness.",
 "site":"kk.org",
 "min":11,
 "pts":542,
@@ -7781,6 +7911,7 @@
 "think"
 ],
 "url":"http://www.perell.com/blog/coolest-things-2018",
+"note":"One curious person collects the best ideas that he found in one year.",
 "site":"perell.com",
 "min":10,
 "pts":539,
@@ -7796,6 +7927,7 @@
 "craft"
 ],
 "url":"http://www.catb.org/esr/faqs/things-every-hacker-once-knew/",
+"note":"Old facts about terminals and bits that explain odd things in your computer today.",
 "site":"catb.org",
 "min":55,
 "pts":539,
@@ -7812,6 +7944,7 @@
 "money"
 ],
 "url":"http://paulgraham.com/fr.html",
+"note":"A complete guide to asking investors for money, with all the traps.",
 "site":"paulgraham.com",
 "min":47,
 "pts":538,
@@ -7827,6 +7960,7 @@
 "courage"
 ],
 "url":"http://www.paulgraham.com/disc.html",
+"note":"Newton also studied magic. Great discoveries look less certain at the time.",
 "site":"paulgraham.com",
 "min":0,
 "pts":537,
@@ -7842,6 +7976,7 @@
 "craft"
 ],
 "url":"http://antirez.com/news/108",
+"note":"You can read a complete text editor in one evening.",
 "site":"antirez.com",
 "min":4,
 "pts":535,
@@ -7857,6 +7992,7 @@
 "focus"
 ],
 "url":"http://akkartik.name/lines.html",
+"note":"A notebook of plain text, with drawings inside it.",
 "site":"akkartik.name",
 "min":5,
 "pts":533,
@@ -7872,6 +8008,7 @@
 "craft"
 ],
 "url":"https://samwho.dev/reservoir-sampling/",
+"note":"How do you select one card fairly when you do not know how many there are?",
 "site":"samwho.dev",
 "min":0,
 "pts":532,
@@ -7887,6 +8024,7 @@
 "think"
 ],
 "url":"https://terrytao.wordpress.com/2019/08/13/eigenvectors-from-eigenvalues/",
+"note":"Three physicists found a simple formula that surprised a great mathematician.",
 "site":"terrytao.wordpress.com",
 "min":22,
 "pts":529,
@@ -7903,6 +8041,7 @@
 "think"
 ],
 "url":"https://blog.samaltman.com/idea-generation",
+"note":"Do not hunt for an idea alone. Go where ideas are, and look at what changes.",
 "site":"blog.samaltman.com",
 "min":3,
 "pts":524,
@@ -7918,6 +8057,7 @@
 "think"
 ],
 "url":"https://perell.com/essay/against-3x-speed/",
+"note":"Fast listening gives you more facts and less understanding.",
 "site":"perell.com",
 "min":15,
 "pts":523,
@@ -7933,6 +8073,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/ace.html",
+"note":"Billionaires are not made by tricks. They make something that people want.",
 "site":"paulgraham.com",
 "min":15,
 "pts":520,
@@ -7948,6 +8089,7 @@
 "focus"
 ],
 "url":"http://paulbuchheit.blogspot.com/2011/08/i-am-nothing.html",
+"note":"You are not your job or your score. He finds freedom in that.",
 "site":"paulbuchheit.blogspot.com",
 "min":5,
 "pts":520,
@@ -7964,6 +8106,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/users.html",
+"note":"He spoke with thousands of founders. Most of them had the same problems.",
 "site":"paulgraham.com",
 "min":10,
 "pts":519,
@@ -7980,6 +8123,7 @@
 "think"
 ],
 "url":"http://www.randsinrepose.com/archives/2012/05/16/please_learn_to_write.html",
+"note":"To write is harder than to code, and it is more useful than you think.",
 "site":"randsinrepose.com",
 "min":23,
 "pts":516,
@@ -7995,6 +8139,7 @@
 "think"
 ],
 "url":"https://www.ribbonfarm.com/2020/01/16/the-internet-of-beefs/",
+"note":"He explains online fights as a game that has knights and no winner.",
 "site":"ribbonfarm.com",
 "min":22,
 "pts":513,
@@ -8010,6 +8155,7 @@
 "craft"
 ],
 "url":"https://jvns.ca/blog/2014/09/06/how-to-read-an-executable/",
+"note":"Look inside a program with simple tools, as if you open a clock.",
 "site":"jvns.ca",
 "min":7,
 "pts":501,
@@ -8026,6 +8172,7 @@
 "focus"
 ],
 "url":"http://calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/",
+"note":"The best violin students worked less often and rested more.",
 "site":"calnewport.com",
 "min":5,
 "pts":499,
@@ -8042,6 +8189,7 @@
 "hard"
 ],
 "url":"http://blog.samaltman.com/founder-depression",
+"note":"Founders say that all is well. He asks them to tell the truth.",
 "site":"blog.samaltman.com",
 "min":1,
 "pts":493,
@@ -8057,6 +8205,7 @@
 "think"
 ],
 "url":"http://www.calnewport.com/blog/2011/12/23/flow-is-the-opiate-of-the-medicore-advice-on-getting-better-from-an-accomplished-piano-player/",
+"note":"A pianist explains how he practices. He works only on the parts that hurt.",
 "site":"calnewport.com",
 "min":3,
 "pts":492,
@@ -8072,6 +8221,7 @@
 "start"
 ],
 "url":"http://blog.samaltman.com/startup-advice-briefly",
+"note":"The most important rules for a young company, on one page.",
 "site":"blog.samaltman.com",
 "min":4,
 "pts":490,
@@ -8088,6 +8238,7 @@
 "money"
 ],
 "url":"http://paulgraham.com/convince.html",
+"note":"Investors must believe you. The best method is to believe it yourself.",
 "site":"paulgraham.com",
 "min":16,
 "pts":489,
@@ -8103,6 +8254,7 @@
 "think"
 ],
 "url":"https://fs.blog/second-order-thinking/",
+"note":"Ask the next question: and what happens after that?",
 "site":"fs.blog",
 "min":3,
 "pts":488,
@@ -8118,6 +8270,7 @@
 "think"
 ],
 "url":"https://www.henrikkarlsson.xyz/p/art-gallery",
+"note":"He served coffee at a gallery. He changed the job until it was a great one.",
 "site":"henrikkarlsson.xyz",
 "min":15,
 "pts":488,
@@ -8134,6 +8287,7 @@
 "hard"
 ],
 "url":"https://nav.al/failure",
+"note":"A person can learn from an error. A group prefers a good story.",
 "site":"nav.al",
 "min":0,
 "pts":485,
@@ -8149,6 +8303,7 @@
 "craft"
 ],
 "url":"http://paulgraham.com/simply.html",
+"note":"Simple words let your ideas do the work.",
 "site":"paulgraham.com",
 "min":2,
 "pts":484,
@@ -8164,6 +8319,7 @@
 "think"
 ],
 "url":"https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have",
+"note":"Each ant forgets. The colony remembers for years.",
 "site":"aeon.co",
 "min":6,
 "pts":484,
@@ -8179,6 +8335,7 @@
 "think"
 ],
 "url":"https://fs.blog/2019/02/compounding-knowledge/",
+"note":"Learn things that change slowly, and your knowledge grows like money in a bank.",
 "site":"fs.blog",
 "min":5,
 "pts":482,
@@ -8194,6 +8351,7 @@
 "hard"
 ],
 "url":"http://paulgraham.com/pinch.html",
+"note":"Some companies are dying and do not know it. He shows the signs.",
 "site":"paulgraham.com",
 "min":7,
 "pts":480,
@@ -8209,6 +8367,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/read.html",
+"note":"Reading is not only a method to get facts. It teaches you to write and to think.",
 "site":"paulgraham.com",
 "min":2,
 "pts":480,
@@ -8225,6 +8384,7 @@
 "think"
 ],
 "url":"https://dynomight.net/lists/",
+"note":"Lists get a bad name. He defends them with a list.",
 "site":"dynomight.net",
 "min":4,
 "pts":479,
@@ -8240,6 +8400,7 @@
 "courage"
 ],
 "url":"https://sive.rs/led",
+"note":"He hopes that other people will prove him wrong, because then he learns.",
 "site":"sive.rs",
 "min":0,
 "pts":478,
@@ -8256,6 +8417,7 @@
 "think"
 ],
 "url":"http://www.kalzumeus.com/2011/07/08/business-psychology/",
+"note":"You start to see prices, sales, and time in a different way.",
 "site":"kalzumeus.com",
 "min":0,
 "pts":477,
@@ -8271,6 +8433,7 @@
 "think"
 ],
 "url":"https://kk.org/thetechnium/68-bits-of-unsolicited-advice/",
+"note":"He is 68 years old, and he gives his children one sentence for each year.",
 "site":"kk.org",
 "min":3,
 "pts":477,
@@ -8286,6 +8449,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/weird.html",
+"note":"An unusual programming language can teach you more than a popular one.",
 "site":"paulgraham.com",
 "min":2,
 "pts":472,
@@ -8301,6 +8465,7 @@
 "start"
 ],
 "url":"https://sive.rs/pnt",
+"note":"The facts do not change, but the story that you tell about them can.",
 "site":"sive.rs",
 "min":0,
 "pts":472,
@@ -8316,6 +8481,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/addiction.html",
+"note":"Most things become better at holding our attention. Prepare your own defense.",
 "site":"paulgraham.com",
 "min":6,
 "pts":470,
@@ -8331,6 +8497,7 @@
 "craft"
 ],
 "url":"https://overreacted.io/the-elements-of-ui-engineering/",
+"note":"A good interface has hidden problems. He lists them so that you can see them.",
 "site":"overreacted.io",
 "min":9,
 "pts":468,
@@ -8347,6 +8514,7 @@
 "time"
 ],
 "url":"http://paulgraham.com/selfindulgence.html",
+"note":"The danger is not spending. It is bad investments that feel like work.",
 "site":"paulgraham.com",
 "min":3,
 "pts":467,
@@ -8362,6 +8530,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/word.html",
+"note":"The founders who fail are hard to speak with. He explains the sign.",
 "site":"paulgraham.com",
 "min":4,
 "pts":463,
@@ -8377,6 +8546,7 @@
 "think"
 ],
 "url":"https://huyenchip.com/2020/06/22/mlops.html",
+"note":"She looked at 202 AI tools and drew a map of them.",
 "site":"huyenchip.com",
 "min":10,
 "pts":459,
@@ -8392,6 +8562,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/ecw.html",
+"note":"Your old knowledge can be wrong now. He shows how to stay ready for change.",
 "site":"paulgraham.com",
 "min":5,
 "pts":452,
@@ -8407,6 +8578,7 @@
 "craft"
 ],
 "url":"http://karpathy.github.io/neuralnets/",
+"note":"Learn neural networks with small pieces of code and almost no mathematics.",
 "site":"karpathy.github.io",
 "min":66,
 "pts":450,
@@ -8422,6 +8594,7 @@
 "think"
 ],
 "url":"http://www.lettersofnote.com/2012/03/1984-v-brave-new-world.html",
+"note":"Huxley wrote to his old student Orwell, and he said whose dark future will arrive.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":449,
@@ -8437,6 +8610,7 @@
 "think"
 ],
 "url":"https://usefulfictions.substack.com/p/maybe-youre-not-actually-trying",
+"note":"Clever people can be passive in one part of life and never notice it.",
 "site":"usefulfictions.substack.com",
 "min":6,
 "pts":448,
@@ -8452,6 +8626,7 @@
 "people"
 ],
 "url":"https://tonsky.me/blog/tech-sucks/",
+"note":"He counts the technology problems of one normal day.",
 "site":"tonsky.me",
 "min":3,
 "pts":447,
@@ -8467,6 +8642,7 @@
 "think"
 ],
 "url":"https://aeon.co/ideas/opposition-to-galileo-was-scientific-not-just-religious",
+"note":"Some scientists had good reasons to doubt Galileo. This is how science works.",
 "site":"aeon.co",
 "min":5,
 "pts":447,
@@ -8483,6 +8659,7 @@
 "think"
 ],
 "url":"http://jvns.ca/blog/2015/12/30/do-the-math-on-your-stock-options/",
+"note":"Before you accept shares, do this simple arithmetic.",
 "site":"jvns.ca",
 "min":11,
 "pts":445,
@@ -8498,6 +8675,7 @@
 "craft"
 ],
 "url":"https://martinfowler.com/articles/is-tdd-dead/",
+"note":"Three famous programmers discuss a popular method, and they do not agree.",
 "site":"martinfowler.com",
 "min":26,
 "pts":445,
@@ -8514,6 +8692,7 @@
 "hard"
 ],
 "url":"https://austinkleon.com/2023/07/10/never-waste-a-midlife-crisis/",
+"note":"A person in the middle of life decides to do the work that he wants.",
 "site":"austinkleon.com",
 "min":3,
 "pts":445,
@@ -8529,6 +8708,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/fn.html",
+"note":"Some quiet people are fierce about being right, and they build new things.",
 "site":"paulgraham.com",
 "min":6,
 "pts":441,
@@ -8544,6 +8724,7 @@
 "craft"
 ],
 "url":"https://www.jefftk.com/p/accidentally-load-bearing",
+"note":"Before you remove an odd thing, check if it holds up the roof by accident.",
 "site":"jefftk.com",
 "min":3,
 "pts":441,
@@ -8559,6 +8740,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/earnest.html",
+"note":"One simple quality makes founders strong, and people often laugh at it.",
 "site":"paulgraham.com",
 "min":7,
 "pts":438,
@@ -8574,6 +8756,7 @@
 "craft"
 ],
 "url":"http://paulgraham.com/95.html",
+"note":"Talent is born in all countries. He says what a country loses when the door is closed.",
 "site":"paulgraham.com",
 "min":4,
 "pts":434,
@@ -8589,6 +8772,7 @@
 "hard"
 ],
 "url":"https://jvns.ca/blog/2018/09/01/learning-skills-you-can-practice/",
+"note":"She asks many questions, finds the ones that confuse her, and starts there.",
 "site":"jvns.ca",
 "min":7,
 "pts":434,
@@ -8604,6 +8788,7 @@
 "think"
 ],
 "url":"https://aeon.co/essays/why-stoicism-is-one-of-the-best-mind-hacks-ever-devised",
+"note":"A calm mind is not a cold mind. The old Stoics looked for joy.",
 "site":"aeon.co",
 "min":11,
 "pts":434,
@@ -8619,6 +8804,7 @@
 "craft"
 ],
 "url":"https://www.folklore.org/Round_Rects_Are_Everywhere.html",
+"note":"Steve Jobs took a walk to show that rounded rectangles are everywhere.",
 "site":"folklore.org",
 "min":6,
 "pts":431,
@@ -8635,6 +8821,7 @@
 "think"
 ],
 "url":"https://www.seangoedecke.com/good-api-design/",
+"note":"Do not break your users. Most of the good advice about APIs starts there.",
 "site":"seangoedecke.com",
 "min":18,
 "pts":429,
@@ -8650,6 +8837,7 @@
 "hard"
 ],
 "url":"http://www.paulgraham.com/die.html",
+"note":"Most startups do not lose to competitors. They stop trying.",
 "site":"paulgraham.com",
 "min":9,
 "pts":428,
@@ -8665,6 +8853,7 @@
 "focus"
 ],
 "url":"https://blog.pragmaticengineer.com/developers-mentoring-other-developers/",
+"note":"He describes what good mentors do, with examples from real teams.",
 "site":"blog.pragmaticengineer.com",
 "min":20,
 "pts":425,
@@ -8680,6 +8869,7 @@
 "time"
 ],
 "url":"https://www.gwern.net/Improvements",
+"note":"Life became better in many small ways that nobody celebrates.",
 "site":"gwern.net",
 "min":32,
 "pts":424,
@@ -8696,6 +8886,7 @@
 "think"
 ],
 "url":"https://www.henrikkarlsson.xyz/p/writing-to-think",
+"note":"Writing shows you where your own idea is weak. Push there.",
 "site":"henrikkarlsson.xyz",
 "min":13,
 "pts":424,
@@ -8712,6 +8903,7 @@
 "think"
 ],
 "url":"https://www.perell.com/blog/50-ideas-that-changed-my-life",
+"note":"Fifty ideas that changed how one writer sees the world.",
 "site":"perell.com",
 "min":11,
 "pts":422,
@@ -8727,6 +8919,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/sun.html",
+"note":"The best ideas are true in many places and also surprise you. A small new part is sufficient.",
 "site":"paulgraham.com",
 "min":2,
 "pts":417,
@@ -8742,6 +8935,7 @@
 "hard"
 ],
 "url":"https://terrytao.wordpress.com/career-advice/work-hard/",
+"note":"A great mathematician says that talent is not enough, and that work can be a joy.",
 "site":"terrytao.wordpress.com",
 "min":25,
 "pts":416,
@@ -8757,6 +8951,7 @@
 "craft"
 ],
 "url":"http://paulgraham.com/speak.html",
+"note":"A good speaker can win a room with empty ideas. A writer cannot.",
 "site":"paulgraham.com",
 "min":5,
 "pts":415,
@@ -8772,6 +8967,7 @@
 "start"
 ],
 "url":"http://www.kalzumeus.com/2011/11/17/i-saw-an-extremely-subtle-bug-today-and-i-just-have-to-tell-someone/",
+"note":"A tiny error hides for a long time. Read it like a detective story.",
 "site":"kalzumeus.com",
 "min":0,
 "pts":413,
@@ -8787,6 +8983,7 @@
 "think"
 ],
 "url":"https://overreacted.io/the-math-is-haunted/",
+"note":"A computer can check a proof. He shows how, with a strange bug in mathematics.",
 "site":"overreacted.io",
 "min":10,
 "pts":409,
@@ -8802,6 +8999,7 @@
 "think"
 ],
 "url":"http://worrydream.com/MediaForThinkingTheUnthinkable/",
+"note":"New tools let people think thoughts that were not possible before.",
 "site":"worrydream.com",
 "min":5,
 "pts":409,
@@ -8817,6 +9015,7 @@
 "think"
 ],
 "url":"https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/",
+"note":"You pay for a thing with money. Then you pay again with your time.",
 "site":"raptitude.com",
 "min":44,
 "pts":406,
@@ -8832,6 +9031,7 @@
 "craft"
 ],
 "url":"http://raganwald.com/2016/12/27/recursive-data-structures.html",
+"note":"He follows one pattern from simple numbers to moving pictures.",
 "site":"raganwald.com",
 "min":26,
 "pts":404,
@@ -8847,6 +9047,7 @@
 "think"
 ],
 "url":"https://www.gwern.net/Complement#2",
+"note":"Companies make the product next to theirs cheap, so that they can sell more.",
 "site":"gwern.net",
 "min":37,
 "pts":403,
@@ -8862,6 +9063,7 @@
 "craft"
 ],
 "url":"https://www.jefftk.com/p/designing-low-upkeep-software",
+"note":"Make small projects that work for years without your help.",
 "site":"jefftk.com",
 "min":3,
 "pts":402,
@@ -8877,6 +9079,7 @@
 "craft"
 ],
 "url":"http://norvig.com/spell-correct.html",
+"note":"He writes a program in half a page that corrects your spelling.",
 "site":"norvig.com",
 "min":16,
 "pts":401,
@@ -8892,6 +9095,7 @@
 "think"
 ],
 "url":"https://eugeneyan.com/writing/llm-lessons/",
+"note":"Six people who build with language models share what worked and what did not.",
 "site":"eugeneyan.com",
 "min":62,
 "pts":401,
@@ -8908,6 +9112,7 @@
 "people"
 ],
 "url":"http://paulgraham.com/safe.html",
+"note":"A startup grows without tricks, so its founder does not need to be cruel.",
 "site":"paulgraham.com",
 "min":4,
 "pts":400,
@@ -8923,6 +9128,7 @@
 "craft"
 ],
 "url":"https://martinfowler.com/bliki/MythicalManMonth.html",
+"note":"More people on a late project make it later. See what is still true.",
 "site":"martinfowler.com",
 "min":0,
 "pts":400,
@@ -8938,6 +9144,7 @@
 "craft"
 ],
 "url":"http://paulgraham.com/ineq.html",
+"note":"He writes about startups and inequality. Many people disagreed, so read it with care.",
 "site":"paulgraham.com",
 "min":15,
 "pts":399,
@@ -8954,6 +9161,7 @@
 "hard"
 ],
 "url":"https://jacobian.org/2021/may/20/estimation/",
+"note":"Your estimate will be wrong. Learn to make it wrong in a useful way.",
 "site":"jacobian.org",
 "min":3,
 "pts":399,
@@ -8969,6 +9177,7 @@
 "courage"
 ],
 "url":"https://usefulfictions.substack.com/p/learn-to-love-the-moat-of-low-status",
+"note":"To learn, you must look bad for a time. Most people do not accept this.",
 "site":"usefulfictions.substack.com",
 "min":8,
 "pts":397,
@@ -8984,6 +9193,7 @@
 "focus"
 ],
 "url":"https://jamesclear.com/akrasia",
+"note":"The Greeks had a word for not doing what you know is good. Here is the cure.",
 "site":"jamesclear.com",
 "min":7,
 "pts":389,
@@ -8999,6 +9209,7 @@
 "start"
 ],
 "url":"http://www.paulgraham.com/identity.html",
+"note":"When an opinion becomes a part of you, you cannot think about it clearly.",
 "site":"paulgraham.com",
 "min":4,
 "pts":386,
@@ -9014,6 +9225,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/lights-and-shadows/",
+"note":"Move a lamp on the page, and learn how light and shadow behave.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":386,
@@ -9029,6 +9241,7 @@
 "start"
 ],
 "url":"http://www.paulgraham.com/really.html",
+"note":"He asked founders what surprised them. Their answers agree.",
 "site":"paulgraham.com",
 "min":22,
 "pts":382,
@@ -9044,6 +9257,7 @@
 "craft"
 ],
 "url":"http://worrydream.com/Engelbart/",
+"note":"Engelbart did not want to make a mouse. He wanted people to solve hard problems together.",
 "site":"worrydream.com",
 "min":4,
 "pts":382,
@@ -9060,6 +9274,7 @@
 "focus"
 ],
 "url":"http://www.paulgraham.com/hackernews.html",
+"note":"A small website grew, and he tried to keep it kind.",
 "site":"paulgraham.com",
 "min":13,
 "pts":381,
@@ -9076,6 +9291,7 @@
 "think"
 ],
 "url":"https://blog.pragmaticengineer.com/operating-a-high-scale-distributed-system/",
+"note":"A payment system must not stop. He explains what keeps it alive.",
 "site":"blog.pragmaticengineer.com",
 "min":19,
 "pts":378,
@@ -9091,6 +9307,7 @@
 "start"
 ],
 "url":"https://sive.rs/below-average",
+"note":"He thinks that he is worse than average at most things. This helps him to learn.",
 "site":"sive.rs",
 "min":0,
 "pts":376,
@@ -9106,6 +9323,7 @@
 "craft"
 ],
 "url":"https://eugeneyan.com/writing/simplicity/",
+"note":"Simple work is harder to do and harder to sell. Do it anyway.",
 "site":"eugeneyan.com",
 "min":9,
 "pts":376,
@@ -9121,6 +9339,7 @@
 "time"
 ],
 "url":"https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+"note":"He finds seven truths about a good life, and he forgets them again.",
 "site":"experimental-history.com",
 "min":17,
 "pts":376,
@@ -9136,6 +9355,7 @@
 "think"
 ],
 "url":"https://www.experimental-history.com/p/so-you-wanna-de-bog-yourself",
+"note":"Are you stuck? He gives a name to each type of mud.",
 "site":"experimental-history.com",
 "min":17,
 "pts":372,
@@ -9151,6 +9371,7 @@
 "think"
 ],
 "url":"https://slatestarcodex.com/2018/02/19/technological-unemployment-much-more-than-you-wanted-to-know/",
+"note":"Will machines take all the jobs? He reads the evidence and shows his doubts.",
 "site":"slatestarcodex.com",
 "min":0,
 "pts":370,
@@ -9166,6 +9387,7 @@
 "think"
 ],
 "url":"http://slatestarcodex.com/2017/02/09/considerations-on-cost-disease/?",
+"note":"Schools and hospitals cost much more, but are they better? He asks why.",
 "site":"slatestarcodex.com",
 "min":0,
 "pts":369,
@@ -9182,6 +9404,7 @@
 "lead"
 ],
 "url":"https://lethain.com/staff-engineer-archetypes/",
+"note":"Senior engineers have four different jobs. Find the one that agrees with you.",
 "site":"lethain.com",
 "min":8,
 "pts":367,
@@ -9197,6 +9420,7 @@
 "hard"
 ],
 "url":"https://lethain.com/hard-to-work-with/",
+"note":"Good people can be hard to work with. He was one of them.",
 "site":"lethain.com",
 "min":4,
 "pts":366,
@@ -9212,6 +9436,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/fp.html",
+"note":"Many people work on the same popular problems. The empty areas hold treasure.",
 "site":"paulgraham.com",
 "min":0,
 "pts":365,
@@ -9227,6 +9452,7 @@
 "start"
 ],
 "url":"http://paulgraham.com/founders.html",
+"note":"Five qualities, and intelligence is not the most important one.",
 "site":"paulgraham.com",
 "min":4,
 "pts":362,
@@ -9243,6 +9469,7 @@
 "time"
 ],
 "url":"https://waitbutwhy.com/2014/02/pick-life-partner.html?utm_source=Main+List&utm_campaign=a28c8308c6-&utm_medium=email&utm_term=0_5b568bad0b-a28c8308c6-54155229&mc_cid=a28c8308c6&mc_eid=507e56c683",
+"note":"This is your largest decision, and nobody teaches you how to make it.",
 "site":"waitbutwhy.com",
 "min":11,
 "pts":362,
@@ -9258,6 +9485,7 @@
 "start"
 ],
 "url":"http://www.paulgraham.com/trolls.html",
+"note":"Why are some people cruel online? He looks at the reasons.",
 "site":"paulgraham.com",
 "min":4,
 "pts":360,
@@ -9273,6 +9501,7 @@
 "people"
 ],
 "url":"http://randsinrepose.com/archives/shields-down/",
+"note":"People decide to leave long before they tell you. Look for the moment.",
 "site":"randsinrepose.com",
 "min":5,
 "pts":360,
@@ -9288,6 +9517,7 @@
 "focus"
 ],
 "url":"https://dynomight.net/procrastination/",
+"note":"There are different types of delay, and each one needs a different cure.",
 "site":"dynomight.net",
 "min":8,
 "pts":357,
@@ -9304,6 +9534,7 @@
 "think"
 ],
 "url":"http://paulgraham.com/getideas.html",
+"note":"Look for something strange, missing, or broken.",
 "site":"paulgraham.com",
 "min":0,
 "pts":356,
@@ -9319,6 +9550,7 @@
 "think"
 ],
 "url":"http://www.catb.org/esr/writings/taoup/html/ch01s06.html",
+"note":"Small programs that work together: the rules that made Unix strong.",
 "site":"catb.org",
 "min":24,
 "pts":353,
@@ -9335,6 +9567,7 @@
 "think"
 ],
 "url":"http://akkartik.name/post/comprehension",
+"note":"People read code to do a job. Make that job easy.",
 "site":"akkartik.name",
 "min":9,
 "pts":352,
@@ -9351,6 +9584,7 @@
 "think"
 ],
 "url":"https://www.raptitude.com/2010/07/your-lifestyle-has-already-been-designed/",
+"note":"Eight hours of work each day also keep us tired, and ready to buy.",
 "site":"raptitude.com",
 "min":23,
 "pts":350,
@@ -9366,6 +9600,7 @@
 "think"
 ],
 "url":"http://blog.cryptographyengineering.com/2016/06/what-is-differential-privacy.html",
+"note":"How can a company learn from its users and not know their secrets? He explains it simply.",
 "site":"blog.cryptographyengineering.com",
 "min":11,
 "pts":348,
@@ -9381,6 +9616,7 @@
 "focus"
 ],
 "url":"https://calnewport.com/on-the-slow-productivity-of-john-wick/",
+"note":"The actor trained for months for one role. Good work needs that type of time.",
 "site":"calnewport.com",
 "min":2,
 "pts":346,
@@ -9396,6 +9632,7 @@
 "think"
 ],
 "url":"https://www.gwern.net/Search",
+"note":"He can find almost any paper. These are his methods.",
 "site":"gwern.net",
 "min":57,
 "pts":344,
@@ -9411,6 +9648,7 @@
 "time"
 ],
 "url":"https://collabfund.com/blog/betting-on-things-that-never-change/",
+"note":"Ask what will be the same in ten years, and build on that.",
 "site":"collabfund.com",
 "min":4,
 "pts":339,
@@ -9426,6 +9664,7 @@
 "craft"
 ],
 "url":"http://worrydream.com/2017-12-30-alan/",
+"note":"Alan Kay explains how his famous team worked, and why few teams can do it today.",
 "site":"worrydream.com",
 "min":8,
 "pts":337,
@@ -9441,6 +9680,7 @@
 "craft"
 ],
 "url":"https://apenwarr.ca/log/20201227",
+"note":"He explains large systems with ideas that also work for cities and companies.",
 "site":"apenwarr.ca",
 "min":19,
 "pts":337,
@@ -9456,6 +9696,7 @@
 "craft"
 ],
 "url":"http://www.joelonsoftware.com/items/2009/09/23.html",
+"note":"One type of programmer finishes the product while other people discuss it.",
 "site":"joelonsoftware.com",
 "min":6,
 "pts":333,
@@ -9472,6 +9713,7 @@
 "money"
 ],
 "url":"https://collabfund.com/blog/i-read-1-000-investor-reports-last-year-heres-what-i-learned/",
+"note":"He read 1,000 reports and wrote down what the good ones had in common.",
 "site":"collabfund.com",
 "min":5,
 "pts":333,
@@ -9487,6 +9729,7 @@
 "think"
 ],
 "url":"https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat",
+"note":"An app from China understood Americans. He explains how it did that.",
 "site":"eugenewei.com",
 "min":30,
 "pts":332,
@@ -9502,6 +9745,7 @@
 "think"
 ],
 "url":"https://fs.blog/2021/08/remember-books/",
+"note":"Prepare before you read, make notes, and use the idea quickly.",
 "site":"fs.blog",
 "min":19,
 "pts":330,
@@ -9517,6 +9761,7 @@
 "think"
 ],
 "url":"http://aeon.co/magazine/world-views/logic-of-buddhist-philosophy/",
+"note":"Old thinkers accepted some contradictions. New mathematics gives them support.",
 "site":"aeon.co",
 "min":18,
 "pts":330,
@@ -9533,6 +9778,7 @@
 "people"
 ],
 "url":"http://tonsky.me/blog/hiring/",
+"note":"A funny list of the ways that large companies reject good people.",
 "site":"tonsky.me",
 "min":7,
 "pts":329,
@@ -9548,6 +9794,7 @@
 "think"
 ],
 "url":"https://jsomers.net/blog/it-turns-out",
+"note":"These three words can make a weak argument sound strong. Look for them.",
 "site":"jsomers.net",
 "min":15,
 "pts":328,
@@ -9563,6 +9810,7 @@
 "think"
 ],
 "url":"https://fs.blog/experts-vs-imitators/",
+"note":"An imitator cannot answer a question outside the script.",
 "site":"fs.blog",
 "min":2,
 "pts":326,
@@ -9578,6 +9826,7 @@
 "think"
 ],
 "url":"https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/",
+"note":"A comedy about an office explains who has the power in yours.",
 "site":"ribbonfarm.com",
 "min":19,
 "pts":325,
@@ -9593,6 +9842,7 @@
 "craft"
 ],
 "url":"https://martinfowler.com/articles/is-quality-worth-cost.html",
+"note":"Clean code costs less, and you see the profit in weeks.",
 "site":"martinfowler.com",
 "min":13,
 "pts":324,
@@ -9608,6 +9858,7 @@
 "craft"
 ],
 "url":"http://karpathy.github.io/2016/09/07/phd/",
+"note":"He gives direct advice about the subject, the teacher, the papers, and the doubt.",
 "site":"karpathy.github.io",
 "min":36,
 "pts":319,
@@ -9623,6 +9874,7 @@
 "people"
 ],
 "url":"https://jacobian.org/2023/mar/28/incompetent-but-nice/",
+"note":"What do you do when a kind person cannot do the work?",
 "site":"jacobian.org",
 "min":2,
 "pts":319,
@@ -9638,6 +9890,7 @@
 "craft"
 ],
 "url":"http://raganwald.com/2016/04/15/laziness-is-a-virtue.html",
+"note":"Good programmers are lazy, impatient, and proud, in a useful way.",
 "site":"raganwald.com",
 "min":11,
 "pts":319,
@@ -9653,6 +9906,7 @@
 "craft"
 ],
 "url":"https://samwho.dev/hashing/",
+"note":"Drop numbers into boxes on the page, and learn how computers find things fast.",
 "site":"samwho.dev",
 "min":0,
 "pts":318,
@@ -9668,6 +9922,7 @@
 "craft"
 ],
 "url":"https://jacobian.org/2024/mar/11/breaking-down-tasks/",
+"note":"A large task is frightening. He shows how to cut it into small ones.",
 "site":"jacobian.org",
 "min":10,
 "pts":317,
@@ -9683,6 +9938,7 @@
 "money"
 ],
 "url":"https://bam.kalzumeus.com/archive/optimal-amount-of-fraud/",
+"note":"A shop with no fraud has too many locks. He explains the correct quantity.",
 "site":"bam.kalzumeus.com",
 "min":10,
 "pts":313,
@@ -9699,6 +9955,7 @@
 "lead"
 ],
 "url":"http://norvig.com/chomsky.html",
+"note":"Two great minds disagree. Must a model understand language, or only predict it?",
 "site":"norvig.com",
 "min":0,
 "pts":313,
@@ -9714,6 +9971,7 @@
 "think"
 ],
 "url":"https://www.experimental-history.com/p/the-decline-of-deviance",
+"note":"People take fewer risks than before. He asks where all the odd people went.",
 "site":"experimental-history.com",
 "min":21,
 "pts":313,
@@ -9729,6 +9987,7 @@
 "focus"
 ],
 "url":"http://jsomers.net/hn",
+"note":"He collected the best old posts from Hacker News. Many are still excellent.",
 "site":"jsomers.net",
 "min":0,
 "pts":864,
@@ -9744,6 +10003,7 @@
 "money"
 ],
 "url":"https://bam.kalzumeus.com/archive/demystifying-financial-leverage/",
+"note":"Borrowed money makes gains and losses larger. He explains it without fear.",
 "site":"bam.kalzumeus.com",
 "min":14,
 "pts":309,
@@ -9759,6 +10019,7 @@
 "think"
 ],
 "url":"https://www.ben-evans.com/benedictevans/2018/06/22/ways-to-think-about-machine-learning-8nefy",
+"note":"He compares machine learning with the first databases. This makes it less magic.",
 "site":"ben-evans.com",
 "min":10,
 "pts":309,
@@ -9774,6 +10035,7 @@
 "lead"
 ],
 "url":"https://lethain.com/career-advice-2025/",
+"note":"The market changed. He gives calm advice to experienced people.",
 "site":"lethain.com",
 "min":6,
 "pts":307,
@@ -9789,6 +10051,7 @@
 "focus"
 ],
 "url":"https://randsinrepose.com/archives/the-seven-levels-of-busy/",
+"note":"From an empty day to a full collapse. Which level are you on?",
 "site":"randsinrepose.com",
 "min":5,
 "pts":306,
@@ -9805,6 +10068,7 @@
 "lead"
 ],
 "url":"https://lethain.com/eng-strategies/",
+"note":"Write what you do now, and then decide what you will stop.",
 "site":"lethain.com",
 "min":27,
 "pts":305,
@@ -9820,6 +10084,7 @@
 "think"
 ],
 "url":"https://www.gwern.net/Spaced%20repetition",
+"note":"You remember more when you wait a little between lessons. Here is the evidence.",
 "site":"gwern.net",
 "min":97,
 "pts":299,
@@ -9836,6 +10101,7 @@
 "courage"
 ],
 "url":"https://austinkleon.com/2019/11/05/start-before-you-think-youre-ready/",
+"note":"Research can become an excuse. Start, and learn the remaining part later.",
 "site":"austinkleon.com",
 "min":2,
 "pts":299,
@@ -9851,6 +10117,7 @@
 "think"
 ],
 "url":"http://norvig.com/atoms.html",
+"note":"The universe is large, but a chess game can be larger.",
 "site":"norvig.com",
 "min":0,
 "pts":298,
@@ -9866,6 +10133,7 @@
 "time"
 ],
 "url":"https://fs.blog/2017/03/seneca-on-the-shortness-of-time/",
+"note":"He said it 2,000 years ago: life is long if you know how to use it.",
 "site":"fs.blog",
 "min":4,
 "pts":296,
@@ -9881,6 +10149,7 @@
 "think"
 ],
 "url":"https://www.cs.utexas.edu/users/EWD/transcriptions/EWD05xx/EWD594.html",
+"note":"Two companies buy the same program. The better one looks worse to its managers.",
 "site":"cs.utexas.edu",
 "min":4,
 "pts":296,
@@ -9896,6 +10165,7 @@
 "time"
 ],
 "url":"https://kk.org/thetechnium/50-years-of-travel-tips/",
+"note":"Travel light, start at the farthest point, and laugh when it goes wrong.",
 "site":"kk.org",
 "min":18,
 "pts":295,
@@ -9911,6 +10181,7 @@
 "start"
 ],
 "url":"http://paulbuchheit.blogspot.com/2011/02/two-paths-to-success.html",
+"note":"One path is to obey very well. The other path is to do your own thing.",
 "site":"paulbuchheit.blogspot.com",
 "min":6,
 "pts":294,
@@ -9926,6 +10197,7 @@
 "people"
 ],
 "url":"https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/",
+"note":"We forgive people who are far away, and we hate people who are near us.",
 "site":"slatestarcodex.com",
 "min":0,
 "pts":293,
@@ -9942,6 +10214,7 @@
 "money"
 ],
 "url":"http://www.lettersofnote.com/2009/12/he-is-second-dirac-only-this-time-human.html",
+"note":"He told a university to hire a young physicist, and he was not wrong.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":293,
@@ -9958,6 +10231,7 @@
 "lead"
 ],
 "url":"https://klinger.io/posts/managing-people-%F0%9F%A4%AF",
+"note":"First-time founders often break their first team. He explains how to stop that.",
 "site":"klinger.io",
 "min":9,
 "pts":293,
@@ -9973,6 +10247,7 @@
 "courage"
 ],
 "url":"https://usefulfictions.substack.com/p/how-to-be-more-agentic",
+"note":"To act on your own life is a skill, and you can learn it.",
 "site":"usefulfictions.substack.com",
 "min":8,
 "pts":293,
@@ -9988,6 +10263,7 @@
 "time"
 ],
 "url":"http://mcfunley.com/whom-the-gods-would-destroy-they-first-give-real-time-analytics",
+"note":"Data for each minute feels powerful, and it makes you decide badly.",
 "site":"mcfunley.com",
 "min":5,
 "pts":291,
@@ -10003,6 +10279,7 @@
 "think"
 ],
 "url":"https://jsomers.net/blog/the-paper-computer",
+"note":"He imagines a computer that lives in your papers and leaves you alone.",
 "site":"jsomers.net",
 "min":5,
 "pts":291,
@@ -10018,6 +10295,7 @@
 "think"
 ],
 "url":"http://jsomers.net/blog/dictionary",
+"note":"An old dictionary has better words than your computer. Try one.",
 "site":"jsomers.net",
 "min":16,
 "pts":291,
@@ -10033,6 +10311,7 @@
 "think"
 ],
 "url":"http://aeon.co/magazine/technology/how-yuppies-hacked-the-original-hacker-ethos/",
+"note":"People who broke systems for fun became a style for business.",
 "site":"aeon.co",
 "min":16,
 "pts":291,
@@ -10049,6 +10328,7 @@
 "people"
 ],
 "url":"http://www.joelonsoftware.com/items/2005/01/27.html",
+"note":"You reject 199 people and hire one. That does not make him the best.",
 "site":"joelonsoftware.com",
 "min":4,
 "pts":286,
@@ -10064,6 +10344,7 @@
 "time"
 ],
 "url":"http://karpathy.github.io/2022/03/14/lecun1989/",
+"note":"He trained a neural network from 1989 again, and he saw what changed.",
 "site":"karpathy.github.io",
 "min":11,
 "pts":286,
@@ -10079,6 +10360,7 @@
 "craft"
 ],
 "url":"https://samwho.dev/bloom-filters/",
+"note":"One small structure can say no with certainty, and yes with some doubt.",
 "site":"samwho.dev",
 "min":0,
 "pts":286,
@@ -10094,6 +10376,7 @@
 "craft"
 ],
 "url":"https://stephango.com/design-is-compromise",
+"note":"You must select what is not important. That choice is the design.",
 "site":"stephango.com",
 "min":1,
 "pts":286,
@@ -10109,6 +10392,7 @@
 "think"
 ],
 "url":"https://www.henrikkarlsson.xyz/p/wordless-thought",
+"note":"Some thoughts are faster and wider before they become words.",
 "site":"henrikkarlsson.xyz",
 "min":12,
 "pts":284,
@@ -10124,6 +10408,7 @@
 "think"
 ],
 "url":"http://www.raptitude.com/2011/01/how-to-make-trillions-of-dollars/",
+"note":"The largest companies make money from bored people.",
 "site":"raptitude.com",
 "min":10,
 "pts":284,
@@ -10140,6 +10425,7 @@
 "time"
 ],
 "url":"https://charity.wtf/2025/06/08/on-how-long-it-takes-to-know-if-a-job-is-right-for-you-or-not/",
+"note":"You usually know in one week. Then you explain it away for months.",
 "site":"charity.wtf",
 "min":7,
 "pts":283,
@@ -10155,6 +10441,7 @@
 "craft"
 ],
 "url":"https://www.folklore.org/StoryView.py?project=Macintosh&story=Do_It.txt",
+"note":"Two words from the first Mac team tell you how they worked.",
 "site":"folklore.org",
 "min":0,
 "pts":646,
@@ -10170,6 +10457,7 @@
 "focus"
 ],
 "url":"https://fs.blog/deliberate-practice-guide/",
+"note":"Practice that works is hard, exact, and a little unpleasant.",
 "site":"fs.blog",
 "min":41,
 "pts":280,
@@ -10185,6 +10473,7 @@
 "think"
 ],
 "url":"https://www.eugenewei.com/blog/2021/9/29/and-you-will-know-us-by-the-company-we-keep",
+"note":"He looks at why social networks grew, and why some became too large.",
 "site":"eugenewei.com",
 "min":26,
 "pts":280,
@@ -10200,6 +10489,7 @@
 "craft"
 ],
 "url":"https://eugeneyan.com/writing/writing-docs-why-what-how/",
+"note":"Three questions give a structure to almost any document at work.",
 "site":"eugeneyan.com",
 "min":8,
 "pts":278,
@@ -10215,6 +10505,7 @@
 "think"
 ],
 "url":"https://fs.blog/how-to-think/",
+"note":"Nobody taught you to think. You can still learn.",
 "site":"fs.blog",
 "min":5,
 "pts":277,
@@ -10231,6 +10522,7 @@
 "think"
 ],
 "url":"https://www.henrikkarlsson.xyz/p/good-ideas",
+"note":"New ideas are shy. He shows how artists and mathematicians protect them.",
 "site":"henrikkarlsson.xyz",
 "min":20,
 "pts":277,
@@ -10246,6 +10538,7 @@
 "think"
 ],
 "url":"http://www.ribbonfarm.com/2010/08/09/how-to-take-a-walk/",
+"note":"He notices that nobody walks slowly anymore.",
 "site":"ribbonfarm.com",
 "min":3,
 "pts":273,
@@ -10262,6 +10555,7 @@
 "people"
 ],
 "url":"https://www.experimental-history.com/p/why-arent-smart-people-happier",
+"note":"Tests measure how you solve clear problems. Life has a different type.",
 "site":"experimental-history.com",
 "min":16,
 "pts":273,
@@ -10278,6 +10572,7 @@
 "focus"
 ],
 "url":"https://www.henrikkarlsson.xyz/p/multi-armed-bandit",
+"note":"Try many things, and then do much more of the one that works.",
 "site":"henrikkarlsson.xyz",
 "min":14,
 "pts":273,
@@ -10293,6 +10588,7 @@
 "focus"
 ],
 "url":"https://www.themarginalian.org/2014/10/24/how-to-do-nothing-with-nobody-all-alone-by-yourself/",
+"note":"An old book tells children how to be bored, and why it is good for them.",
 "site":"themarginalian.org",
 "min":14,
 "pts":272,
@@ -10308,6 +10604,7 @@
 "think"
 ],
 "url":"https://lettersofnote.com/2016/02/02/every-ounce-of-my-energy/",
+"note":"A philosopher explains, in one short letter, why he will not debate with a fascist.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":271,
@@ -10323,6 +10620,7 @@
 "think"
 ],
 "url":"https://slatestarcodex.com/2014/12/17/the-toxoplasma-of-rage/",
+"note":"The stories that spread are not the good ones. They are the ones that divide us.",
 "site":"slatestarcodex.com",
 "min":0,
 "pts":267,
@@ -10339,6 +10637,7 @@
 "people"
 ],
 "url":"http://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html",
+"note":"One cruel genius can cost a team more than he gives.",
 "site":"brendangregg.com",
 "min":21,
 "pts":267,
@@ -10354,6 +10653,7 @@
 "lead"
 ],
 "url":"https://lethain.com/present-to-executives/",
+"note":"Start with the conclusion, and be ready for the questions.",
 "site":"lethain.com",
 "min":8,
 "pts":266,
@@ -10369,6 +10669,7 @@
 "think"
 ],
 "url":"https://kk.org/thetechnium/99-additional-bits-of-unsolicited-advice/",
+"note":"More one-sentence lessons that he wanted to know earlier.",
 "site":"kk.org",
 "min":3,
 "pts":266,
@@ -10384,6 +10685,7 @@
 "people"
 ],
 "url":"http://www.lettersofnote.com/2010/06/you-dont-understand-ordinary-people.html",
+"note":"Feynman told a young genius to stay away from management.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":264,
@@ -10399,6 +10701,7 @@
 "think"
 ],
 "url":"http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/",
+"note":"He draws what a neural network does to space, and it looks like folding paper.",
 "site":"colah.github.io",
 "min":0,
 "pts":263,
@@ -10415,6 +10718,7 @@
 "hard"
 ],
 "url":"https://herbertlui.net/david-chang-on-the-long-hard-stupid-way/",
+"note":"A chef chooses the long, hard, stupid way, because the guest can taste it.",
 "site":"herbertlui.net",
 "min":4,
 "pts":263,
@@ -10430,6 +10734,7 @@
 "think"
 ],
 "url":"https://fs.blog/2020/02/mental-models-in-space/",
+"note":"Astronauts prepare for each thing that can go wrong. You can use their tools.",
 "site":"fs.blog",
 "min":3,
 "pts":260,
@@ -10446,6 +10751,7 @@
 "people"
 ],
 "url":"http://apenwarr.ca/log/?m=201407#01",
+"note":"Smart people can explain anything, and thus also their own errors.",
 "site":"apenwarr.ca",
 "min":6,
 "pts":677,
@@ -10461,6 +10767,7 @@
 "time"
 ],
 "url":"http://www.raptitude.com/2012/07/most-lives-are-lived-by-default/",
+"note":"You did not select many parts of your life. You can start today.",
 "site":"raptitude.com",
 "min":73,
 "pts":257,
@@ -10476,6 +10783,7 @@
 "lead"
 ],
 "url":"https://lethain.com/build-vs-buy/",
+"note":"Must you write it or buy it? He lists the costs that people forget.",
 "site":"lethain.com",
 "min":7,
 "pts":255,
@@ -10491,6 +10799,7 @@
 "think"
 ],
 "url":"https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+"note":"A long and careful map of the changes to the transformer since 2017.",
 "site":"lilianweng.github.io",
 "min":0,
 "pts":254,
@@ -10507,6 +10816,7 @@
 "people"
 ],
 "url":"http://jsomers.net/blog/book-clubs",
+"note":"He found a better book club: read a hard book together, slowly.",
 "site":"jsomers.net",
 "min":4,
 "pts":254,
@@ -10522,6 +10832,7 @@
 "craft"
 ],
 "url":"http://www.lettersofnote.com/2012/04/c-s-lewis-on-writing.html",
+"note":"A child asked Lewis how to write. He answered with five simple rules.",
 "site":"lettersofnote.com",
 "min":0,
 "pts":249,
@@ -10537,6 +10848,7 @@
 "people"
 ],
 "url":"http://jamesclear.com/the-1-percent-rule",
+"note":"A very small advantage, repeated many times, wins almost everything.",
 "site":"jamesclear.com",
 "min":10,
 "pts":249,
@@ -10553,6 +10865,7 @@
 "lead"
 ],
 "url":"https://charity.wtf/2019/09/08/reasons-not-to-be-a-manager/",
+"note":"A manager is not a promotion. She lists good reasons to refuse.",
 "site":"charity.wtf",
 "min":12,
 "pts":248,
@@ -10568,6 +10881,7 @@
 "think"
 ],
 "url":"http://cdixon.org/2009/09/19/climbing-the-wrong-hill/",
+"note":"You are near the top of a low hill. Is it time to go down?",
 "site":"cdixon.org",
 "min":3,
 "pts":248,
@@ -10583,6 +10897,7 @@
 "lead"
 ],
 "url":"http://www.randsinrepose.com/archives/2007/11/11/the_nerd_handbook.html",
+"note":"A guide for people who love a nerd.",
 "site":"randsinrepose.com",
 "min":11,
 "pts":247,
@@ -10599,6 +10914,7 @@
 "think"
 ],
 "url":"https://collabfund.com/blog/how-i-think-about-debt/",
+"note":"Some Japanese companies are 500 years old. He uses them to explain debt.",
 "site":"collabfund.com",
 "min":2,
 "pts":247,
@@ -10614,6 +10930,7 @@
 "craft"
 ],
 "url":"https://jacobian.org/2022/apr/11/mercenary/",
+"note":"Is it cold to think about your own career? He answers his critics.",
 "site":"jacobian.org",
 "min":3,
 "pts":247,
@@ -10629,6 +10946,7 @@
 "think"
 ],
 "url":"https://fs.blog/2019/01/getting-ahead-inefficient/",
+"note":"Free hours look like waste, but good ideas come in them.",
 "site":"fs.blog",
 "min":5,
 "pts":244,
@@ -10645,6 +10963,7 @@
 "lead"
 ],
 "url":"https://jacobian.org/2021/oct/20/simple-pm-tricks/",
+"note":"Three questions help an engineer to think about users.",
 "site":"jacobian.org",
 "min":4,
 "pts":244,
@@ -10661,6 +10980,7 @@
 "think"
 ],
 "url":"https://collabfund.com/blog/the-art-and-science-of-spending-money/",
+"note":"A famous leader nearly died. He asks what money is for.",
 "site":"collabfund.com",
 "min":18,
 "pts":243,
@@ -10676,6 +10996,7 @@
 "craft"
 ],
 "url":"http://jacobian.org/writing/great-documentation/",
+"note":"Good documentation is a set of different documents. He explains each type.",
 "site":"jacobian.org",
 "min":1,
 "pts":243,
@@ -10691,6 +11012,7 @@
 "courage"
 ],
 "url":"https://austinkleon.com/2023/05/07/artists-must-be-allowed-to-make-bad-work/",
+"note":"If all people look at your work, you stop taking risks.",
 "site":"austinkleon.com",
 "min":2,
 "pts":240,
@@ -10706,6 +11028,7 @@
 "people"
 ],
 "url":"https://fs.blog/carl-braun-communicating/",
+"note":"An engineer made his staff write who, what, when, where, and why.",
 "site":"fs.blog",
 "min":9,
 "pts":239,
@@ -10721,6 +11044,7 @@
 "think"
 ],
 "url":"https://usefulfictions.substack.com/p/are-you-stuck-in-movie-logic",
+"note":"In films, nobody says what the problem is. In life, you can.",
 "site":"usefulfictions.substack.com",
 "min":9,
 "pts":239,
@@ -10736,6 +11060,7 @@
 "think"
 ],
 "url":"https://ciechanow.ski/color-spaces/",
+"note":"Why does the same red look different on two screens? Move the colors and see.",
 "site":"ciechanow.ski",
 "min":0,
 "pts":236,
@@ -10751,6 +11076,7 @@
 "craft"
 ],
 "url":"https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/",
+"note":"Start here if you have never seen a neural network. It has many clear drawings.",
 "site":"jalammar.github.io",
 "min":0,
 "pts":234,
@@ -10766,6 +11092,7 @@
 "think"
 ],
 "url":"https://fs.blog/2021/03/thinking-rate-fixed/",
+"note":"You can work more hours, but you cannot think faster. Plan for that.",
 "site":"fs.blog",
 "min":7,
 "pts":233,
@@ -10781,6 +11108,7 @@
 "think"
 ],
 "url":"http://paulbuchheit.blogspot.com/2009/10/applied-philosophy-aka-hacking.html",
+"note":"Each system has two sets of rules: the written ones and the real ones.",
 "site":"paulbuchheit.blogspot.com",
 "min":4,
 "pts":233,
@@ -10796,6 +11124,7 @@
 "craft"
 ],
 "url":"http://austinkleon.com/2016/08/03/find-a-new-city/",
+"note":"Do you feel stuck? Perhaps the place is wrong, not you.",
 "site":"austinkleon.com",
 "min":3,
 "pts":233,
@@ -10811,6 +11140,7 @@
 "craft"
 ],
 "url":"http://catb.org/jargon/html/magic-story.html",
+"note":"A computer has a switch with two positions: magic, and more magic.",
 "site":"catb.org",
 "min":3,
 "pts":232,

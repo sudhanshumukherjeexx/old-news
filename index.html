@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Old News</title>
-<meta name="description" content="Good writing does not go out of date. Essays, memos, letters, speeches, and blog posts that are free to read.">
-<meta name="claude:search" content="A Hacker News style reading library of more than 800 famous essays, memos, letters, speeches, engineering blog posts and free books. It includes Paul Graham, Warren Buffett, Steve Jobs, Jeff Bezos, Dan Luu, Seneca, Toni Morrison, NASA memos and Nobel lectures. A new front page of 30 texts appears each day. You can filter by topic, type, author, age and reading time.">
-<meta property="og:title" content="Old News"><meta property="og:description" content="Good writing does not go out of date. A front page of the best essays, memos, letters, and blog posts, all free to read.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffd21f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd21f'/%3E%3Cpath d='M7 8h18v3H7zM7 14h8v11H7zM18 14h7v2.500h-7zM18 18.200h7v2.500h-7zM18 22.500h7V25h-7z' fill='%23111'/%3E%3C/svg%3E">
+<title>Take Five</title>
+<meta name="description" content="Five good things to read, from a vault of free essays, memos, letters, speeches, and blog posts. Press Shuffle for five more.">
+<meta name="claude:search" content="A reading site that shows five random texts at a time from a vault of more than 800 famous essays, memos, letters, speeches, engineering blog posts and free books. A shuffle button deals five more. It includes Paul Graham, Warren Buffett, Steve Jobs, Jeff Bezos, Dan Luu, Seneca, Toni Morrison, NASA memos and Nobel lectures. You can filter by topic, type, author, age and reading time, or open the full vault.">
+<meta property="og:title" content="Take Five"><meta property="og:description" content="Five good things to read, from a vault of free essays, memos, letters, and blog posts.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7fdca4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='8' fill='%23fffaf0' stroke='%231c1613' stroke-width='3'/%3E%3Cg fill='%231c1613'%3E%3Ccircle cx='10' cy='10' r='2.800'/%3E%3Ccircle cx='22' cy='10' r='2.800'/%3E%3Ccircle cx='16' cy='16' r='2.800'/%3E%3Ccircle cx='10' cy='22' r='2.800'/%3E%3Ccircle cx='22' cy='22' r='2.800'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@500;600;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
-<div id="page">
-<header><a class="brand" href="#today"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" fill="none" stroke="#111" stroke-width="2"/><path d="M7 8h18v3H7zM7 14h8v11H7zM18 14h7v2.500h-7zM18 18.200h7v2.500h-7zM18 22.500h7V25h-7z" fill="#111"/></svg><b>Old News</b></a>
-<nav aria-label="Main"><a href="#today">today</a><a href="#best">best</a><a href="#new">new</a><a href="#past">past</a><a href="#topics">topics</a><a href="#authors">authors</a><a href="#saved">saved</a><button id="random">random</button></nav></header>
-<main id="app"><p class="msg">The library is loading.</p></main>
-<footer><form id="find" role="search"><label for="q">Search: </label><input id="q" type="search" autocomplete="off"></form><p><a href="#about">About</a> | <a data-course href="https://github.com/">Learn AI engineering</a> | <button id="theme">Dark</button></p></footer>
-</div>
+<a class="skip" href="#app">Go to the texts</a>
+<header><a class="brand" href="#five"><svg class="die" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8"/><circle cx="10" cy="10" r="2.800"/><circle cx="22" cy="10" r="2.800"/><circle cx="16" cy="16" r="2.800"/><circle cx="10" cy="22" r="2.800"/><circle cx="22" cy="22" r="2.800"/></svg><b>Take Five</b></a>
+<nav aria-label="Main"><a href="#five">Five</a><a href="#vault">Vault</a><a href="#new">New</a><a href="#saved">Saved</a></nav></header>
+<main id="app" tabindex="-1"><p class="msg">The vault is opening.</p></main>
+<footer><p><a href="#about">About</a><a data-course href="https://github.com/">Learn AI engineering with Topple</a><button id="theme">Dark</button></p></footer>
 <script src="app.js"></script>
 </body></html>

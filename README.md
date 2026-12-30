@@ -1,27 +1,26 @@
-# Old News
+# Take Five
 
-**Good writing does not go out of date.**
+**Five good things to read. Then stop, or shuffle.**
 
-[![The front page of Old News: a yellow bar above a ranked list of texts](docs/front-page.png)](https://sudhanshumukherjeexx.github.io/old-news/)
+[![Take Five shows five cards. The Shuffle button turns them, and five new texts appear.](docs/shuffle.webp)](https://sudhanshumukherjeexx.github.io/old-news/)
 
-### [Open Old News](https://sudhanshumukherjeexx.github.io/old-news/)
+### [Open Take Five](https://sudhanshumukherjeexx.github.io/old-news/)
 
-Most websites show you what is new. This one shows you what is still good. It has more than 800 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
+There is too much to read, and most of it is only new. Take Five gives you five texts that are still good. They come from a vault of more than 800 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
 
 You can find Paul Graham, Warren Buffett, Steve Jobs, NASA memos, Nobel lectures, Seneca, Toni Morrison, Vincent van Gogh, and the engineers who write the best blogs.
 
 ## What you can do
 
-- **Today:** read a new front page each day. It has 30 texts, and all visitors see the same page.
-- **Best:** search the full library. Filter by topic, type, author, and reading time.
-- **Past:** select a period, from before 1800 to this decade. The year label becomes more yellow when a text is older, as paper does.
+- **Five:** read five random texts. Press **Shuffle** for five more. No text comes back until you have seen all the others.
+- **Filters:** select a topic, a type, a group of people, a length, or a period. Then the shuffle uses only those texts.
+- **Vault:** see the full list, and sort it.
 - **New:** see recent posts from 33 engineering blogs.
-- **Saved:** press the triangle to keep a text for later.
-- **Random:** let the library select for you.
+- **Saved:** press the ribbon to keep a text for later.
 
-On a computer, press `J` and `K` to move, `O` to open, `S` to save, and `W` to see why to read a text.
+On a computer, press `R` to shuffle. There is no account and no tracking. Your list stays in your browser.
 
-There is no account and no tracking. Your list stays in your browser.
+[![The vault: a list of all the texts with filters above it](docs/vault.png)](https://sudhanshumukherjeexx.github.io/old-news/#vault)
 
 ## Topics
 
@@ -51,7 +50,7 @@ Do you know a text that belongs here? Please [open an issue](https://github.com/
 
 To add it yourself:
 
-1. Add one line to `content/library.txt`: `title|author|year|type|who|topics|url|note`. The note can be empty.
+1. Add one line to `content/library.txt`: `title|author|year|type|who|topics|url|note`. The note is one or two short sentences.
 2. Run `python3 tools/build.py`. The program finds the reading time and the Hacker News points.
 3. Send a pull request.
 
@@ -67,7 +66,7 @@ python3 -m http.server
 
 Then open `http://localhost:8000`.
 
-The site is plain HTML, CSS, and JavaScript. There is no framework, no build step, and no font to download.
+The site is plain HTML, CSS, and JavaScript. There is no framework and no build step.
 
 | File | Contents |
 | --- | --- |
@@ -86,7 +85,8 @@ GitHub runs `.github/workflows/refresh.yml` each day. It collects new blog posts
 
 ## Credits
 
-- The points and the discussions come from [Hacker News](https://news.ycombinator.com). This site uses its plain style, but it is not a part of Hacker News or Y Combinator.
+- The “Most popular” sequence uses points from [Hacker News](https://news.ycombinator.com).
+- The typefaces are Bagel Fat One and Figtree, from Google Fonts.
 - The notes follow the main rules of ASD-STE100, Simplified Technical English. No official body checked them.
 - Made by [Sudhanshu Mukherjee](https://github.com/sudhanshumukherjeexx) with Claude.
 
