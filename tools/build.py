@@ -37,6 +37,11 @@ for x in L:
     x.update(site=site(x['url']), min=fixed.get(x['url'], max(1, round(w / 230)) if w > 300 and x['kind'] not in ('book', 'explainer') else 0), pts=c.get('points', 0), hn=c.get('hn'))
     del x['site_']
     if not x['note']: del x['note']
+T, find = rows('top100.txt'), {(x['t'], x['by']): x for x in L}
+lost = [r for r in T if tuple(r) not in find]
+assert not lost, f'Not in the vault: {lost}. Correct these lines in content/top100.txt.'
+assert len(T) == len({tuple(r) for r in T}) == 100, f'content/top100.txt has {len(T)} lines, not 100 different ones.'
+for n, r in enumerate(T, 1): find[tuple(r)]['top'] = n
 assert len(L) > 700, 'Too few texts. Look at the files in content/.'
 json.dump(L, open('data/library.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'), indent=0)
 print(len(L), 'texts by', len({x['by'] for x in L}), 'authors on', len({x['site'] for x in L}), 'sites')

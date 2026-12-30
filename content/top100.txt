@@ -1,0 +1,102 @@
+# The Top 100, in sequence. Each line is title|author, exactly as in the other content files. The list must have 100 lines.
+# This is the choice of the owner. Do not change it in a normal update. If a title changes or a text leaves the vault, correct only that line.
+This Is Water|David Foster Wallace
+On the Shortness of Life|Seneca
+You and Your Research|Richard Hamming
+Letter from Birmingham Jail|Martin Luther King Jr.
+The Tail End|Tim Urban
+How to Do Great Work|Paul Graham
+Before I Go|Paul Kalanithi
+Politics and the English Language|George Orwell
+Stay Hungry, Stay Foolish|Steve Jobs
+The Psychology of Human Misjudgment|Charlie Munger
+Meditations|Marcus Aurelius
+Solitude and Leadership|William Deresiewicz
+A Letter to My Nephew|James Baldwin
+Cargo Cult Science|Richard Feynman
+Your Type Is a Dime a Dozen|Hunter S. Thompson
+The Psychology of Money|Morgan Housel
+Self-Reliance|Ralph Waldo Emerson
+Really Achieving Your Childhood Dreams|Randy Pausch
+Reality Has a Surprising Amount of Detail|John Salvatier
+I Love My Wife. My Wife Is Dead|Richard Feynman
+Life is Short|Paul Graham
+Hope, Despair and Memory|Elie Wiesel
+The Inner Ring|C. S. Lewis
+Nothing Good Gets Away|John Steinbeck
+Mechanical Watch|Bartosz Ciechanowski
+The Fringe Benefits of Failure|J. K. Rowling
+In Praise of Idleness|Bertrand Russell
+Good Genes Are Nice, but Joy Is Better|Liz Mineo
+I Am Prepared to Die|Nelson Mandela
+Learn to Say DO|Sol LeWitt
+Personal Renewal|John W. Gardner
+Nobel Lecture|Toni Morrison
+What You'll Wish You'd Known|Paul Graham
+George Saunders's Advice to Graduates|George Saunders
+Leverage Points|Donella Meadows
+The Apology of Socrates|Plato
+103 Bits of Advice I Wish I Had Known|Kevin Kelly
+Address at Rice University|John F. Kennedy
+Communication, Dream, Feeling: A Letter on Grief|Nick Cave
+Letters to a Young Poet: The First Letter|Rainer Maria Rilke
+We Are What We Choose|Jeff Bezos
+Walden|Henry David Thoreau
+How to Guarantee a Life of Misery|Charlie Munger
+Willingness to Look Stupid|Dan Luu
+Gettysburg Address|Abraham Lincoln
+The Evolution of Trust|Nicky Case
+To My Old Master|Jourdon Anderson
+Make Your Soul Grow|Kurt Vonnegut
+The Enchiridion|Epictetus
+The Mundanity of Excellence|Daniel Chambliss
+A Room of One's Own|Virginia Woolf
+Thanksgiving Letter|Warren Buffett
+What to the Slave Is the Fourth of July?|Frederick Douglass
+Do Things that Don't Scale|Paul Graham
+Why Explore Space?|Ernst Stuhlinger
+Tao Te Ching|Lao Tzu
+Ten Rules for Students and Teachers|Sister Corita Kent
+How Complex Systems Fail|Richard Cook
+Do Not Remain Nameless to Yourself|Richard Feynman
+1,000 True Fans|Kevin Kelly
+Nobel Lecture|Malala Yousafzai
+The Most Important Question of Your Life|Mark Manson
+Some Thoughts on the Real World by One Who Glimpsed It and Fled|Bill Watterson
+There's No Speed Limit|Derek Sivers
+The Poet and the World|Wisława Szymborska
+How to Pick a Career (That Actually Fits You)|Tim Urban
+The Importance of Stupidity in Scientific Research|Martin Schwartz
+A Left-Handed Commencement Address|Ursula K. Le Guin
+I, Pencil|Leonard Read
+Shooting an Elephant|George Orwell
+1987 Letter: Meet Mr. Market|Warren Buffett
+Depression Part Two|Allie Brosh
+Creative Thinking|Claude Shannon
+Citizenship in a Republic|Theodore Roosevelt
+How to Do Nothing|Jenny Odell
+Divine Dissatisfaction|Martha Graham
+If the Moon Were Only 1 Pixel|Josh Worth
+I am very real|Kurt Vonnegut
+Don't Eat Fortune's Cookie|Michael Lewis
+The Eight Secrets to a (Fairly) Fulfilled Life|Oliver Burkeman
+My Father's Suitcase|Orhan Pamuk
+We Don't Sell Saddles Here|Stewart Butterfield
+Make Your Bed|William H. McRaven
+In Event of Moon Disaster|William Safire
+Annihilation of Caste|B. R. Ambedkar
+How Do People Get New Ideas?|Isaac Asimov
+Write Till You Drop|Annie Dillard
+Banquet Speech|William Faulkner
+The Days Are Long but the Decades Are Short|Sam Altman
+Commencement Address to Wellesley|Nora Ephron
+Ten Things I Have Learned|Milton Glaser
+1997 Letter to Shareholders|Jeff Bezos
+Give Away Your Legos|Molly Graham
+The World As I See It|Albert Einstein
+The Struggle|Ben Horowitz
+As We May Think|Vannevar Bush
+How to Write|David Ogilvy
+An App Can Be a Home-Cooked Meal|Robin Sloan
+Computing Machinery and Intelligence|Alan Turing
+The Gift|Paul Buchheit

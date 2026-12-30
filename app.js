@@ -3,9 +3,9 @@
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';'), app = $('#app'), root = document.documentElement;
 const COURSE = window.COURSE_URL || '../topple/', calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-let A = [], F = {posts:[]}, st = {save:{}, theme:'', dealt:[]}, now = null;
+let A = [], F = {posts:[]}, st = {theme:'', dealt:[]}, now = null;
 try { Object.assign(st, JSON.parse(localStorage.getItem('oldnews') || '{}'), JSON.parse(localStorage.getItem('takefive') || '{}')); now = JSON.parse(sessionStorage.getItem('takefive') || 'null'); } catch {}
-const keep = () => { try { localStorage.setItem('takefive', JSON.stringify({save:st.save, theme:st.theme, dealt:st.dealt})); sessionStorage.setItem('takefive', JSON.stringify(now)); } catch {} };
+const keep = () => { try { localStorage.setItem('takefive', JSON.stringify({theme:st.theme, dealt:st.dealt})); sessionStorage.setItem('takefive', JSON.stringify(now)); } catch {} };
 const TOPIC = {start:['Start something', 'How to begin, find an idea, and get the first customers.'], craft:['Do good work', 'How careful people make things, from software to paintings.'], think:['Think well', 'How to see clearly, and how to change your mind.'], courage:['Courage', 'People who said or did the hard thing.'], people:['People', 'Friends, teams, enemies, and how to be kind.'], focus:['Focus', 'Attention, habits, and the art of doing one thing.'], lead:['Lead', 'How to guide a team without fear or noise.'], money:['Money', 'How to earn it, keep it, and not become its servant.'], time:['Time', 'Life is short. These texts help you to use it.'], hard:['Hard days', 'Read these when life hurts.'], ai:['AI engineering', 'How Anthropic, OpenAI, Meta, Pinterest, and others build AI systems.']};
 const KIND = {essay:'Essays', post:'Blog posts', letter:'Letters', memo:'Memos', speech:'Speeches', explainer:'Interactive explainers', guide:'Guides', book:'Free books', list:'Lists', paper:'Papers', research:'Research', story:'Stories', incident:'Incident reports', study:'Studies', interview:'Interviews'};
 const WHO = {founder:'Founders', investor:'Investors', writer:'Writers', artist:'Artists', designer:'Designers', scientist:'Scientists', engineer:'Engineers', philosopher:'Philosophers', leader:'Leaders', company:'Company blogs'};
@@ -25,8 +25,8 @@ const die = n => `<svg class="die" viewBox="0 0 32 32" aria-hidden="true"><rect 
 /* filters: the two main pages use the same ones */
 const NONE = {q:'', topic:'', kind:'', who:'', time:'', era:''}, C = {...NONE};
 let V = null;
-const SORT = {best:'Best first', pts:'Most popular', recent:'Newest first', old:'Oldest first', short:'Shortest first', title:'By title'};
-const BY = {pts:(a, b) => b.pts - a.pts, old:(a, b) => a.y - b.y, recent:(a, b) => b.y - a.y, short:(a, b) => (a.min || 1e4) - (b.min || 1e4), title:(a, b) => a.t.localeCompare(b.t)};
+const SORT = {best:'Best first', pts:'Most popular', recent:'Newest first', old:'Oldest first', short:'Shortest first', title:'By title'}, {best, ...REST} = SORT, RANK = {top:'Our sequence', ...REST};
+const BY = {top:(a, b) => a.top - b.top, pts:(a, b) => b.pts - a.pts, old:(a, b) => a.y - b.y, recent:(a, b) => b.y - a.y, short:(a, b) => (a.min || 1e4) - (b.min || 1e4), title:(a, b) => a.t.localeCompare(b.t)};
 const LONG = {5:x => x.min && x.min <= 5, 15:x => x.min && x.min <= 15, 30:x => x.min > 15 && x.min <= 45, 99:x => x.min > 45 || x.kind === 'book'};
 const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function find(data){
@@ -43,11 +43,10 @@ const used = () => Object.keys(NONE).some(k => C[k]);
 const pick = extra => `<div class="pick" role="search"><input type="search" data-k="q" class="${C.q ? 'on' : ''}" placeholder="Search" aria-label="Search" autocomplete="off" value="${esc(C.q)}">${sel('topic', 'All topics', TOPIC)}${sel('kind', 'All types', KIND)}${sel('who', 'All people', WHO)}${sel('time', 'Any length', TIME)}${sel('era', 'Any year', ERA)}${extra || ''}<button class="clear" id="clear" ${used() ? '' : 'hidden'}>Clear filters</button></div>`;
 
 /* one text, as a card or as a row */
-const mark = x => `<button class="keep" data-u="${esc(x.url)}" aria-pressed="${!!st.save[x.url]}" aria-label="Save: ${esc(x.t)}" title="Save"><svg viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2.500h16v20.500l-8-6-8 6z"/></svg></button>`;
 const link = x => `<a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t).replace(/\/(?=\w)/g, '/<wbr>')}</a>`;
 const by = x => `<p class="by"><a href="#by-${slug(x.by)}">${esc(x.by)}</a>, ${x.d ? esc(new Date(x.d + 'T12:00').toLocaleDateString('en-US', {month:'short', day:'numeric'})) : year(x.y)}</p>`;
-const card = x => `<li class="card"><p class="tag"><i style="--k:${DOT[C.topic || x.tags[0]]}"></i>${TOPIC[C.topic || x.tags[0]][0]}</p>${link(x)}${by(x)}<p class="note">${esc(x.note)}</p><div class="foot"><span>${[ONE[x.kind], long(x)].filter(Boolean).join(', ')}</span>${mark(x)}</div></li>`;
-const row = x => `<li class="row"><div class="main">${link(x)}${x.note ? `<p class="note">${esc(x.note)}</p>` : ''}</div>${by(x)}<p class="tag"><i style="--k:${DOT[x.tags[0]]}"></i><span>${[ONE[x.kind], long(x)].filter(Boolean).join(', ')}</span></p>${mark(x)}</li>`;
+const card = x => `<li class="card"><p class="tag"><i style="--k:${DOT[C.topic || x.tags[0]]}"></i>${TOPIC[C.topic || x.tags[0]][0]}</p>${link(x)}${by(x)}<p class="note">${esc(x.note)}</p><div class="foot"><span>${[ONE[x.kind], long(x)].filter(Boolean).join(', ')}</span></div></li>`;
+const row = x => `<li class="row">${V.rank ? `<b class="no">${x.top}</b>` : ''}<div class="main">${link(x)}${x.note ? `<p class="note">${esc(x.note)}</p>` : ''}</div>${by(x)}<p class="tag"><i style="--k:${DOT[x.tags[0]]}"></i><span>${[ONE[x.kind], long(x)].filter(Boolean).join(', ')}</span></p></li>`;
 
 /* Deal five texts. No text comes back until you have seen all the others. The five authors are different, and the topics too, if this is possible. */
 function deal(pool){
@@ -83,8 +82,8 @@ const FIVE = () => {
 
 /* a page with a list */
 function list(o){
-  V = {sort:'best', ...o};
-  app.innerHTML = `<section class="plain"><div class="say"><h1 tabindex="-1">${esc(V.h)}</h1><p>${V.p || ''}</p></div>${V.filters ? pick(`<select data-sort aria-label="Sequence">${Object.entries(SORT).map(([v, t]) => `<option value="${v}" ${V.sort === v ? 'selected' : ''}>${t}</option>`).join('')}</select>`) : ''}<p class="n" id="n" role="status"></p><ul class="rows"></ul></section>`; rows();
+  V = {sort:o.rank ? 'top' : 'best', ...o};
+  app.innerHTML = `<section class="plain"><div class="say"><h1 tabindex="-1">${esc(V.h)}</h1><p>${V.p || ''}</p></div>${V.filters ? pick(`<select data-sort aria-label="Sequence">${Object.entries(V.rank ? RANK : SORT).map(([v, t]) => `<option value="${v}" ${V.sort === v ? 'selected' : ''}>${t}</option>`).join('')}</select>`) : ''}<p class="n" id="n" role="status"></p><ul class="rows ${V.rank ? 'ranks' : ''}"></ul></section>`; rows();
 }
 function rows(){
   const a = V.filters ? order(find(V.data()), V.sort) : V.data();
@@ -93,9 +92,9 @@ function rows(){
 const vault = o => list({h:'The vault', p:`This is the full list. ${num(A.length)} texts by ${num(new Set(A.map(x => x.by)).size)} authors, from ${year(Math.min(...A.map(x => x.y)))} to today.`, data:() => A, filters:true, ...o});
 const P = {
   five:FIVE, vault:() => vault(),
+  top(){ list({h:'The Top 100', p:'If you read only 100 texts from the vault, read these. We selected them for all people, not only for people who work with technology.', data:() => A.filter(x => x.top), filters:true, rank:true}); },
   new(){ list({h:'New posts', p:`These come from ${F.blogs} engineering and research blogs. A small program looks for them each day.`, data:() => F.posts}); },
-  saved(){ const n = Object.keys(st.save).length; list({h:'Your saved texts', p:`This browser keeps your list.${n ? ' <button id="copy">Copy the list</button>' : ''}`, data:() => [...A, ...F.posts.filter(p => !A.some(x => x.url === p.url))].filter(x => st.save[x.url]).sort((a, b) => st.save[b.url] - st.save[a.url]), empty:'You have no saved texts. Press the ribbon on a text to save it.'}); },
-  about(){ V = {}; app.innerHTML = `<section class="plain"><div class="say"><h1 tabindex="-1">About Take Five</h1></div><div class="text"><p>There is too much to read, and most of it is only new. Take Five gives you five texts that are still good, and then it stops. You can press Shuffle when you want five more.</p><h2>How the shuffle works</h2><p>The five texts have five different authors and, if possible, five different topics. No text comes back until you have seen all the others. If you set a filter, the shuffle uses only the texts that agree with it. Press R on a keyboard to shuffle.</p><h2>How texts come into the vault</h2><p>People selected the texts, with the help of Claude. Each text must be free to read, and it must be useful for many years. We removed sites that ask for payment. If a link stops working, please report it on GitHub.</p><h2>The sequence in the vault</h2><p>“Most popular” uses points from Hacker News readers. Those readers prefer technology, so a great poem can have no points.</p><h2>The language</h2><p>Our notes use the main rules of ASD-STE100, Simplified Technical English. Sentences are short, so all people can understand them. No official body checked them. Titles keep their own words.</p><h2>Your data</h2><p>Your saved texts stay in this browser. The site has no account and no tracking. It gets its typefaces from Google Fonts.</p><h2>Rights</h2><p>Each author keeps all rights to the linked text. This site has only links and our own notes.</p></div></section>`; }
+  about(){ V = {}; app.innerHTML = `<section class="plain"><div class="say"><h1 tabindex="-1">About Take Five</h1></div><div class="text"><p>There is too much to read, and most of it is only new. Take Five gives you five texts that are still good, and then it stops. You can press Shuffle when you want five more.</p><h2>How the shuffle works</h2><p>The five texts have five different authors and, if possible, five different topics. No text comes back until you have seen all the others. If you set a filter, the shuffle uses only the texts that agree with it. Press R on a keyboard to shuffle.</p><h2>How texts come into the vault</h2><p>People selected the texts, with the help of Claude. Each text must be free to read, and it must be useful for many years. We removed sites that ask for payment. If a link stops working, please report it on GitHub.</p><h2>The Top 100</h2><p>This list is our opinion. It has short letters, famous speeches, and old books, and no author has more than four places. Votes and points have no effect on it.</p><h2>The sequence in the vault</h2><p>“Most popular” uses points from Hacker News readers. Those readers prefer technology, so a great poem can have no points.</p><h2>The language</h2><p>Our notes use the main rules of ASD-STE100, Simplified Technical English. Sentences are short, so all people can understand them. No official body checked them. Titles keep their own words.</p><h2>Your data</h2><p>The site has no account and no tracking. This browser remembers which texts you saw, so that the shuffle does not repeat them. It gets its typefaces from Google Fonts.</p><h2>Rights</h2><p>Each author keeps all rights to the linked text. This site has only links and our own notes.</p></div></section>`; }
 };
 /* addresses for one author, one site, one topic, one type, one group, or one period */
 const from = (k, v) => {
@@ -123,8 +122,6 @@ app.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.id === 'shuffle') shuffle(true);
   else if (b.id === 'clear') { Object.assign(C, NONE); $$('.pick [data-k]', app).forEach(x => { x.value = ''; x.classList.remove('on'); }); again(); $('.pick input').focus({preventScroll:true}); }
-  else if (b.dataset.u) { const u = b.dataset.u; if (st.save[u]) delete st.save[u]; else st.save[u] = Date.now(); keep(); b.setAttribute('aria-pressed', !!st.save[u]); }
-  else if (b.id === 'copy') { const t = V.data().map(x => `${x.t}, ${x.by}\n${x.url}`).join('\n\n'); navigator.clipboard?.writeText(t).then(() => b.textContent = 'Copied', () => b.textContent = 'Copy failed'); }
 });
 addEventListener('keydown', e => { if (e.key === 'r' && !e.metaKey && !e.ctrlKey && !e.altKey && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName) && V?.five && !$('#shuffle').hidden) shuffle(true); });
 const theme = () => { root.dataset.theme = st.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'); $('#theme').textContent = root.dataset.theme === 'dark' ? 'Light' : 'Dark'; color(now?.color || STAGE[0]); };

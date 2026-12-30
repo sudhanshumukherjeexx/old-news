@@ -14,7 +14,8 @@
 "site":"paulgraham.com",
 "min":52,
 "pts":1008,
-"hn":"36550615"
+"hn":"36550615",
+"top":6
 },
 {
 "t":"Do Things that Don't Scale",
@@ -30,7 +31,8 @@
 "site":"paulgraham.com",
 "min":19,
 "pts":1275,
-"hn":"6041765"
+"hn":"6041765",
+"top":54
 },
 {
 "t":"Founder Mode",
@@ -128,7 +130,8 @@
 "site":"paulgraham.com",
 "min":7,
 "pts":970,
-"hn":"10917446"
+"hn":"10917446",
+"top":21
 },
 {
 "t":"Maker's Schedule, Manager's Schedule",
@@ -177,7 +180,8 @@
 "site":"paulgraham.com",
 "min":22,
 "pts":54,
-"hn":"536485"
+"hn":"536485",
+"top":33
 },
 {
 "t":"How to Do What You Love",
@@ -455,7 +459,8 @@
 "site":"medium.com",
 "min":12,
 "pts":31,
-"hn":"16961656"
+"hn":"16961656",
+"top":82
 },
 {
 "t":"Stay Hungry, Stay Foolish",
@@ -472,7 +477,8 @@
 "site":"stevejobsarchive.com",
 "min":10,
 "pts":44,
-"hn":"46971248"
+"hn":"46971248",
+"top":9
 },
 {
 "t":"Make Something Wonderful",
@@ -556,7 +562,8 @@
 "site":"s2.q4cdn.com",
 "min":7,
 "pts":2,
-"hn":"31416309"
+"hn":"31416309",
+"top":92
 },
 {
 "t":"2016 Letter: Day 1",
@@ -689,7 +696,8 @@
 "site":"a16z.com",
 "min":10,
 "pts":0,
-"hn":null
+"hn":null,
+"top":95
 },
 {
 "t":"It's Time to Build",
@@ -885,7 +893,8 @@
 "site":"blog.samaltman.com",
 "min":6,
 "pts":1163,
-"hn":"9454440"
+"hn":"9454440",
+"top":89
 },
 {
 "t":"Reflecting on My Failure to Build a Billion-Dollar Company",
@@ -1021,7 +1030,8 @@
 "site":"berkshirehathaway.com",
 "min":16,
 "pts":399,
-"hn":"45882837"
+"hn":"45882837",
+"top":52
 },
 {
 "t":"Shareholder Letters, 1977 to Today",
@@ -1088,7 +1098,8 @@
 "site":"fs.blog",
 "min":107,
 "pts":3,
-"hn":"38583674"
+"hn":"38583674",
+"top":10
 },
 {
 "t":"A Lesson on Elementary Worldly Wisdom",
@@ -1121,7 +1132,8 @@
 "site":"jamesclear.com",
 "min":10,
 "pts":2,
-"hn":"25640764"
+"hn":"25640764",
+"top":43
 },
 {
 "t":"Dare to Be Great",
@@ -1154,7 +1166,8 @@
 "site":"collabfund.com",
 "min":35,
 "pts":0,
-"hn":null
+"hn":null,
+"top":16
 },
 {
 "t":"Ideas That Changed My Life",
@@ -1204,7 +1217,8 @@
 "site":"themarginalian.org",
 "min":11,
 "pts":0,
-"hn":null
+"hn":null,
+"top":30
 },
 {
 "t":"Just Slap Something On It",
@@ -1237,7 +1251,8 @@
 "site":"rilkepoetry.com",
 "min":5,
 "pts":0,
-"hn":null
+"hn":null,
+"top":40
 },
 {
 "t":"I Would Like to Be Paid Like a Plumber",
@@ -1288,7 +1303,8 @@
 "site":"themarginalian.org",
 "min":7,
 "pts":0,
-"hn":null
+"hn":null,
+"top":57
 },
 {
 "t":"Your Type Is a Dime a Dozen",
@@ -1304,7 +1320,8 @@
 "site":"fs.blog",
 "min":7,
 "pts":2,
-"hn":"43006847"
+"hn":"43006847",
+"top":15
 },
 {
 "t":"The Skills of Leonardo da Vinci",
@@ -1338,7 +1355,8 @@
 "site":"news.lettersofnote.com",
 "min":2,
 "pts":0,
-"hn":null
+"hn":null,
+"top":48
 },
 {
 "t":"People Simply Empty Out",
@@ -1371,7 +1389,8 @@
 "site":"news.lettersofnote.com",
 "min":2,
 "pts":0,
-"hn":null
+"hn":null,
+"top":24
 },
 {
 "t":"How to Write",
@@ -1387,7 +1406,8 @@
 "site":"themarginalian.org",
 "min":6,
 "pts":0,
-"hn":null
+"hn":null,
+"top":97
 },
 {
 "t":"Politics and the English Language",
@@ -1404,7 +1424,8 @@
 "site":"orwellfoundation.com",
 "min":25,
 "pts":121,
-"hn":"34277254"
+"hn":"34277254",
+"top":8
 },
 {
 "t":"Why I Write",
@@ -1437,7 +1458,8 @@
 "site":"archive.nytimes.com",
 "min":9,
 "pts":0,
-"hn":null
+"hn":null,
+"top":87
 },
 {
 "t":"A Letter to My Nephew",
@@ -1454,7 +1476,8 @@
 "site":"progressive.org",
 "min":15,
 "pts":0,
-"hn":null
+"hn":null,
+"top":13
 },
 {
 "t":"Nobel Lecture",
@@ -1471,7 +1494,8 @@
 "site":"nobelprize.org",
 "min":13,
 "pts":0,
-"hn":null
+"hn":null,
+"top":32
 },
 {
 "t":"Nobel Lecture",
@@ -1521,7 +1545,8 @@
 "site":"web.mit.edu",
 "min":13,
 "pts":195,
-"hn":"38751452"
+"hn":"38751452",
+"top":63
 },
 {
 "t":"Divine Dissatisfaction",
@@ -1538,7 +1563,8 @@
 "site":"themarginalian.org",
 "min":7,
 "pts":0,
-"hn":null
+"hn":null,
+"top":76
 },
 {
 "t":"Ten Principles for Good Design",
@@ -1587,7 +1613,8 @@
 "site":"jamesclear.com",
 "min":13,
 "pts":0,
-"hn":null
+"hn":null,
+"top":73
 },
 {
 "t":"You and Your Research",
@@ -1604,7 +1631,8 @@
 "site":"cs.virginia.edu",
 "min":63,
 "pts":186,
-"hn":"35776480"
+"hn":"35776480",
+"top":3
 },
 {
 "t":"Cargo Cult Science",
@@ -1620,7 +1648,8 @@
 "site":"calteches.library.caltech.edu",
 "min":17,
 "pts":174,
-"hn":"35041549"
+"hn":"35041549",
+"top":14
 },
 {
 "t":"Do Not Remain Nameless to Yourself",
@@ -1637,7 +1666,8 @@
 "site":"fs.blog",
 "min":3,
 "pts":782,
-"hn":"23808400"
+"hn":"23808400",
+"top":59
 },
 {
 "t":"I Love My Wife. My Wife Is Dead",
@@ -1654,7 +1684,8 @@
 "site":"themarginalian.org",
 "min":16,
 "pts":450,
-"hn":"40521963"
+"hn":"40521963",
+"top":20
 },
 {
 "t":"How Do People Get New Ideas?",
@@ -1671,7 +1702,8 @@
 "site":"technologyreview.com",
 "min":10,
 "pts":5,
-"hn":"28441767"
+"hn":"28441767",
+"top":86
 },
 {
 "t":"Does One Have to Be a Genius to Do Maths?",
@@ -1705,7 +1737,8 @@
 "site":"journals.biologists.com",
 "min":4,
 "pts":92,
-"hn":"31977918"
+"hn":"31977918",
+"top":67
 },
 {
 "t":"Augmenting Long-term Memory",
@@ -1738,7 +1771,8 @@
 "site":"w3.org",
 "min":36,
 "pts":0,
-"hn":null
+"hn":null,
+"top":96
 },
 {
 "t":"The Humble Programmer",
@@ -1822,7 +1856,8 @@
 "site":"johnsalvatier.org",
 "min":10,
 "pts":699,
-"hn":"16184255"
+"hn":"16184255",
+"top":19
 },
 {
 "t":"Willingness to Look Stupid",
@@ -1839,7 +1874,8 @@
 "site":"danluu.com",
 "min":25,
 "pts":1859,
-"hn":"28942189"
+"hn":"28942189",
+"top":44
 },
 {
 "t":"95%-ile Isn't That Good",
@@ -2076,7 +2112,8 @@
 "site":"how.complexsystems.fail",
 "min":9,
 "pts":389,
-"hn":"49409473"
+"hn":"49409473",
+"top":58
 },
 {
 "t":"Leverage Points",
@@ -2093,7 +2130,8 @@
 "site":"donellameadows.org",
 "min":43,
 "pts":114,
-"hn":"17764576"
+"hn":"17764576",
+"top":35
 },
 {
 "t":"The Tyranny of Structurelessness",
@@ -2126,7 +2164,8 @@
 "site":"fee.org",
 "min":17,
 "pts":6,
-"hn":"35494372"
+"hn":"35494372",
+"top":69
 },
 {
 "t":"On the Shortness of Life",
@@ -2142,7 +2181,8 @@
 "site":"standardebooks.org",
 "min":46,
 "pts":0,
-"hn":null
+"hn":null,
+"top":2
 },
 {
 "t":"Meditations",
@@ -2159,7 +2199,8 @@
 "site":"standardebooks.org",
 "min":240,
 "pts":0,
-"hn":null
+"hn":null,
+"top":11
 },
 {
 "t":"The Enchiridion",
@@ -2176,7 +2217,8 @@
 "site":"classics.mit.edu",
 "min":0,
 "pts":4,
-"hn":"15941905"
+"hn":"15941905",
+"top":49
 },
 {
 "t":"Self-Reliance",
@@ -2193,7 +2235,8 @@
 "site":"emersoncentral.com",
 "min":54,
 "pts":0,
-"hn":null
+"hn":null,
+"top":17
 },
 {
 "t":"Self-Made Men",
@@ -2227,7 +2270,8 @@
 "site":"africa.upenn.edu",
 "min":30,
 "pts":481,
-"hn":"46683205"
+"hn":"46683205",
+"top":4
 },
 {
 "t":"Address at Rice University",
@@ -2244,7 +2288,8 @@
 "site":"rice.edu",
 "min":10,
 "pts":0,
-"hn":null
+"hn":null,
+"top":38
 },
 {
 "t":"Citizenship in a Republic",
@@ -2260,7 +2305,8 @@
 "site":"presidency.ucsb.edu",
 "min":40,
 "pts":0,
-"hn":null
+"hn":null,
+"top":74
 },
 {
 "t":"Personal Renewal",
@@ -2277,7 +2323,8 @@
 "site":"pbs.org",
 "min":18,
 "pts":46,
-"hn":"521223"
+"hn":"521223",
+"top":31
 },
 {
 "t":"The Inner Ring",
@@ -2294,7 +2341,8 @@
 "site":"lewissociety.org",
 "min":16,
 "pts":184,
-"hn":"38696764"
+"hn":"38696764",
+"top":23
 },
 {
 "t":"Make Your Bed",
@@ -2311,7 +2359,8 @@
 "site":"news.utexas.edu",
 "min":15,
 "pts":0,
-"hn":null
+"hn":null,
+"top":83
 },
 {
 "t":"The Fringe Benefits of Failure",
@@ -2328,7 +2377,8 @@
 "site":"news.harvard.edu",
 "min":13,
 "pts":0,
-"hn":null
+"hn":null,
+"top":26
 },
 {
 "t":"George Saunders's Advice to Graduates",
@@ -2344,7 +2394,8 @@
 "site":"archive.nytimes.com",
 "min":8,
 "pts":0,
-"hn":null
+"hn":null,
+"top":34
 },
 {
 "t":"This Is Water",
@@ -2361,7 +2412,8 @@
 "site":"fs.blog",
 "min":17,
 "pts":11,
-"hn":"43950280"
+"hn":"43950280",
+"top":1
 },
 {
 "t":"Before I Go",
@@ -2378,7 +2430,8 @@
 "site":"stanmed.stanford.edu",
 "min":7,
 "pts":0,
-"hn":null
+"hn":null,
+"top":7
 },
 {
 "t":"The Mundanity of Excellence",
@@ -2395,7 +2448,8 @@
 "site":"fermatslibrary.com",
 "min":35,
 "pts":115,
-"hn":"18442600"
+"hn":"18442600",
+"top":50
 },
 {
 "t":"Structured Procrastination",
@@ -2428,7 +2482,8 @@
 "site":"kk.org",
 "min":3,
 "pts":1109,
-"hn":"31199300"
+"hn":"31199300",
+"top":37
 },
 {
 "t":"1,000 True Fans",
@@ -2445,7 +2500,8 @@
 "site":"kk.org",
 "min":21,
 "pts":259,
-"hn":"34130726"
+"hn":"34130726",
+"top":60
 },
 {
 "t":"You Are Not Late",
@@ -2479,7 +2535,8 @@
 "site":"waitbutwhy.com",
 "min":5,
 "pts":64,
-"hn":"28239424"
+"hn":"28239424",
+"top":5
 },
 {
 "t":"How to Pick a Career (That Actually Fits You)",
@@ -2495,7 +2552,8 @@
 "site":"waitbutwhy.com",
 "min":70,
 "pts":39,
-"hn":"16831623"
+"hn":"16831623",
+"top":66
 },
 {
 "t":"Taming the Mammoth",
@@ -2528,7 +2586,8 @@
 "site":"theguardian.com",
 "min":8,
 "pts":18,
-"hn":"31468956"
+"hn":"31468956",
+"top":80
 },
 {
 "t":"Hell Yeah or No",
@@ -2562,7 +2621,8 @@
 "site":"sive.rs",
 "min":0,
 "pts":671,
-"hn":"32497780"
+"hn":"32497780",
+"top":64
 },
 {
 "t":"How to Understand Things",
@@ -2662,7 +2722,8 @@
 "site":"theamericanscholar.org",
 "min":26,
 "pts":200,
-"hn":"1476425"
+"hn":"1476425",
+"top":12
 },
 {
 "t":"Good Genes Are Nice, but Joy Is Better",
@@ -2678,7 +2739,8 @@
 "site":"news.harvard.edu",
 "min":9,
 "pts":442,
-"hn":"14814970"
+"hn":"14814970",
+"top":28
 },
 {
 "t":"Which Study Strategies Make the Grade?",
@@ -2745,7 +2807,8 @@
 "site":"ursulakleguin.com",
 "min":6,
 "pts":0,
-"hn":null
+"hn":null,
+"top":68
 },
 {
 "t":"Commencement Address to Wellesley",
@@ -2762,7 +2825,8 @@
 "site":"wellesley.edu",
 "min":12,
 "pts":0,
-"hn":null
+"hn":null,
+"top":90
 },
 {
 "t":"Lessons from the Years of The Marginalian",
@@ -2829,7 +2893,8 @@
 "site":"courses.cs.umbc.edu",
 "min":52,
 "pts":5,
-"hn":"49349673"
+"hn":"49349673",
+"top":99
 },
 {
 "t":"The Bitter Lesson",
@@ -2879,7 +2944,8 @@
 "site":"news.lettersofnote.com",
 "min":5,
 "pts":0,
-"hn":null
+"hn":null,
+"top":47
 },
 {
 "t":"Why Explore Space?",
@@ -2895,7 +2961,8 @@
 "site":"news.lettersofnote.com",
 "min":13,
 "pts":2,
-"hn":"37532419"
+"hn":"37532419",
+"top":55
 },
 {
 "t":"Kelly's 14 Rules",
@@ -2946,7 +3013,8 @@
 "site":"archives.gov",
 "min":0,
 "pts":2,
-"hn":"47559353"
+"hn":"47559353",
+"top":84
 },
 {
 "t":"Simple Sabotage Field Manual",
@@ -3065,7 +3133,8 @@
 "site":"berkshirehathaway.com",
 "min":54,
 "pts":0,
-"hn":null
+"hn":null,
+"top":71
 },
 {
 "t":"1996 Letter: The Inevitables",
@@ -3149,7 +3218,8 @@
 "site":"review.firstround.com",
 "min":18,
 "pts":141,
-"hn":"28833628"
+"hn":"28833628",
+"top":93
 },
 {
 "t":"How Superhuman Built an Engine to Find Product/Market Fit",
@@ -3547,7 +3617,8 @@
 "site":"nobelprize.org",
 "min":3,
 "pts":42,
-"hn":"28367489"
+"hn":"28367489",
+"top":88
 },
 {
 "t":"Banquet Speech",
@@ -3579,7 +3650,8 @@
 "site":"nobelprize.org",
 "min":9,
 "pts":0,
-"hn":null
+"hn":null,
+"top":65
 },
 {
 "t":"The Solitude of Latin America",
@@ -3660,7 +3732,8 @@
 "site":"nobelprize.org",
 "min":28,
 "pts":0,
-"hn":null
+"hn":null,
+"top":81
 },
 {
 "t":"Nobel Lecture",
@@ -3709,7 +3782,8 @@
 "site":"nobelprize.org",
 "min":12,
 "pts":0,
-"hn":null
+"hn":null,
+"top":22
 },
 {
 "t":"Nobel Lecture",
@@ -3742,7 +3816,8 @@
 "site":"nobelprize.org",
 "min":10,
 "pts":0,
-"hn":null
+"hn":null,
+"top":61
 },
 {
 "t":"Poverty Is a Threat to Peace",
@@ -3825,7 +3900,8 @@
 "site":"avalon.law.yale.edu",
 "min":2,
 "pts":0,
-"hn":null
+"hn":null,
+"top":45
 },
 {
 "t":"Second Inaugural Address",
@@ -3858,7 +3934,8 @@
 "site":"un.org",
 "min":48,
 "pts":0,
-"hn":null
+"hn":null,
+"top":29
 },
 {
 "t":"What to the Slave Is the Fourth of July?",
@@ -3874,7 +3951,8 @@
 "site":"teachingamericanhistory.org",
 "min":14,
 "pts":4,
-"hn":"31977886"
+"hn":"31977886",
+"top":53
 },
 {
 "t":"Farewell Address",
@@ -3908,7 +3986,8 @@
 "site":"princeton.edu",
 "min":0,
 "pts":3,
-"hn":"21682653"
+"hn":"21682653",
+"top":41
 },
 {
 "t":"Don't Eat Fortune's Cookie",
@@ -3925,7 +4004,8 @@
 "site":"princeton.edu",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":79
 },
 {
 "t":"The Ten Suggestions",
@@ -3959,7 +4039,8 @@
 "site":"cs.cmu.edu",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":18
 },
 {
 "t":"The Power of the Powerless",
@@ -3993,7 +4074,8 @@
 "site":"classics.mit.edu",
 "min":50,
 "pts":2,
-"hn":"29399681"
+"hn":"29399681",
+"top":36
 },
 {
 "t":"Letter to Menoeceus",
@@ -4044,7 +4126,8 @@
 "site":"gutenberg.org",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":56
 },
 {
 "t":"Essays",
@@ -4109,7 +4192,8 @@
 "site":"gutenberg.org",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":42
 },
 {
 "t":"The American Scholar",
@@ -4192,7 +4276,8 @@
 "site":"ccnmtl.columbia.edu",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":85
 },
 {
 "t":"A Room of One's Own",
@@ -4209,7 +4294,8 @@
 "site":"gutenberg.net.au",
 "min":0,
 "pts":0,
-"hn":null
+"hn":null,
+"top":51
 },
 {
 "t":"In Praise of Idleness",
@@ -4225,7 +4311,8 @@
 "site":"libcom.org",
 "min":22,
 "pts":0,
-"hn":null
+"hn":null,
+"top":27
 },
 {
 "t":"Shooting an Elephant",
@@ -4242,7 +4329,8 @@
 "site":"orwellfoundation.com",
 "min":15,
 "pts":113,
-"hn":"29156361"
+"hn":"29156361",
+"top":70
 },
 {
 "t":"Notes on Nationalism",
@@ -4325,7 +4413,8 @@
 "site":"miltonglaser.com",
 "min":0,
 "pts":2,
-"hn":"23592206"
+"hn":"23592206",
+"top":91
 },
 {
 "t":"Design and the Play Instinct",
@@ -4407,7 +4496,8 @@
 "site":"robinsloan.com",
 "min":7,
 "pts":1051,
-"hn":"38877423"
+"hn":"38877423",
+"top":98
 },
 {
 "t":"A Brief History and Ethos of the Digital Garden",
@@ -4456,7 +4546,8 @@
 "site":"medium.com",
 "min":0,
 "pts":215,
-"hn":"19866008"
+"hn":"19866008",
+"top":75
 },
 {
 "t":"Twelve Virtues of Rationality",
@@ -4657,7 +4748,8 @@
 "site":"markmanson.net",
 "min":9,
 "pts":0,
-"hn":null
+"hn":null,
+"top":62
 },
 {
 "t":"Your Life in Weeks",
@@ -5507,7 +5599,8 @@
 "site":"ncase.me",
 "min":0,
 "pts":449,
-"hn":"44031535"
+"hn":"44031535",
+"top":46
 },
 {
 "t":"How to Remember Anything Forever-ish",
@@ -5571,7 +5664,8 @@
 "site":"joshworth.com",
 "min":0,
 "pts":936,
-"hn":"44266828"
+"hn":"44266828",
+"top":77
 },
 {
 "t":"How to Build a Low-Tech Website",
@@ -5652,7 +5746,8 @@
 "site":"theredhandfiles.com",
 "min":2,
 "pts":0,
-"hn":null
+"hn":null,
+"top":39
 },
 {
 "t":"Laws of UX",
@@ -5813,7 +5908,8 @@
 "site":"ciechanow.ski",
 "min":0,
 "pts":4298,
-"hn":"31261533"
+"hn":"31261533",
+"top":25
 },
 {
 "t":"Moon",
@@ -6491,7 +6587,8 @@
 "site":"fs.blog",
 "min":5,
 "pts":943,
-"hn":"3776040"
+"hn":"3776040",
+"top":78
 },
 {
 "t":"Maybe the default settings are too high",
@@ -7399,7 +7496,8 @@
 "site":"paulbuchheit.blogspot.com",
 "min":7,
 "pts":669,
-"hn":"4934739"
+"hn":"4934739",
+"top":100
 },
 {
 "t":"What do executives do, anyway?",
@@ -12331,7 +12429,8 @@
 "site":"hyperboleandahalf.blogspot.com",
 "min":45,
 "pts":113,
-"hn":"18893198"
+"hn":"18893198",
+"top":72
 },
 {
 "t":"Letter to Fanny McCullough",
@@ -12461,7 +12560,8 @@
 "site":"history.aip.org",
 "min":4,
 "pts":0,
-"hn":null
+"hn":null,
+"top":94
 },
 {
 "t":"Habit",

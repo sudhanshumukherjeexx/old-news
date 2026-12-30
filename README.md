@@ -14,11 +14,11 @@ You can find Paul Graham, Warren Buffett, Steve Jobs, NASA memos, Nobel lectures
 
 - **Five:** read five random texts. Press **Shuffle** for five more. No text comes back until you have seen all the others.
 - **Filters:** select a topic, a type, a group of people, a length, or a period. Then the shuffle uses only those texts.
+- **[Top 100](https://sudhanshumukherjeexx.github.io/old-news/#top):** see the 100 texts that we think are the best for all people.
 - **Vault:** see the full list, and sort it.
 - **New:** see recent posts from 33 engineering blogs.
-- **Saved:** press the ribbon to keep a text for later.
 
-On a computer, press `R` to shuffle. There is no account and no tracking. Your list stays in your browser.
+On a computer, press `R` to shuffle. There is no account and no tracking.
 
 [![The vault: a list of all the texts with filters above it](docs/vault.png)](https://sudhanshumukherjeexx.github.io/old-news/#vault)
 
@@ -82,6 +82,7 @@ The site is plain HTML, CSS, and JavaScript. There is no framework and no build 
 | File | Contents |
 | --- | --- |
 | `content/` | The lists of texts. Change these files. |
+| `content/top100.txt` | The Top 100, in sequence. |
 | `data/library.json` | The library that the site reads. `tools/build.py` makes this file. |
 | `data/fresh.json` | The new blog posts. `tools/refresh.py` makes this file. |
 | `app.js`, `style.css` | The pages |
