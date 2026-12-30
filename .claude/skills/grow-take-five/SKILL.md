@@ -1,6 +1,6 @@
 ---
 name: grow-take-five
-description: Find new essays, blog posts, letters, memos and speeches, and add the good ones to the vault of Take Five, the reading site on GitHub (sudhanshumukherjeexx/take-five, old name old-news). Use it for "grow the vault", "add more blogs", "update Take Five", "find new things to read", "update the reading site or the news site", or when the user sends a link or an author that belongs in the vault.
+description: Find, read and add good new essays, blogs, letters and memos to the vault of Take Five (old name Old News), the reading site on GitHub. Use for "grow the vault", "add more blogs", "update the reading site", or a link or author to add.
 ---
 
 # Grow the Take Five vault
@@ -85,7 +85,7 @@ If a letter or essay moved, put the new address in the content file. Then add `n
 
 ## 6. Put it live
 
-If the number of texts in `README.md` or in `index.html` ("more than 800") is far from the truth, correct it. Then commit with a message such as `Add 32 texts to the vault`, and push to `main`. If the push is refused, run `git pull --rebase` and push again, because a robot also commits here each day. GitHub Pages shows the change after one or two minutes. Open `data/library.json` on the live site and check that it has the new number.
+`build.py` corrects the numbers in `README.md`. Correct "more than 900" in `index.html` when the vault passes the next hundred. Then commit with a message such as `Add 32 texts to the vault`, and push to `main`. If the push is refused, run `git pull --rebase` and push again, because a robot also commits here each day. GitHub Pages shows the change after one or two minutes. Open `data/library.json` on the live site and check that it has the new number.
 
 ## 7. Report
 
