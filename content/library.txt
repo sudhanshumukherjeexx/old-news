@@ -1,0 +1,336 @@
+# title|author|year|type|who|tags|url|note (texts that people voted to the top of Hacker News; a note is optional)
+Mechanical Watch|Bartosz Ciechanowski|2022|explainer|scientist|think|https://ciechanow.ski/mechanical-watch/|
+Moon|Bartosz Ciechanowski|2024|explainer|scientist|think|https://ciechanow.ski/moon/|
+Sound|Bartosz Ciechanowski|2022|explainer|scientist|think|https://ciechanow.ski/sound/|
+Bicycle|Bartosz Ciechanowski|2023|explainer|scientist|think|https://ciechanow.ski/bicycle/|
+GPS|Bartosz Ciechanowski|2022|explainer|scientist|think|https://ciechanow.ski/gps/|
+Gears|Bartosz Ciechanowski|2020|explainer|scientist|think|https://ciechanow.ski/gears/|
+Airfoil|Bartosz Ciechanowski|2024|explainer|scientist|think|https://ciechanow.ski/airfoil/|
+Internal Combustion Engine|Bartosz Ciechanowski|2021|explainer|scientist|think|https://ciechanow.ski/internal-combustion-engine/|
+Cameras and Lenses|Bartosz Ciechanowski|2020|explainer|scientist|think|https://ciechanow.ski/cameras-and-lenses/|
+Goodbye, Clean Code|Dan Abramov|2020|post|engineer|craft|https://overreacted.io/goodbye-clean-code/|
+We only hire the trendiest|Dan Luu|2016|post|engineer|people|http://danluu.com/programmer-moneyball/|
+Visualizing Algorithms|Mike Bostock|2014|explainer|designer|craft|http://bost.ocks.org/mike/algorithms/|
+My productivity app for the past 12 years has been a single .txt file|Jeff Huang|2020|essay|scientist|focus,time|https://jeffhuang.com/productivity_text_file/|
+100 years of whatever this will be|Avery Pennarun|2021|essay|founder|time|https://apenwarr.ca/log/20211201|
+How I ship projects at big tech companies|Sean Goedecke|2024|post|engineer|craft|https://www.seangoedecke.com/how-to-ship/|
+LLMs reward expertise|Sean Goedecke|2026|post|engineer|craft|https://www.seangoedecke.com/llms-reward-expertise/|
+Memory Allocation|Sam Rose|2023|explainer|engineer|craft|https://samwho.dev/memory-allocation/|
+Architecture.md|Alex Kladov|2021|post|engineer|craft|https://matklad.github.io//2021/02/06/ARCHITECTURE.md.html|
+No meetings, no deadlines, no full-time employees|Sahil Lavingia|2021|essay|founder|focus,time|https://sahillavingia.com/work|
+This Page is Designed to Last|Jeff Huang|2019|essay|scientist|craft|https://jeffhuang.com/designed_to_last/|
+The Daredevil Camera|Venkatesh Rao|2016|essay|writer|think|http://www.ribbonfarm.com/2016/06/29/the-daredevil-camera/|
+Sanding UI|Jim Nielsen|2024|essay|designer|craft|https://blog.jim-nielsen.com/2024/sanding-ui/|
+The web sucks if you have a slow connection|Dan Luu|2017|post|engineer|craft|https://danluu.com/web-bloat/|
+Productivity|Sam Altman|2018|essay|founder|focus|https://blog.samaltman.com/productivity|
+Things you notice when you quit the news|David Cain|2016|essay|writer|focus|https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/|
+Embrace the Grind|Jacob Kaplan-Moss|2021|post|engineer|time|https://jacobian.org/2021/apr/7/embrace-the-grind/|
+Making Hard Things Easy|Julia Evans|2023|post|engineer|hard|https://jvns.ca/blog/2023/10/06/new-talk--making-hard-things-easy/|
+Do the simplest thing that could possibly work|Sean Goedecke|2025|post|engineer|craft|https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/|
+Undervalued Engineering Skills: Writing Well|Gergely Orosz|2019|post|engineer|craft|https://blog.pragmaticengineer.com/on-writing-well/|
+When your coworker does great work, tell their manager|Julia Evans|2020|post|engineer|people,lead|https://jvns.ca/blog/2020/07/14/when-your-coworker-does-great-work-tell-their-manager/|
+Developers’ side projects|Joel Spolsky|2016|essay|founder|start|https://www.joelonsoftware.com/2016/12/09/developers-side-projects/|
+I should have loved biology|James Somers|2022|essay|writer|think|https://jsomers.net/i-should-have-loved-biology/|
+How I went from $100-an-hour programming to $X0,000-a-week consulting|Patrick McKenzie|2012|essay|founder|craft,time|https://training.kalzumeus.com/newsletters/archive/consulting_1|
+Frighteningly Ambitious Startup Ideas|Paul Graham|2012|essay|founder|start,think|http://paulgraham.com/ambitious.html|
+Data structures and algorithms I actually used while working at tech companies|Gergely Orosz|2020|post|engineer|craft|https://blog.pragmaticengineer.com/data-structures-and-algorithms-i-actually-used-day-to-day/|
+The cognitive costs of air pollution|Patrick Collison|2019|essay|founder|start|https://patrickcollison.com/pollution|
+Programming books you might want to consider reading|Dan Luu|2016|post|engineer|craft,think|http://danluu.com/programming-books/|
+We are destroying software|Salvatore Sanfilippo|2025|post|engineer|craft|https://antirez.com/news/145|
+If you're remote, ramble|Steph Ango|2025|essay|designer|people|https://stephango.com/ramblings|
+Underrated Reasons to Be Thankful|Dynomight|2021|essay|writer|think|https://dynomight.net/thanks/|
+Bullshit Jobs|Scott Alexander|2018|essay|writer|think|http://slatestarcodex.com/2018/08/29/bullst-jobs-part-1-of-%E2%88%9E/|
+Good system design|Sean Goedecke|2025|post|engineer|craft|https://www.seangoedecke.com/good-system-design/|
+I am very real|Kurt Vonnegut|1973|letter|writer|think|http://www.lettersofnote.com/2012/03/i-am-very-real.html|
+Maybe the default settings are too high|David Cain|2025|essay|writer|time|https://www.raptitude.com/2025/12/maybe-the-default-settings-are-too-high/|
+Software Disenchantment|Nikita Prokopov|2018|essay|designer|craft|https://tonsky.me/blog/disenchantment/|
+We should be more ambitious with the software we build|Dan Luu|2026|post|engineer|craft,courage|https://danluu.com/ambitious/|
+We’re all just temporarily abled|Jim Nielsen|2023|essay|designer|craft|https://blog.jim-nielsen.com/2023/temporarily-abled/|
+SQL queries don't start with SELECT|Julia Evans|2019|post|engineer|craft|https://jvns.ca/blog/2019/10/03/sql-queries-don-t-start-with-select/|
+The HTTP crash course nobody asked for|Amos Wenger|2022|post|engineer|craft|https://fasterthanli.me/articles/the-http-crash-course-nobody-asked-for|
+Crazy New Ideas|Paul Graham|2021|essay|founder|start,think|http://paulgraham.com/newideas.html|
+You are what you read, even if you don't always remember it|Jim Nielsen|2024|essay|designer|think|https://blog.jim-nielsen.com/2024/you-are-what-you-read/|
+Curves and Surfaces|Bartosz Ciechanowski|2021|explainer|scientist|think|https://ciechanow.ski/curves-and-surfaces/|
+Some tiny personal programs I've written|Julia Evans|2022|post|engineer|craft|https://jvns.ca/blog/2022/03/08/tiny-programs/|
+I like 'em thick: an apology to my English teachers|Adam Mastroianni|2026|essay|scientist|think|https://www.experimental-history.com/p/i-like-em-thick|
+Every Frame Perfect|Nikita Prokopov|2026|essay|designer|craft|https://tonsky.me/blog/every-frame-perfect/|
+Writing one sentence per line|Derek Sivers|2022|essay|founder|craft|https://sive.rs/1s|
+Why is it hard to buy things that work well?|Dan Luu|2022|post|engineer|hard|https://danluu.com/nothing-works/|
+Plans you're not supposed to talk about|Dynomight|2021|essay|writer|think|https://dynomight.net/plans/|
+Bored People Quit|Michael Lopp|2011|essay|leader|people|http://www.randsinrepose.com/archives/2011/07/12/bored_people_quit.html|
+A Brief Rant on the Future of Interaction Design|Bret Victor|2011|essay|designer|craft,time|http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/|
+Don't End the Week with Nothing|Patrick McKenzie|2014|essay|founder|focus,time|https://training.kalzumeus.com/newsletters/archive/do-not-end-the-week-with-nothing|
+Monolith First|Martin Fowler|2015|post|engineer|craft|https://martinfowler.com/bliki/MonolithFirst.html|
+Mistakes engineers make in large established codebases|Sean Goedecke|2025|post|engineer|craft|https://www.seangoedecke.com/large-established-codebases/|
+Software Architecture Guide|Martin Fowler|2019|post|engineer|craft|https://martinfowler.com/architecture/|
+Teaching is a slow process of becoming everything you hate|Dynomight|2022|essay|writer|think|https://dynomight.net/teaching/|
+Investing for Geeks|Patrick McKenzie|2016|essay|founder|start,money|https://training.kalzumeus.com/newsletters/archive/investing-for-geeks?__s=esaiz3kazigwidftsigk|
+What “work” looks like|Jim Nielsen|2022|essay|designer|craft|https://blog.jim-nielsen.com/2022/what-work-looks-like/|
+Qualities that I believe make the most difference in programmers’ productivity|Salvatore Sanfilippo|2017|post|engineer|craft,focus|http://antirez.com/news/112|
+How People Get Rich Now|Paul Graham|2021|essay|founder|start,money|http://paulgraham.com/richnow.html|
+Individuals Matter|Dan Luu|2021|post|engineer|craft|https://danluu.com/people-matter/|
+What I learned as a hired consultant to autodidact physicists|Aeon|2016|essay|writer|think,people|https://aeon.co/ideas/what-i-learned-as-a-hired-consultant-for-autodidact-physicists|
+Face it: you're a crazy person|Adam Mastroianni|2025|essay|scientist|courage|https://www.experimental-history.com/p/face-it-youre-a-crazy-person|
+The gift of it's your problem now|Avery Pennarun|2021|essay|founder|start|https://apenwarr.ca/log/20211229|
+Things I Don’t Know as of 2018|Dan Abramov|2018|post|engineer|think|https://overreacted.io/things-i-dont-know-as-of-2018/|
+Keyboard latency|Dan Luu|2017|post|engineer|craft|https://danluu.com/keyboard-latency/|
+How to earn a billion dollars|Paul Graham|2026|essay|founder|start|https://paulgraham.com/earn.html|
+Write plain text files|Derek Sivers|2022|essay|founder|craft,focus|https://sive.rs/plaintext|
+Taking a break from social media makes you happier and less anxious|Cal Newport|2022|essay|scientist|focus|https://www.calnewport.com/blog/2022/05/16/taking-a-break-from-social-media-makes-you-happier-and-less-anxious/|
+HN comments are underrated|Dan Luu|2016|post|engineer|craft|http://danluu.com/hn-comments/|
+Up and Down the Ladder of Abstraction|Bret Victor|2011|essay|designer|think|http://worrydream.com/LadderOfAbstraction/|
+HR is not your friend, and other things I think you should know|Rachel Kroll|2021|post|engineer|think,people|http://rachelbythebay.com/w/2021/01/17/woe/|
+Hard Startups|Sam Altman|2020|essay|founder|start,hard|https://blog.samaltman.com/hard-startups|
+Open Source Doesn’t Make Money Because It Isn’t Designed to Make Money|Ian Bicking|2019|post|engineer|money,craft|http://www.ianbicking.org/blog/2019/03/open-source-doesnt-make-money-by-design.html|
+The struggles of an open source maintainer|Salvatore Sanfilippo|2019|post|engineer|craft|http://antirez.com/news/129|
+Naval Architecture|Bartosz Ciechanowski|2021|explainer|scientist|craft|https://ciechanow.ski/naval-architecture/|
+What Doesn't Seem Like Work?|Paul Graham|2015|essay|founder|start|http://paulgraham.com/work.html|
+Why's that company so big? I could do that in a weekend|Dan Luu|2016|post|engineer|time|http://danluu.com/sounds-easy/|
+Black Swan Farming|Paul Graham|2012|essay|founder|start|http://paulgraham.com/swan.html|
+Before the Startup|Paul Graham|2014|essay|founder|start|http://paulgraham.com/before.html|
+Earth and Sun|Bartosz Ciechanowski|2019|explainer|scientist|think|https://ciechanow.ski/earth-and-sun/|
+How I Learned to Stop Worrying and Love the State Machine|Reginald Braithwaite|2018|post|engineer|think|http://raganwald.com/2018/02/23/forde.html|
+Side projects|Salvatore Sanfilippo|2015|post|engineer|craft|http://antirez.com/news/86|
+Beyond Smart|Paul Graham|2021|essay|founder|think|http://paulgraham.com/smart.html|
+How You Know|Paul Graham|2014|essay|founder|think|http://paulgraham.com/know.html|
+The Top Of My Todo List|Paul Graham|2012|essay|founder|start|http://paulgraham.com/todo.html|
+“Just remove the duck”|Rachel Kroll|2013|post|engineer|craft|https://rachelbythebay.com/w/2013/06/05/duck/|
+What if jobs are not the solution but the problem?|Aeon|2016|essay|writer|think|https://aeon.co/essays/what-if-jobs-are-not-the-solution-but-the-problem|
+Options vs. Cash|Dan Luu|2017|post|engineer|money|https://danluu.com/startup-options/|
+There's no reason for software to be slow anymore|Dan Luu|2026|post|engineer|craft|https://danluu.com/perf-opt/|
+The Gift|Paul Buchheit|2012|essay|founder|start|http://paulbuchheit.blogspot.com/2012/12/the-gift.html|
+What do executives do, anyway?|Avery Pennarun|2019|essay|founder|lead|https://apenwarr.ca/log/20190926|
+Push ifs up and fors down|Alex Kladov|2023|post|engineer|craft|https://matklad.github.io/2023/11/15/push-ifs-up-and-fors-down.html|
+Why I Work on Ads|Jeff Kaufman|2021|post|engineer|craft|https://www.jefftk.com/p/why-i-work-on-ads|
+Build Impossible Programs|Julia Evans|2018|post|engineer|craft|https://jvns.ca/blog/2018/09/18/build-impossible-programs/|
+Talking About Money|Patrick McKenzie|2015|essay|founder|money|http://www.kalzumeus.com/2015/05/01/talking-about-money/|
+Do quests, not goals|David Cain|2024|essay|writer|courage|https://www.raptitude.com/2024/08/do-quests-not-goals/|
+-2000 Lines of Code|Andy Hertzfeld|2004|post|engineer|craft|https://www.folklore.org/StoryView.py?story=Negative_2000_Lines_Of_Code.txt|
+Suspicious Discontinuities|Dan Luu|2020|post|engineer|craft|https://danluu.com/discontinuities/|
+How Completely Messed Up Practices Become Normal|Dan Luu|2015|post|engineer|focus|http://danluu.com/wat/|
+The Illustrated Stable Diffusion|Jay Alammar|2022|explainer|engineer|craft|https://jalammar.github.io/illustrated-stable-diffusion/|
+John Conway|Terence Tao|2020|essay|scientist|think|https://terrytao.wordpress.com/2020/04/12/john-conway/|
+Look for the duct tape|Rachel Kroll|2018|post|engineer|craft|http://rachelbythebay.com/w/2018/03/23/ducttape/|
+The Product-Minded Software Engineer|Gergely Orosz|2019|post|engineer|craft,think|https://blog.pragmaticengineer.com/the-product-minded-engineer/|
+The Future of Programming|Bret Victor|2013|essay|designer|craft,time|http://worrydream.com/dbx/|
+Don't Waste the Good Days|Seth Godin|2021|essay|writer|time|https://seths.blog/2021/12/dont-waste-the-good-days/|
+Technical Debt|Martin Fowler|2019|post|engineer|money|https://martinfowler.com/bliki/TechnicalDebt.html|
+Salary Negotiation|Patrick McKenzie|2016|essay|founder|money|http://www.kalzumeus.com/2016/06/03/kalzumeus-podcast-episode-12-salary-negotiation-with-josh-doody/|
+Software Architecture Is Overrated, Clear and Simple Design Is Underrated|Gergely Orosz|2019|post|engineer|craft|https://blog.pragmaticengineer.com/software-architecture-is-overrated/|
+I'm addicted to being useful|Sean Goedecke|2026|post|engineer|craft|https://www.seangoedecke.com/addicted-to-being-useful/|
+Speaking to yourself in the third person makes you wiser|Aeon|2019|essay|writer|think|https://aeon.co/ideas/why-speaking-to-yourself-in-the-third-person-makes-you-wiser|
+Startup = Growth|Paul Graham|2012|essay|founder|start|http://paulgraham.com/growth.html|
+Efficiency Is the Enemy|Farnam Street|2021|essay|writer|think|https://fs.blog/2021/05/slack/|
+Every layer of review makes you 10x slower|Avery Pennarun|2026|essay|founder|craft|https://apenwarr.ca/log/20260316|
+What's the strongest AI model you can train on a laptop in five minutes?|Sean Goedecke|2025|post|engineer|craft|https://www.seangoedecke.com/model-on-a-mbp/|
+Some items from my “reliability list”|Rachel Kroll|2019|post|engineer|craft|http://rachelbythebay.com/w/2019/07/21/reliability/|
+Some tactics for writing in public|Julia Evans|2023|post|engineer|craft|https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public/|
+Patterns in Confusing Explanations|Julia Evans|2021|post|engineer|craft|https://jvns.ca/blog/confusing-explanations/|
+A three-page paper that shook philosophy, with lessons for software engineers|James Somers|2019|essay|writer|craft,think|http://jsomers.net/blog/gettiers|
+How the Valley treats experienced people|Rachel Kroll|2018|post|engineer|people|http://rachelbythebay.com/w/2018/12/29/age/|
+Don’t think to write, write to think|Herbert Lui|2022|essay|writer|craft,think|https://herbertlui.net/dont-think-to-write-write-to-think/|
+How I estimate work|Sean Goedecke|2026|post|engineer|craft|https://www.seangoedecke.com/how-i-estimate-work/|
+I'm a very slow thinker|Derek Sivers|2016|essay|founder|think|https://sive.rs/slow|
+How will the miracle happen today?|Kevin Kelly|2026|essay|writer|think|https://kk.org/thetechnium/how-will-the-miracle-happen-today/|
+Coolest Things I Learned in 2018|David Perell|2019|essay|writer|think|http://www.perell.com/blog/coolest-things-2018|
+Things Every Hacker Once Knew|Eric S. Raymond|2017|post|engineer|craft|http://www.catb.org/esr/faqs/things-every-hacker-once-knew/|
+How to Raise Money|Paul Graham|2013|essay|founder|start,money|http://paulgraham.com/fr.html|
+The Risk of Discovery|Paul Graham|2017|essay|founder|courage|http://www.paulgraham.com/disc.html|
+Writing an editor in less than 1000 lines of code, just for fun|Salvatore Sanfilippo|2016|post|engineer|craft|http://antirez.com/news/108|
+Plain text, with lines|Kartik Agaram|2022|post|engineer|focus|http://akkartik.name/lines.html|
+Reservoir Sampling|Sam Rose|2025|explainer|engineer|craft|https://samwho.dev/reservoir-sampling/|
+Eigenvectors from eigenvalues|Terence Tao|2019|essay|scientist|think|https://terrytao.wordpress.com/2019/08/13/eigenvectors-from-eigenvalues/|
+Idea Generation|Sam Altman|2020|essay|founder|start,think|https://blog.samaltman.com/idea-generation|
+Against 3x Speed|David Perell|2021|essay|writer|think|https://perell.com/essay/against-3x-speed/|
+Billionaires Build|Paul Graham|2020|essay|founder|start|http://paulgraham.com/ace.html|
+I am nothing|Paul Buchheit|2011|essay|founder|focus|http://paulbuchheit.blogspot.com/2011/08/i-am-nothing.html|
+What I’ve learned from users|Paul Graham|2022|essay|founder|start,think|http://paulgraham.com/users.html|
+Please learn to write|Michael Lopp|2012|essay|leader|craft,think|http://www.randsinrepose.com/archives/2012/05/16/please_learn_to_write.html|
+The Internet of Beefs|Venkatesh Rao|2020|essay|writer|think|https://www.ribbonfarm.com/2020/01/16/the-internet-of-beefs/|
+How is a binary executable organized? Let's explore it|Julia Evans|2014|post|engineer|craft|https://jvns.ca/blog/2014/09/06/how-to-read-an-executable/|
+If you're busy, you're doing something wrong|Cal Newport|2011|essay|scientist|think,focus|http://calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/|
+Founder Depression|Sam Altman|2014|essay|founder|start,hard|http://blog.samaltman.com/founder-depression|
+Advice on Getting Better from an Accomplished Piano Player|Cal Newport|2011|essay|scientist|think|http://www.calnewport.com/blog/2011/12/23/flow-is-the-opiate-of-the-medicore-advice-on-getting-better-from-an-accomplished-piano-player/|
+Startup advice, briefly|Sam Altman|2015|essay|founder|start|http://blog.samaltman.com/startup-advice-briefly|
+How to Convince Investors|Paul Graham|2013|essay|founder|start,money|http://paulgraham.com/convince.html|
+Second-Order Thinking|Farnam Street|2016|essay|writer|think|https://fs.blog/second-order-thinking/|
+Lessons I learned working at an art gallery|Henrik Karlsson|2024|essay|writer|think|https://www.henrikkarlsson.xyz/p/art-gallery|
+Groups never admit failure|Naval Ravikant|2021|essay|investor|people,hard|https://nav.al/failure|
+Write Simply|Paul Graham|2021|essay|founder|craft|http://paulgraham.com/simply.html|
+An ant colony has memories its individual members don’t have|Aeon|2019|essay|writer|think|https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have|
+Compounding Knowledge|Farnam Street|2019|essay|writer|think|https://fs.blog/2019/02/compounding-knowledge/|
+The Fatal Pinch|Paul Graham|2014|essay|founder|hard|http://paulgraham.com/pinch.html|
+The Need to Read|Paul Graham|2022|essay|founder|think|http://paulgraham.com/read.html|
+How I learned to stop worrying and structure all writing as a list|Dynomight|2022|essay|writer|craft,think|https://dynomight.net/lists/|
+I want to lose every debate|Derek Sivers|2023|essay|founder|courage|https://sive.rs/led|
+How Running A Business Changes The Way You Think|Patrick McKenzie|2011|essay|founder|start,think|http://www.kalzumeus.com/2011/07/08/business-psychology/|
+68 Bits of Unsolicited Advice|Kevin Kelly|2020|essay|writer|think|https://kk.org/thetechnium/68-bits-of-unsolicited-advice/|
+Weird Languages|Paul Graham|2021|essay|founder|start|http://paulgraham.com/weird.html|
+The past is not true|Derek Sivers|2023|essay|founder|start|https://sive.rs/pnt|
+The Acceleration of Addictiveness|Paul Graham|2010|essay|founder|start|http://paulgraham.com/addiction.html|
+The Elements of UI Engineering|Dan Abramov|2018|post|engineer|craft|https://overreacted.io/the-elements-of-ui-engineering/|
+How to Lose Time and Money|Paul Graham|2010|essay|founder|money,time|http://paulgraham.com/selfindulgence.html|
+A Word to the Resourceful|Paul Graham|2012|essay|founder|start|http://paulgraham.com/word.html|
+What I learned from looking at every AI/ML tool I could find|Chip Huyen|2020|post|engineer|think|https://huyenchip.com/2020/06/22/mlops.html|
+How to Be an Expert in a Changing World|Paul Graham|2014|essay|founder|start|http://paulgraham.com/ecw.html|
+Hacker's Guide to Neural Networks|Andrej Karpathy|2014|post|engineer|craft|http://karpathy.github.io/neuralnets/|
+1984 v. Brave New World|Aldous Huxley|1949|letter|writer|think|http://www.lettersofnote.com/2012/03/1984-v-brave-new-world.html|
+Maybe you’re not trying|Cate Hall|2025|essay|writer|think|https://usefulfictions.substack.com/p/maybe-youre-not-actually-trying|
+People expect technology to suck because it sucks|Nikita Prokopov|2020|essay|designer|people|https://tonsky.me/blog/tech-sucks/|
+Opposition to Galileo was scientific, not just religious|Aeon|2016|essay|writer|think|https://aeon.co/ideas/opposition-to-galileo-was-scientific-not-just-religious|
+Do the math on your stock options|Julia Evans|2015|post|engineer|money,think|http://jvns.ca/blog/2015/12/30/do-the-math-on-your-stock-options/|
+Is TDD Dead?|Martin Fowler|2014|post|engineer|craft|https://martinfowler.com/articles/is-tdd-dead/|
+Never waste a midlife crisis|Austin Kleon|2023|essay|artist|time,hard|https://austinkleon.com/2023/07/10/never-waste-a-midlife-crisis/|
+Fierce Nerds|Paul Graham|2021|essay|founder|start|http://paulgraham.com/fn.html|
+Accidentally Load Bearing|Jeff Kaufman|2023|post|engineer|craft|https://www.jefftk.com/p/accidentally-load-bearing|
+Earnestness|Paul Graham|2020|essay|founder|start|http://paulgraham.com/earnest.html|
+Let the Other 95% of Great Programmers In|Paul Graham|2014|essay|founder|craft|http://paulgraham.com/95.html|
+How to teach yourself hard things|Julia Evans|2018|post|engineer|hard|https://jvns.ca/blog/2018/09/01/learning-skills-you-can-practice/|
+Stoicism: Indifference is a power|Aeon|2016|essay|writer|think|https://aeon.co/essays/why-stoicism-is-one-of-the-best-mind-hacks-ever-devised|
+Round Rects Are Everywhere|Andy Hertzfeld|2004|post|engineer|craft|https://www.folklore.org/Round_Rects_Are_Everywhere.html|
+Everything I know about good API design|Sean Goedecke|2025|post|engineer|craft,think|https://www.seangoedecke.com/good-api-design/|
+How Not to Die|Paul Graham|2007|essay|founder|hard|http://www.paulgraham.com/die.html|
+Developers mentoring other developers: practices I've seen work well|Gergely Orosz|2019|post|engineer|focus|https://blog.pragmaticengineer.com/developers-mentoring-other-developers/|
+Life Improvements Since the 1990s|Gwern Branwen|2018|essay|writer|time|https://www.gwern.net/Improvements|
+How to think in writing|Henrik Karlsson|2024|essay|writer|craft,think|https://www.henrikkarlsson.xyz/p/writing-to-think|
+Ideas That Changed My Life|David Perell|2020|essay|writer|start,think|https://www.perell.com/blog/50-ideas-that-changed-my-life|
+General and Surprising|Paul Graham|2017|essay|founder|start|http://paulgraham.com/sun.html|
+Work Hard|Terence Tao|2007|essay|scientist|hard|https://terrytao.wordpress.com/career-advice/work-hard/|
+Writing and Speaking|Paul Graham|2012|essay|founder|craft|http://paulgraham.com/speak.html|
+I Saw An Extremely Subtle Bug Today And I Just Have To Tell Someone|Patrick McKenzie|2011|essay|founder|start|http://www.kalzumeus.com/2011/11/17/i-saw-an-extremely-subtle-bug-today-and-i-just-have-to-tell-someone/|
+The Math Is Haunted|Dan Abramov|2025|post|engineer|think|https://overreacted.io/the-math-is-haunted/|
+Media for Thinking the Unthinkable|Bret Victor|2013|essay|designer|think|http://worrydream.com/MediaForThinkingTheUnthinkable/|
+Everything must be paid for twice|David Cain|2022|essay|writer|think|https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/|
+Why recursive data structures?|Reginald Braithwaite|2016|post|engineer|craft|http://raganwald.com/2016/12/27/recursive-data-structures.html|
+Laws of Tech Economics: Commoditize Your Complement|Gwern Branwen|2018|essay|writer|think|https://www.gwern.net/Complement#2|
+Designing Low Upkeep Software|Jeff Kaufman|2021|post|engineer|craft|https://www.jefftk.com/p/designing-low-upkeep-software|
+How to Write a Spelling Corrector|Peter Norvig|2007|essay|scientist|craft|http://norvig.com/spell-correct.html|
+What we've learned from a year of building with LLMs|Eugene Yan|2024|post|engineer|think|https://eugeneyan.com/writing/llm-lessons/|
+Why It's Safe for Founders to Be Nice|Paul Graham|2015|essay|founder|start,people|http://paulgraham.com/safe.html|
+Mythical Man Month|Martin Fowler|2026|post|engineer|craft|https://martinfowler.com/bliki/MythicalManMonth.html|
+Economic Inequality|Paul Graham|2016|essay|founder|craft|http://paulgraham.com/ineq.html|
+Software estimation is hard – do it anyway|Jacob Kaplan-Moss|2021|post|engineer|craft,hard|https://jacobian.org/2021/may/20/estimation/|
+The Moat of Low Status|Cate Hall|2025|essay|writer|courage|https://usefulfictions.substack.com/p/learn-to-love-the-moat-of-low-status|
+How to get rich without getting lucky|Naval Ravikant|2018|essay|investor|start,money|https://nav.al/how-to-get-rich|
+The Akrasia Effect: Why We Don’t Follow Through on What We Set Out to Do|James Clear|2018|essay|writer|focus|https://jamesclear.com/akrasia|
+Keep Your Identity Small|Paul Graham|2009|essay|founder|start|http://www.paulgraham.com/identity.html|
+Lights and Shadows|Bartosz Ciechanowski|2020|explainer|scientist|think|https://ciechanow.ski/lights-and-shadows/|
+What Startups Are Really Like|Paul Graham|2009|essay|founder|start|http://www.paulgraham.com/really.html|
+A few words on Doug Engelbart|Bret Victor|2013|essay|designer|craft|http://worrydream.com/Engelbart/|
+What I've Learned from Hacker News|Paul Graham|2009|essay|founder|think,focus|http://www.paulgraham.com/hackernews.html|
+Operating a large distributed system in a reliable way: practices I learned|Gergely Orosz|2019|post|engineer|craft,think|https://blog.pragmaticengineer.com/operating-a-high-scale-distributed-system/|
+I assume I’m below average|Derek Sivers|2010|essay|founder|start|https://sive.rs/below-average|
+Simplicity is an advantage but sadly complexity sells better|Eugene Yan|2022|post|engineer|craft|https://eugeneyan.com/writing/simplicity/|
+Life has seven secrets but I can only remember one at a time|Adam Mastroianni|2026|essay|scientist|time|https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can|
+So you wanna de-bog yourself|Adam Mastroianni|2024|essay|scientist|think|https://www.experimental-history.com/p/so-you-wanna-de-bog-yourself|
+Technological Unemployment: Much More Than You Wanted to Know|Scott Alexander|2018|essay|writer|think|https://slatestarcodex.com/2018/02/19/technological-unemployment-much-more-than-you-wanted-to-know/|
+Considerations on Cost Disease|Scott Alexander|2017|essay|writer|think|http://slatestarcodex.com/2017/02/09/considerations-on-cost-disease/?|
+Staff Engineer Archetypes|Will Larson|2020|essay|leader|craft,lead|https://lethain.com/staff-engineer-archetypes/|
+Hard to work with|Will Larson|2022|essay|leader|hard|https://lethain.com/hard-to-work-with/|
+Fashionable Problems|Paul Graham|2019|essay|founder|start|http://paulgraham.com/fp.html|
+What We Look for in Founders|Paul Graham|2010|essay|founder|start|http://paulgraham.com/founders.html|
+How to Pick Your Life Partner|Tim Urban|2014|essay|writer|people,time|https://waitbutwhy.com/2014/02/pick-life-partner.html?utm_source=Main+List&utm_campaign=a28c8308c6-&utm_medium=email&utm_term=0_5b568bad0b-a28c8308c6-54155229&mc_cid=a28c8308c6&mc_eid=507e56c683|
+Trolls|Paul Graham|2008|essay|founder|start|http://www.paulgraham.com/trolls.html|
+Happy people don’t leave jobs they love|Michael Lopp|2016|essay|leader|people|http://randsinrepose.com/archives/shields-down/|
+Taxonomy of Procrastination|Dynomight|2023|essay|writer|focus|https://dynomight.net/procrastination/|
+How to get new ideas|Paul Graham|2023|essay|founder|start,think|http://paulgraham.com/getideas.html|
+The Unix Philosophy|Eric S. Raymond|2003|post|engineer|think|http://www.catb.org/esr/writings/taoup/html/ch01s06.html|
+Nobody's just reading your code|Kartik Agaram|2018|post|engineer|craft,think|http://akkartik.name/post/comprehension|
+Your Lifestyle Has Already Been Designed|David Cain|2010|essay|writer|craft,think|https://www.raptitude.com/2010/07/your-lifestyle-has-already-been-designed/|
+What is Differential Privacy?|Matthew Green|2016|essay|scientist|think|http://blog.cryptographyengineering.com/2016/06/what-is-differential-privacy.html|
+On the slow productivity of John Wick|Cal Newport|2023|essay|scientist|focus|https://calnewport.com/on-the-slow-productivity-of-john-wick/|
+Internet Search Tips|Gwern Branwen|2018|essay|writer|think|https://www.gwern.net/Search|
+Betting on things that never change|Morgan Housel|2017|essay|investor|time|https://collabfund.com/blog/betting-on-things-that-never-change/|
+Some excerpts from recent Alan Kay emails|Bret Victor|2017|essay|designer|craft|http://worrydream.com/2017-12-30-alan/|
+Systems design explains the world: volume 1|Avery Pennarun|2020|essay|founder|craft|https://apenwarr.ca/log/20201227|
+The Duct Tape Programmer|Joel Spolsky|2009|essay|founder|craft|http://www.joelonsoftware.com/items/2009/09/23.html|
+What I Learned Reading 1k Investor Reports|Morgan Housel|2023|essay|investor|start,money|https://collabfund.com/blog/i-read-1-000-investor-reports-last-year-heres-what-i-learned/|
+TikTok and the Sorting Hat|Eugene Wei|2020|essay|writer|think|https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat|
+How to Remember What You Read|Farnam Street|2021|essay|writer|think|https://fs.blog/2021/08/remember-books/|
+The logic of Buddhist philosophy|Aeon|2014|essay|writer|think|http://aeon.co/magazine/world-views/logic-of-buddhist-philosophy/|
+How not to hire a software engineer|Nikita Prokopov|2019|essay|designer|craft,people|http://tonsky.me/blog/hiring/|
+“It turns out”|James Somers|2010|essay|writer|think|https://jsomers.net/blog/it-turns-out|
+Experts vs. Imitators|Farnam Street|2024|essay|writer|think|https://fs.blog/experts-vs-imitators/|
+The Gervais Principle, or the Office According to “The Office”|Venkatesh Rao|2009|essay|writer|think|https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/|
+Is High Quality Software Worth the Cost?|Martin Fowler|2019|post|engineer|craft|https://martinfowler.com/articles/is-quality-worth-cost.html|
+A Survival Guide to a PhD|Andrej Karpathy|2016|post|engineer|craft|http://karpathy.github.io/2016/09/07/phd/|
+Incompetent but Nice|Jacob Kaplan-Moss|2023|post|engineer|people|https://jacobian.org/2023/mar/28/incompetent-but-nice/|
+Develop the three great virtues of a programmer: laziness, impatience, and hubris|Reginald Braithwaite|2016|post|engineer|craft|http://raganwald.com/2016/04/15/laziness-is-a-virtue.html|
+Hashing|Sam Rose|2023|explainer|engineer|craft|https://samwho.dev/hashing/|
+Breaking down tasks|Jacob Kaplan-Moss|2024|post|engineer|craft|https://jacobian.org/2024/mar/11/breaking-down-tasks/|
+The optimal amount of fraud is non-zero|Patrick McKenzie|2022|essay|founder|money|https://bam.kalzumeus.com/archive/optimal-amount-of-fraud/|
+On Chomsky and the Two Cultures of Statistical Learning|Peter Norvig|2011|essay|scientist|think,lead|http://norvig.com/chomsky.html|
+The decline of deviance|Adam Mastroianni|2025|essay|scientist|think|https://www.experimental-history.com/p/the-decline-of-deviance|
+Hacker News Classics|James Somers|2018|essay|writer|focus|http://jsomers.net/hn|
+Demystifying financial leverage|Patrick McKenzie|2022|essay|founder|money|https://bam.kalzumeus.com/archive/demystifying-financial-leverage/|
+Ways to think about machine learning|Benedict Evans|2018|essay|investor|think|https://www.ben-evans.com/benedictevans/2018/06/22/ways-to-think-about-machine-learning-8nefy|
+Career Advice in 2025|Will Larson|2025|essay|leader|lead|https://lethain.com/career-advice-2025/|
+Seven Levels of Busy|Michael Lopp|2022|essay|leader|focus|https://randsinrepose.com/archives/the-seven-levels-of-busy/|
+Writing an engineering strategy|Will Larson|2023|essay|leader|craft,lead|https://lethain.com/eng-strategies/|
+Spaced repetition|Gwern Branwen|2009|essay|writer|think|https://www.gwern.net/Spaced%20repetition|
+Start before you think you’re ready|Austin Kleon|2019|essay|artist|think,courage|https://austinkleon.com/2019/11/05/start-before-you-think-youre-ready/|
+On the (Small) Number of Atoms in the Universe|Peter Norvig|2016|essay|scientist|think|http://norvig.com/atoms.html|
+Seneca on The Shortness of Time|Farnam Street|2017|essay|writer|time|https://fs.blog/2017/03/seneca-on-the-shortness-of-time/|
+A Parable by Dijkstra|Edsger W. Dijkstra|1973|essay|scientist|think|https://www.cs.utexas.edu/users/EWD/transcriptions/EWD05xx/EWD594.html|
+50 Years of Travel Tips|Kevin Kelly|2025|essay|writer|time|https://kk.org/thetechnium/50-years-of-travel-tips/|
+The two paths to success|Paul Buchheit|2011|essay|founder|start|http://paulbuchheit.blogspot.com/2011/02/two-paths-to-success.html|
+I can tolerate anything except the outgroup|Scott Alexander|2014|essay|writer|people|https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/|
+Oppenheimer's recommendation letter for Richard Feynman|J. Robert Oppenheimer|1943|letter|writer|start,money|http://www.lettersofnote.com/2009/12/he-is-second-dirac-only-this-time-human.html|
+Managing People|Andreas Klinger|2022|essay|founder|people,lead|https://klinger.io/posts/managing-people-%F0%9F%A4%AF|
+How to Be More Agentic|Cate Hall|2024|essay|writer|courage|https://usefulfictions.substack.com/p/how-to-be-more-agentic|
+Whom the Gods Would Destroy, They First Give Real-Time Analytics|Dan McKinley|2013|post|engineer|time|http://mcfunley.com/whom-the-gods-would-destroy-they-first-give-real-time-analytics|
+The paper computer|James Somers|2026|essay|writer|think|https://jsomers.net/blog/the-paper-computer|
+You’re probably using the wrong dictionary|James Somers|2014|essay|writer|think|http://jsomers.net/blog/dictionary|
+How yuppies hacked the hacker ethos|Aeon|2015|essay|writer|think|http://aeon.co/magazine/technology/how-yuppies-hacked-the-original-hacker-ethos/|
+Everyone thinks they're hiring the top 1%|Joel Spolsky|2005|essay|founder|think,people|http://www.joelonsoftware.com/items/2005/01/27.html|
+Deep Neural Nets: 33 years ago and 33 years from now|Andrej Karpathy|2022|post|engineer|time|http://karpathy.github.io/2022/03/14/lecun1989/|
+A visual interactive guide to Bloom filters|Sam Rose|2024|explainer|engineer|craft|https://samwho.dev/bloom-filters/|
+Design is compromise|Steph Ango|2026|essay|designer|craft|https://stephango.com/design-is-compromise|
+When is it better to think without words?|Henrik Karlsson|2025|essay|writer|think|https://www.henrikkarlsson.xyz/p/wordless-thought|
+How to Make Trillions of Dollars|David Cain|2011|essay|writer|think|http://www.raptitude.com/2011/01/how-to-make-trillions-of-dollars/|
+How long it takes to know if a job is right for you or not|Charity Majors|2025|essay|leader|think,time|https://charity.wtf/2025/06/08/on-how-long-it-takes-to-know-if-a-job-is-right-for-you-or-not/|
+Do It|Andy Hertzfeld|2004|post|engineer|craft|https://www.folklore.org/StoryView.py?project=Macintosh&story=Do_It.txt|
+The Deliberate Practice Guide|Farnam Street|2021|essay|writer|focus|https://fs.blog/deliberate-practice-guide/|
+And you will know us by the company we keep|Eugene Wei|2021|essay|writer|think|https://www.eugenewei.com/blog/2021/9/29/and-you-will-know-us-by-the-company-we-keep|
+Writing better by answering why, what, how|Eugene Yan|2022|post|engineer|craft|https://eugeneyan.com/writing/writing-docs-why-what-how/|
+How to Think: The Skill You’ve Never Been Taught|Farnam Street|2021|essay|writer|think|https://fs.blog/how-to-think/|
+Cultivating a state of mind where new ideas are born|Henrik Karlsson|2023|essay|writer|start,think|https://www.henrikkarlsson.xyz/p/good-ideas|
+How to Take a Walk|Venkatesh Rao|2010|essay|writer|think|http://www.ribbonfarm.com/2010/08/09/how-to-take-a-walk/|
+Why aren't smart people happier?|Adam Mastroianni|2022|essay|scientist|think,people|https://www.experimental-history.com/p/why-arent-smart-people-happier|
+Think more about what to focus on|Henrik Karlsson|2024|essay|writer|think,focus|https://www.henrikkarlsson.xyz/p/multi-armed-bandit|
+How to Do Nothing with Nobody All Alone by Yourself|Maria Popova|2014|essay|writer|focus|https://www.themarginalian.org/2014/10/24/how-to-do-nothing-with-nobody-all-alone-by-yourself/|
+Bertrand Russell to Oswald Mosley|Bertrand Russell|1962|letter|writer|think|https://lettersofnote.com/2016/02/02/every-ounce-of-my-energy/|
+You Are Not Late|Kevin Kelly|2014|essay|writer|think|http://kk.org/thetechnium/2014/08/you-are-not-late|
+The Toxoplasma of Rage|Scott Alexander|2014|essay|writer|think|https://slatestarcodex.com/2014/12/17/the-toxoplasma-of-rage/|
+Brilliant Jerks in Engineering|Brendan Gregg|2017|post|engineer|craft,people|http://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html|
+How to present to executives|Will Larson|2021|essay|leader|lead|https://lethain.com/present-to-executives/|
+99 bits of unsolicited advice|Kevin Kelly|2021|essay|writer|think|https://kk.org/thetechnium/99-additional-bits-of-unsolicited-advice/|
+"You Don't Understand Ordinary People" - Feynman Gives Advice to Wolfram|Richard Feynman|1985|letter|writer|people|http://www.lettersofnote.com/2010/06/you-dont-understand-ordinary-people.html|
+Neural Networks, Manifolds, and Topology|Christopher Olah|2014|explainer|scientist|think|http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/|
+David Chang on the long, hard, stupid way|Herbert Lui|2024|essay|writer|time,hard|https://herbertlui.net/david-chang-on-the-long-hard-stupid-way/|
+An Astronaut’s Guide to Mental Models|Farnam Street|2020|essay|writer|think|https://fs.blog/2020/02/mental-models-in-space/|
+The Curse of Smart People|Avery Pennarun|2014|essay|founder|think,people|http://apenwarr.ca/log/?m=201407#01|
+Most lives are lived by default|David Cain|2012|essay|writer|time|http://www.raptitude.com/2012/07/most-lives-are-lived-by-default/|
+Build versus Buy|Will Larson|2020|essay|leader|lead|https://lethain.com/build-vs-buy/|
+The Transformer Family|Lilian Weng|2023|explainer|scientist|think|https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/|
+Most book clubs are doing it wrong|James Somers|2017|essay|writer|think,people|http://jsomers.net/blog/book-clubs|
+C.S. Lewis on Writing|C. S. Lewis|1956|letter|writer|craft|http://www.lettersofnote.com/2012/04/c-s-lewis-on-writing.html|
+The 1 Percent Rule: Why a Few People Get Most of the Rewards|James Clear|2017|essay|writer|people|http://jamesclear.com/the-1-percent-rule|
+Reasons Not to Be a Manager|Charity Majors|2019|essay|leader|people,lead|https://charity.wtf/2019/09/08/reasons-not-to-be-a-manager/|
+Climbing the wrong hill|Chris Dixon|2009|essay|investor|think|http://cdixon.org/2009/09/19/climbing-the-wrong-hill/|
+The Nerd Handbook|Michael Lopp|2007|essay|leader|lead|http://www.randsinrepose.com/archives/2007/11/11/the_nerd_handbook.html|
+How I think about debt|Morgan Housel|2024|essay|investor|money,think|https://collabfund.com/blog/how-i-think-about-debt/|
+Is my advice too mercenary?|Jacob Kaplan-Moss|2022|post|engineer|craft|https://jacobian.org/2022/apr/11/mercenary/|
+Getting Ahead by Being Inefficient|Farnam Street|2019|essay|writer|think|https://fs.blog/2019/01/getting-ahead-inefficient/|
+Simple product management tricks|Jacob Kaplan-Moss|2021|post|engineer|craft,lead|https://jacobian.org/2021/oct/20/simple-pm-tricks/|
+The art and science of spending money|Morgan Housel|2023|essay|investor|money,think|https://collabfund.com/blog/the-art-and-science-of-spending-money/|
+Writing great documentation|Jacob Kaplan-Moss|2010|post|engineer|craft|http://jacobian.org/writing/great-documentation/|
+Artists must be allowed to make bad work|Austin Kleon|2023|essay|artist|courage|https://austinkleon.com/2023/05/07/artists-must-be-allowed-to-make-bad-work/|
+Carl Braun on communicating like a grown-up|Farnam Street|2016|essay|writer|people|https://fs.blog/carl-braun-communicating/|
+Are you stuck in movie logic?|Cate Hall|2025|essay|writer|think|https://usefulfictions.substack.com/p/are-you-stuck-in-movie-logic|
+Color Spaces|Bartosz Ciechanowski|2019|explainer|scientist|think|https://ciechanow.ski/color-spaces/|
+A Visual and Interactive Guide to the Basics of Neural Networks|Jay Alammar|2016|explainer|engineer|craft|https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/|
+Your Thinking Rate Is Fixed|Farnam Street|2021|essay|writer|think|https://fs.blog/2021/03/thinking-rate-fixed/|
+Applied Philosophy, a.k.a. "Hacking"|Paul Buchheit|2009|essay|founder|think|http://paulbuchheit.blogspot.com/2009/10/applied-philosophy-aka-hacking.html|
+Find a new city|Austin Kleon|2016|essay|artist|craft|http://austinkleon.com/2016/08/03/find-a-new-city/|
+A Story About ‘Magic'|Eric S. Raymond|1994|post|engineer|craft|http://catb.org/jargon/html/magic-story.html|
