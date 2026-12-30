@@ -6,7 +6,7 @@ A line that starts with "skip " and a link goes to content/skipped.txt, so that 
 import json, os, re, sys, datetime as dt, concurrent.futures as cf
 from urllib.parse import urlparse
 src = os.path.abspath(sys.argv[1]); os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); sys.path.insert(0, 'tools')
-from links import curl, norm
+from links import count_words, curl, norm
 from build_lists import PAID, KINDS, WHO, TOPICS
 rows = lambda f: [l.split('|') for l in open('content/' + f, encoding='utf8').read().split('\n') if '|' in l and l[0] != '#']
 old = [(r[0], r[1], r[6]) for f in ('essays.txt', 'classics.txt', 'library.txt') for r in rows(f)] + [(r[1], r[0], r[5]) for r in rows('blogs.txt')]
@@ -23,8 +23,9 @@ def check(l):
     if not u.startswith('https://') and not u.startswith('http://'): return 'has a wrong link'
     if urlparse(u).hostname.replace('www.', '') in PAID: return 'is on a site that asks for money'
     if norm(u) in urls or flat(t, a) in keys: return 'is already in the vault'
-    code = curl(u, 25)[1]
+    body, code, form = curl(u, 25)
     if code in ('404', '410', '000'): return f'has a dead link ({code})'
+    if code == '200' and 'html' in form and count_words(body) < 60 and kind != 'explainer': return 'has a page with almost no text. Open it and look'
     if len(note) > 200: return 'has a note that is too long'
 lines = [l for l in new if not l.startswith('skip ')]
 with cf.ThreadPoolExecutor(10) as ex: res = list(ex.map(check, lines))
