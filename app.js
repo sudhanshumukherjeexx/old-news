@@ -1,7 +1,7 @@
 'use strict';
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';'), app = $('#app');
-const COURSE = window.COURSE_URL || '../marbleworks/';
+const COURSE = window.COURSE_URL || '../topple/';
 let A = [], F = {posts:[]}, st = {save:{}, hide:{}, theme:''};
 try { Object.assign(st, JSON.parse(localStorage.getItem('oldnews') || '{}')); } catch {}
 const keep = () => { try { localStorage.setItem('oldnews', JSON.stringify(st)); } catch {} };
