@@ -15,7 +15,7 @@ def count_words(body):
     if len(a) > 4000: t = a
     return len(html.unescape(re.sub(r'<[^>]+>', ' ', t)).split())
 
-def norm(u): return re.sub(r'^https?://(www\.)?|[?#].*$', '', u or '').rstrip('/').lower()
+def norm(u): return re.sub(r'^https?://(www\.)?|[?#].*$', '', u or '').rstrip('/').lower().replace('brainpickings.org', 'themarginalian.org')   # the site has two names
 
 def points(url):
     p = norm(url)

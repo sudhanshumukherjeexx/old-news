@@ -41,7 +41,7 @@ If you're remote, ramble|Steph Ango|2025|essay|designer|people|https://stephango
 Underrated Reasons to Be Thankful|Dynomight|2021|essay|writer|think|https://dynomight.net/thanks/|Thirty strange reasons to be glad. One is that the air does not burn.
 Bullshit Jobs|Scott Alexander|2018|essay|writer|think|http://slatestarcodex.com/2018/08/29/bullst-jobs-part-1-of-%E2%88%9E/|A doctor asks why so many people have jobs that seem to have no purpose.
 Good system design|Sean Goedecke|2025|post|engineer|craft|https://www.seangoedecke.com/good-system-design/|Good system design looks boring. He explains which simple parts to use.
-I am very real|Kurt Vonnegut|1973|letter|writer|think|http://www.lettersofnote.com/2012/03/i-am-very-real.html|A school burned his novel. Vonnegut wrote to the man who did it.
+I am very real|Kurt Vonnegut|1973|letter|writer|courage|https://fs.blog/kurt-vonneguts-letter-book-burning/|A school burned his novel. Vonnegut wrote to the man who did it.
 Maybe the default settings are too high|David Cain|2025|essay|writer|time|https://www.raptitude.com/2025/12/maybe-the-default-settings-are-too-high/|He reads a novel very slowly, and it gets better. Try to use less speed.
 Software Disenchantment|Nikita Prokopov|2018|essay|designer|craft|https://tonsky.me/blog/disenchantment/|Computers are faster than ever, and programs are slower. He asks why we accept this.
 We should be more ambitious with the software we build|Dan Luu|2026|post|engineer|craft,courage|https://danluu.com/ambitious/|New tools let small teams try work that was too large before.
@@ -74,12 +74,12 @@ Face it: you're a crazy person|Adam Mastroianni|2025|essay|scientist|courage|htt
 The gift of it's your problem now|Avery Pennarun|2021|essay|founder|start|https://apenwarr.ca/log/20211229|Free software is a gift. It does not come with a promise to help you.
 Things I Don’t Know as of 2018|Dan Abramov|2018|post|engineer|think|https://overreacted.io/things-i-dont-know-as-of-2018/|A famous programmer lists the things that he does not know.
 Keyboard latency|Dan Luu|2017|post|engineer|craft|https://danluu.com/keyboard-latency/|He measures how slow keyboards are. Some are slower than a message across the country.
-How to earn a billion dollars|Paul Graham|2026|essay|founder|start|https://paulgraham.com/earn.html|He spoke at Oxford about how a person can earn a billion dollars honestly.
+How to earn a billion dollars|Paul Graham|2026|essay|founder|start|https://paulgraham.com/earn.html|He spoke at Oxford about how a person can earn a billion dollars.
 Write plain text files|Derek Sivers|2022|essay|founder|craft,focus|https://sive.rs/plaintext|Your words can last fifty years if you keep them in the simplest format.
 Taking a break from social media makes you happier and less anxious|Cal Newport|2022|essay|scientist|focus|https://www.calnewport.com/blog/2022/05/16/taking-a-break-from-social-media-makes-you-happier-and-less-anxious/|A careful study asked people to stop. He explains what happened.
 HN comments are underrated|Dan Luu|2016|post|engineer|craft|http://danluu.com/hn-comments/|Between the bad comments, he finds some of the best technical writing on the web.
 Up and Down the Ladder of Abstraction|Bret Victor|2011|essay|designer|think|http://worrydream.com/LadderOfAbstraction/|Move between one example and all the examples. This is a method to understand any system.
-HR is not your friend, and other things I think you should know|Rachel Kroll|2021|post|engineer|think,people|http://rachelbythebay.com/w/2021/01/17/woe/|Eight short facts about work that nobody tells you on the first day.
+HR is not your friend, and other things I think you should know|Rachel Kroll|2021|post|engineer|think,people|http://rachelbythebay.com/w/2021/01/17/woe/|Short facts about work that nobody tells you on the first day.
 Hard Startups|Sam Altman|2020|essay|founder|start,hard|https://blog.samaltman.com/hard-startups|A hard company can be easier to build, because good people want to join it.
 Open Source Doesn’t Make Money Because It Isn’t Designed to Make Money|Ian Bicking|2019|post|engineer|money,craft|http://www.ianbicking.org/blog/2019/03/open-source-doesnt-make-money-by-design.html|He explains why free software and income do not go together by accident.
 The struggles of an open source maintainer|Salvatore Sanfilippo|2019|post|engineer|craft|http://antirez.com/news/129|The creator of Redis tells you what it costs to help strangers each day.
@@ -174,7 +174,7 @@ A Word to the Resourceful|Paul Graham|2012|essay|founder|start|http://paulgraham
 What I learned from looking at every AI/ML tool I could find|Chip Huyen|2020|post|engineer|think|https://huyenchip.com/2020/06/22/mlops.html|She looked at 202 AI tools and drew a map of them.
 How to Be an Expert in a Changing World|Paul Graham|2014|essay|founder|start|http://paulgraham.com/ecw.html|Your old knowledge can be wrong now. He shows how to stay ready for change.
 Hacker's Guide to Neural Networks|Andrej Karpathy|2014|post|engineer|craft|http://karpathy.github.io/neuralnets/|Learn neural networks with small pieces of code and almost no mathematics.
-1984 v. Brave New World|Aldous Huxley|1949|letter|writer|think|http://www.lettersofnote.com/2012/03/1984-v-brave-new-world.html|Huxley wrote to his old student Orwell, and he said whose dark future will arrive.
+1984 v. Brave New World|Aldous Huxley|1949|letter|writer|think|https://news.lettersofnote.com/p/1984-v-a-brave-new-world|Huxley wrote to his old student Orwell, and he said whose dark future will arrive.
 Maybe you’re not trying|Cate Hall|2025|essay|writer|think|https://usefulfictions.substack.com/p/maybe-youre-not-actually-trying|Clever people can be passive in one part of life and never notice it.
 People expect technology to suck because it sucks|Nikita Prokopov|2020|essay|designer|people|https://tonsky.me/blog/tech-sucks/|He counts the technology problems of one normal day.
 Opposition to Galileo was scientific, not just religious|Aeon|2016|essay|writer|think|https://aeon.co/ideas/opposition-to-galileo-was-scientific-not-just-religious|Some scientists had good reasons to doubt Galileo. This is how science works.
@@ -205,7 +205,7 @@ Why recursive data structures?|Reginald Braithwaite|2016|post|engineer|craft|htt
 Laws of Tech Economics: Commoditize Your Complement|Gwern Branwen|2018|essay|writer|think|https://www.gwern.net/Complement#2|Companies make the product next to theirs cheap, so that they can sell more.
 Designing Low Upkeep Software|Jeff Kaufman|2021|post|engineer|craft|https://www.jefftk.com/p/designing-low-upkeep-software|Make small projects that work for years without your help.
 How to Write a Spelling Corrector|Peter Norvig|2007|essay|scientist|craft|http://norvig.com/spell-correct.html|He writes a program in half a page that corrects your spelling.
-What we've learned from a year of building with LLMs|Eugene Yan|2024|post|engineer|think|https://eugeneyan.com/writing/llm-lessons/|Six people who build with language models share what worked and what did not.
+What we've learned from a year of building with LLMs|Eugene Yan|2024|post|engineer|think|https://applied-llms.org/|Six people who build with language models share what worked and what did not.
 Why It's Safe for Founders to Be Nice|Paul Graham|2015|essay|founder|start,people|http://paulgraham.com/safe.html|A startup grows without tricks, so its founder does not need to be cruel.
 Mythical Man Month|Martin Fowler|2026|post|engineer|craft|https://martinfowler.com/bliki/MythicalManMonth.html|More people on a late project make it later. See what is still true.
 Economic Inequality|Paul Graham|2016|essay|founder|craft|http://paulgraham.com/ineq.html|He writes about startups and inequality. Many people disagreed, so read it with care.
@@ -275,7 +275,7 @@ A Parable by Dijkstra|Edsger W. Dijkstra|1973|essay|scientist|think|https://www.
 50 Years of Travel Tips|Kevin Kelly|2025|essay|writer|time|https://kk.org/thetechnium/50-years-of-travel-tips/|Travel light, start at the farthest point, and laugh when it goes wrong.
 The two paths to success|Paul Buchheit|2011|essay|founder|start|http://paulbuchheit.blogspot.com/2011/02/two-paths-to-success.html|One path is to obey very well. The other path is to do your own thing.
 I can tolerate anything except the outgroup|Scott Alexander|2014|essay|writer|people|https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/|We forgive people who are far away, and we hate people who are near us.
-Oppenheimer's recommendation letter for Richard Feynman|J. Robert Oppenheimer|1943|letter|writer|start,money|http://www.lettersofnote.com/2009/12/he-is-second-dirac-only-this-time-human.html|He told a university to hire a young physicist, and he was not wrong.
+Oppenheimer's recommendation letter for Richard Feynman|J. Robert Oppenheimer|1943|letter|scientist|people,lead|https://bigthink.com/neuropsych/richard-feynman-emotional-intelligence/|He told a university to hire a young physicist, and he was not wrong.
 Managing People|Andreas Klinger|2022|essay|founder|people,lead|https://klinger.io/posts/managing-people-%F0%9F%A4%AF|First-time founders often break their first team. He explains how to stop that.
 How to Be More Agentic|Cate Hall|2024|essay|writer|courage|https://usefulfictions.substack.com/p/how-to-be-more-agentic|To act on your own life is a skill, and you can learn it.
 Whom the Gods Would Destroy, They First Give Real-Time Analytics|Dan McKinley|2013|post|engineer|time|http://mcfunley.com/whom-the-gods-would-destroy-they-first-give-real-time-analytics|Data for each minute feels powerful, and it makes you decide badly.
@@ -299,13 +299,13 @@ How to Take a Walk|Venkatesh Rao|2010|essay|writer|think|http://www.ribbonfarm.c
 Why aren't smart people happier?|Adam Mastroianni|2022|essay|scientist|think,people|https://www.experimental-history.com/p/why-arent-smart-people-happier|Tests measure how you solve clear problems. Life has a different type.
 Think more about what to focus on|Henrik Karlsson|2024|essay|writer|think,focus|https://www.henrikkarlsson.xyz/p/multi-armed-bandit|Try many things, and then do much more of the one that works.
 How to Do Nothing with Nobody All Alone by Yourself|Maria Popova|2014|essay|writer|focus|https://www.themarginalian.org/2014/10/24/how-to-do-nothing-with-nobody-all-alone-by-yourself/|An old book tells children how to be bored, and why it is good for them.
-Bertrand Russell to Oswald Mosley|Bertrand Russell|1962|letter|writer|think|https://lettersofnote.com/2016/02/02/every-ounce-of-my-energy/|A philosopher explains, in one short letter, why he will not debate with a fascist.
+Bertrand Russell to Oswald Mosley|Bertrand Russell|1962|letter|philosopher|courage,people|https://news.lettersofnote.com/p/nothing-fruitful-or-sincere-could|A philosopher explains, in one short letter, why he will not debate with a fascist.
 You Are Not Late|Kevin Kelly|2014|essay|writer|think|http://kk.org/thetechnium/2014/08/you-are-not-late|
 The Toxoplasma of Rage|Scott Alexander|2014|essay|writer|think|https://slatestarcodex.com/2014/12/17/the-toxoplasma-of-rage/|The stories that spread are not the good ones. They are the ones that divide us.
 Brilliant Jerks in Engineering|Brendan Gregg|2017|post|engineer|craft,people|http://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html|One cruel genius can cost a team more than he gives.
 How to present to executives|Will Larson|2021|essay|leader|lead|https://lethain.com/present-to-executives/|Start with the conclusion, and be ready for the questions.
 99 bits of unsolicited advice|Kevin Kelly|2021|essay|writer|think|https://kk.org/thetechnium/99-additional-bits-of-unsolicited-advice/|More one-sentence lessons that he wanted to know earlier.
-"You Don't Understand Ordinary People" - Feynman Gives Advice to Wolfram|Richard Feynman|1985|letter|writer|people|http://www.lettersofnote.com/2010/06/you-dont-understand-ordinary-people.html|Feynman told a young genius to stay away from management.
+"You Don't Understand Ordinary People" - Feynman Gives Advice to Wolfram|Richard Feynman|1985|letter|scientist|people,lead|https://www.isegoria.net/2010/06/you-don%e2%80%99t-understand-ordinary-people/|Feynman told a young genius to stay away from management.
 Neural Networks, Manifolds, and Topology|Christopher Olah|2014|explainer|scientist|think|http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/|He draws what a neural network does to space, and it looks like folding paper.
 David Chang on the long, hard, stupid way|Herbert Lui|2024|essay|writer|time,hard|https://herbertlui.net/david-chang-on-the-long-hard-stupid-way/|A chef chooses the long, hard, stupid way, because the guest can taste it.
 An Astronaut’s Guide to Mental Models|Farnam Street|2020|essay|writer|think|https://fs.blog/2020/02/mental-models-in-space/|Astronauts prepare for each thing that can go wrong. You can use their tools.
@@ -314,7 +314,7 @@ Most lives are lived by default|David Cain|2012|essay|writer|time|http://www.rap
 Build versus Buy|Will Larson|2020|essay|leader|lead|https://lethain.com/build-vs-buy/|Must you write it or buy it? He lists the costs that people forget.
 The Transformer Family|Lilian Weng|2023|explainer|scientist|think|https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/|A long and careful map of the changes to the transformer since 2017.
 Most book clubs are doing it wrong|James Somers|2017|essay|writer|think,people|http://jsomers.net/blog/book-clubs|He found a better book club: read a hard book together, slowly.
-C.S. Lewis on Writing|C. S. Lewis|1956|letter|writer|craft|http://www.lettersofnote.com/2012/04/c-s-lewis-on-writing.html|A child asked Lewis how to write. He answered with five simple rules.
+C.S. Lewis on Writing|C. S. Lewis|1956|letter|writer|craft|https://cslewisofficial.substack.com/p/advice-to-a-young-writer|A child asked Lewis how to write. He answered with five simple rules.
 The 1 Percent Rule: Why a Few People Get Most of the Rewards|James Clear|2017|essay|writer|people|http://jamesclear.com/the-1-percent-rule|A very small advantage, repeated many times, wins almost everything.
 Reasons Not to Be a Manager|Charity Majors|2019|essay|leader|people,lead|https://charity.wtf/2019/09/08/reasons-not-to-be-a-manager/|A manager is not a promotion. She lists good reasons to refuse.
 Climbing the wrong hill|Chris Dixon|2009|essay|investor|think|http://cdixon.org/2009/09/19/climbing-the-wrong-hill/|You are near the top of a low hill. Is it time to go down?
@@ -334,3 +334,86 @@ Your Thinking Rate Is Fixed|Farnam Street|2021|essay|writer|think|https://fs.blo
 Applied Philosophy, a.k.a. "Hacking"|Paul Buchheit|2009|essay|founder|think|http://paulbuchheit.blogspot.com/2009/10/applied-philosophy-aka-hacking.html|Each system has two sets of rules: the written ones and the real ones.
 Find a new city|Austin Kleon|2016|essay|artist|craft|http://austinkleon.com/2016/08/03/find-a-new-city/|Do you feel stuck? Perhaps the place is wrong, not you.
 A Story About ‘Magic'|Eric S. Raymond|1994|post|engineer|craft|http://catb.org/jargon/html/magic-story.html|A computer has a switch with two positions: magic, and more magic.
+Mental Liquidity|Morgan Housel|2023|essay|investor|think|https://collabfund.com/blog/mental-liquidity/|Can you drop an old belief quickly when the facts change? Einstein could not always do it.
+The Dumber Side of Smart People|Morgan Housel|2024|essay|investor|think|https://collabfund.com/blog/the-dumber-side-of-smart-people/|Too much water can kill you. Too much cleverness has its own dangers.
+Useful and Overlooked Skills|Morgan Housel|2024|essay|investor|people|https://collabfund.com/blog/useful-and-overlooked-skills/|One of these skills is to accept some nonsense. Roosevelt was very good at it.
+Getting Wealthy vs. Staying Wealthy|Morgan Housel|2022|essay|investor|money|https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/|The crash of 1929 made one man rich and destroyed a different man. Four years later, both had lost everything.
+Risk and Regret|Morgan Housel|2023|essay|investor|time,money|https://collabfund.com/blog/risk-and-regret/|A choice that is easy today can cost you years. Ask what you will regret.
+Selfish Writing|Morgan Housel|2018|essay|investor|craft|https://collabfund.com/blog/selfish-writing/|Howard Marks wrote memos for ten years, and nobody answered. He continued.
+Relax for the Same Result|Derek Sivers|2015|essay|founder|time,focus|https://sive.rs/relax|He rode his bicycle at full speed for 43 minutes. Then he relaxed, and it took 45.
+The Day Steve Jobs Dissed Me in a Keynote|Derek Sivers|2010|story|founder|start|https://sive.rs/itunes|A small music shop made a promise that only Apple could keep. He never did that again.
+A Real Person, a Lot Like You|Derek Sivers|2010|essay|founder|people|https://sive.rs/real|A cruel message put his friend in bed for a weekend. Think of the person who reads your words.
+My Loss|Derek Sivers|2010|essay|founder|hard|https://sive.rs/loss|In one year he lost his wife, his money, and his company. He tells you what he learned.
+It's All Who You Know?|Derek Sivers|2013|essay|founder|people|https://sive.rs/xn|A student bought pizza for a hungry guest. That small act started his career in music.
+Delegate or Die: The Self-Employed Trap|Derek Sivers|2011|essay|founder|lead|https://sive.rs/delegate|His employees asked him a question every five minutes. He answered each one to all of them.
+What If You Didn't Need Money or Attention?|Derek Sivers|2014|essay|founder|money,time|https://sive.rs/full|Imagine that you are full, as after a large meal. What do you still want to do?
+Why I Gave My Company to Charity|Derek Sivers|2009|essay|founder|money|https://sive.rs/trust|He sold his company, and he already had enough. The money went to music schools.
+Don't Add Your Two Cents|Derek Sivers|2016|essay|founder|lead|https://sive.rs/2c|A small suggestion from the boss is an order. It takes the project away from its maker.
+Japanese Addresses|Derek Sivers|2009|essay|founder|think|https://sive.rs/jadr|In Japan the blocks have names and the streets do not. What else do you see from one side only?
+How to Get Yourself to Do Things|David Cain|2015|essay|writer|focus|https://www.raptitude.com/2015/03/how-to-get-yourself-to-do-things/|People who delay make their own trouble and then watch it grow. He is one of them, and he has a method.
+Nobody Knows What's Going On|David Cain|2024|essay|writer|think|https://www.raptitude.com/2024/06/nobody-knows-whats-going-on/|A reporter wrote that he was rich, and thousands believed it. How much of your knowledge came that way?
+The Truth Is Always Made of Details|David Cain|2023|essay|writer|think|https://www.raptitude.com/2023/10/the-truth-is-always-made-of-details/|Draw a leaf from memory. Then look at a real one. Your ideas are also simple drawings.
+The Rut Principle|David Cain|2022|essay|writer|hard,focus|https://www.raptitude.com/2022/06/the-rut-principle/|He missed two runs, and then everything became worse. He explains how to get out of the ditch.
+Want More Time? Get Rid of the Easiest Way to Spend It|David Cain|2017|essay|writer|time|https://www.raptitude.com/2017/06/want-more-time-get-rid-of-the-easiest-way-to-spend-it/|He removed three apps from his phone for one month. He writes about the space that they left.
+How to Stop Doing to Start Making|Maria Popova|2018|essay|writer|time|https://www.themarginalian.org/2018/01/24/ursula-k-le-guin-spare-time/|A form asked Ursula K. Le Guin about her spare time. She answers that she has none.
+The Baloney Detection Kit|Maria Popova|2014|list|writer|think|https://www.themarginalian.org/2014/01/03/baloney-detection-kit-carl-sagan/|Carl Sagan gives you a set of tools to find a false argument. Keep them near you.
+The Four Desires Driving All Human Behavior|Maria Popova|2015|essay|writer|people|https://www.themarginalian.org/2015/09/21/bertrand-russell-nobel-prize-acceptance-speech/|Bertrand Russell used his Nobel speech to explain what people want when they have enough food.
+The Dictionary of Obscure Sorrows|Maria Popova|2024|essay|writer|hard|https://www.themarginalian.org/2024/04/12/dictionary-of-obscure-sorrows/|Some feelings have no name. One man made new words for them, and you will know the feelings.
+Why We Hurt Each Other|Maria Popova|2014|essay|writer|courage,people|https://www.themarginalian.org/2014/08/21/leo-tolstoy-gandhi-letter-to-a-hindu/|Tolstoy, near his death, wrote letters to a young Gandhi. They discuss love and violence.
+Edsger Dijkstra's One-Day Workweek|Cal Newport|2023|essay|writer|time,focus|https://calnewport.com/edsger-dijkstras-one-day-workweek/|A great scientist went to the office one day each week. On the other days he could think.
+Better Than Free|Kevin Kelly|2008|essay|writer|money,start|https://kk.org/thetechnium/better-than-fre/|When copies cost nothing, what will people still pay for? He finds eight answers.
+Amish Hackers|Kevin Kelly|2009|essay|writer|think|https://kk.org/thetechnium/amish-hackers-a/|The Amish do not refuse all technology. They test each tool, and they ask what it does to the group.
+The Scarcity of the Long-Term|Kevin Kelly|2024|essay|writer|time|https://kk.org/thetechnium/the-scarcity-of-the-long-term/|It takes centuries to build a Death Star. Can any group keep its attention for so long?
+How I Hire Programmers|Aaron Swartz|2009|essay|engineer|lead|http://www.aaronsw.com/weblog/hiring|He wants to know three things about a person. A normal interview does not tell you.
+I Hate the News|Aaron Swartz|2006|essay|engineer|focus|http://www.aaronsw.com/weblog/hatethenews|People say that a good citizen follows the news. He asks what it changes.
+My Life Offline|Aaron Swartz|2009|essay|engineer|focus,time|http://www.aaronsw.com/weblog/offline2|He lived without the internet for a month. The 30 days felt like six months.
+Who Writes Wikipedia?|Aaron Swartz|2006|study|engineer|people|http://www.aaronsw.com/weblog/whowriteswikipedia|Its founder said that a small group writes it. Swartz counted the letters and found something different.
+The Fermi Paradox|Tim Urban|2014|essay|writer|think|https://waitbutwhy.com/2014/05/fermi-paradox.html|The universe is large and old. Then where are all the other people?
+The Procrastination Matrix|Tim Urban|2015|essay|writer|focus|https://waitbutwhy.com/2015/03/procrastination-matrix.html|Some tasks have no deadline, and they are often your dreams. He draws a map of the problem.
+The Marriage Decision|Tim Urban|2016|essay|writer|people|https://waitbutwhy.com/2016/09/marriage-decision.html|Is this the person for all your life? He gives a careful and funny test.
+A Big Little Idea Called Legibility|Venkatesh Rao|2010|essay|writer|think,lead|https://www.ribbonfarm.com/2010/07/26/a-big-little-idea-called-legibility/|Leaders remove a mess that they do not understand, and then the system dies.
+Attention Is Your Scarcest Resource|Ben Kuhn|2020|essay|engineer|focus,lead|https://www.benkuhn.net/attention/|He had his best ideas in the shower. Then he became a manager, and they were about the wrong work.
+You Don't Need to Work on Hard Problems|Ben Kuhn|2020|essay|engineer|craft|https://www.benkuhn.net/hard/|School rewards the hardest puzzle. Life rewards the problem that matters.
+To Listen Well, Get Curious|Ben Kuhn|2020|essay|engineer|people|https://www.benkuhn.net/listen/|Do not only act like a listener. There is much more in the story than you know.
+The Unreasonable Effectiveness of One-on-Ones|Ben Kuhn|2020|essay|engineer|lead,people|https://www.benkuhn.net/11/|He had a weekly meeting with his partner about her studies, and it helped her very much.
+Your Room Can Be as Bright as the Outdoors|Ben Kuhn|2019|post|engineer|focus|https://www.benkuhn.net/lux|He could not work after dark in winter. One enormous lamp changed that.
+Hard Work vs. Long Work|Seth Godin|2011|essay|writer|courage|https://seths.blog/2011/05/hard-work-vs-long-work/|You can do long work without fear. Hard work is different, because you can fail.
+The Builder's High|Michael Lopp|2014|essay|leader|craft|https://randsinrepose.com/archives/the-builders-high/|On a bad day, build something. The mood goes away while you work.
+The Wolf|Michael Lopp|2014|essay|leader|lead|https://randsinrepose.com/archives/the-wolf/|One engineer works outside all the rules, and the team is better for it.
+The Rands Test|Michael Lopp|2011|list|leader|lead|https://randsinrepose.com/archives/the-rands-test/|Answer some simple questions about your team, and you learn how healthy it is.
+A Forty-Year Career|Will Larson|2019|essay|leader|time|https://lethain.com/forty-year-career/|You will probably work for forty years. Choose your speed, your friends, and your health for that.
+Company, Team, Self|Will Larson|2022|essay|leader|lead|https://lethain.com/company-team-self/|He told managers to put the company first and themselves last. Now he gives different advice.
+In Praise of "Normal" Engineers|Charity Majors|2025|essay|engineer|lead|https://charity.wtf/2025/06/19/in-praise-of-normal-engineers/|A great team does not need heroes. It lets ordinary people do excellent work each day.
+How to Communicate When Trust Is Low|Charity Majors|2023|guide|engineer|people|https://charity.wtf/2023/08/17/how-to-communicate-when-trust-is-low-without-digging-yourself-into-a-deeper-hole/|She and her partner stopped trusting each other. Slow and careful words repaired it.
+If Management Isn't a Promotion, Then Engineering Isn't a Demotion|Charity Majors|2020|essay|engineer|lead|https://charity.wtf/2020/09/06/if-management-isnt-a-promotion-then-engineering-isnt-a-demotion/|People stay in the wrong job because the way back looks like a defeat.
+English Has Been My Pain for 15 Years|Salvatore Sanfilippo|2013|essay|engineer|hard,people|http://antirez.com/news/61|The creator of Redis writes about a wall that English speakers never see.
+Organic Startup Ideas|Paul Graham|2010|essay|founder|start|http://www.paulgraham.com/organic.html|What do you want that nobody makes? Wozniak wanted a computer.
+A Fundraising Survival Guide|Paul Graham|2008|essay|founder|start,money|http://www.paulgraham.com/fundraising.html|To raise money is a cruel process. These rules help you to continue your real work.
+We Need a Middle Class for Startups|Neil Thanedar|2022|essay|founder|start|https://neilthanedar.com/we-need-a-middle-class-for-startups/|A company does not have to be tiny or enormous. He describes a good size between them.
+Advice to Aimless, Excited Programmers|James Hague|2010|essay|engineer|craft|http://prog21.dadgum.com/80.html|You learned a new language, and now you look for a project. This is the wrong way around.
+12 Resolutions for Programmers|Matt Might|2012|list|scientist|craft|https://matt.might.net/articles/programmers-resolutions/|One challenge for each month. Learn some theory, make backups, and stay healthy.
+An Unbelievable Demo|Brendan Gregg|2021|story|engineer|people|https://brendangregg.com/blog/2021-06-04/an-unbelievable-demo.html|People from a large company showed him their new tool. He knew it very well.
+The Depressing Day After You Get TechCrunched|Vinicius Vacanti|2012|story|founder|start,hard|http://viniciusvacanti.com/2012/11/19/the-depressing-day-after-you-get-techcrunched/|The news writes about your company, and you feel famous. Then comes the next day.
+Most 16-Year-Olds Don't Have Servers in Their Rooms|Varun Biniwale|2023|story|engineer|craft|https://varun.ch/server|A boy builds a small data center near his bed, and he learns more than school can teach.
+Making a Font|Rek Bell|2023|guide|artist|craft|https://kokorobot.ca/site/making_a_font.html|She turns her own handwriting into a typeface for her comic, step by step.
+Travel Is No Cure for the Mind|Lawrence Yeo|2018|essay|writer|think|https://moretothat.com/travel-is-no-cure-for-the-mind/|A new place feels new for some days. Then you find that you brought yourself.
+The Riddle of the Well-Paying, Pointless Job|Lawrence Yeo|2019|essay|writer|money|https://moretothat.com/pointless-job/|The salary goes up and the interest goes down. He asks why we stay.
+Being Poor vs. Feeling Poor|Lawrence Yeo|2023|essay|writer|money|https://moretothat.com/being-poor-vs-feeling-poor/|His family had little money, but he never felt poor. Comparison is what makes you feel it.
+The Antidote to Envy|Lawrence Yeo|2023|essay|writer|people|https://moretothat.com/the-antidote-to-envy/|You want the life of a different person. He looks for the place where that feeling starts.
+List One Task, Do It, Cross It Out|Oliver Burkeman|2021|essay|writer|focus,hard|https://www.oliverburkeman.com/onething|On a bad day, make a list with only one item. Do it, and then write the next one.
+The High Price of Mistrust|Farnam Street|2021|essay|writer|people|https://fs.blog/2021/01/mistrust/|When neighbors do not know each other, everything costs more. Trust can come back.
+38 Life Lessons I've Learned in 38 Years|Leo Babauta|2011|list|writer|time|https://zenhabits.net/38/|A father writes to his children, who are far away on his birthday.
+College as an Incubator of Girardian Terror|Dan Wang|2017|essay|writer|people|https://danwang.co/college-girardian-terror/|We fight most with the people who are most like us. A college is full of such people.
+How Schopenhauer's Thought Can Illuminate a Midlife Crisis|Kieran Setiya|2018|essay|philosopher|time,hard|https://aeon.co/ideas/how-schopenhauers-thought-can-illuminate-a-midlife-crisis|You complete one goal after another, and you still feel empty. Do things that have no end.
+The Last Post|Derek K. Miller|2011|post|writer|hard,time|https://www.penmachine.com/2011/05/the-last-post|He had cancer, and he wrote this for his family to put online after his death. He says that he was lucky.
+Depression Part Two|Allie Brosh|2013|story|artist|hard|http://hyperboleandahalf.blogspot.com/2013/05/depression-part-two.html|With simple drawings, she shows what it is like to feel nothing. Many readers saw themselves here.
+Letter to Fanny McCullough|Abraham Lincoln|1862|letter|leader|hard|https://www.abrahamlincolnonline.org/lincoln/speeches/mccull.htm|Her father died in the war. The president wrote to her about sadness and time.
+Letter 1: On Saving Time|Seneca|65|letter|philosopher|time|https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1|People guard their money and give away their hours. Start to count them today.
+Letter 28: On Travel as a Cure for Discontent|Seneca|65|letter|philosopher|think|https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_28|You travel to escape from your troubles, but they come with you. Change your mind, not the sky.
+Letter 63: On Grief for Lost Friends|Seneca|65|letter|philosopher|hard|https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63|Cry, but do not drown. Love the friends that you still have.
+How to Live on 24 Hours a Day|Arnold Bennett|1908|book|writer|time|https://www.gutenberg.org/files/2274/2274-h/2274-h.htm|Each person gets the same 24 hours each morning. Bennett shows where to find the lost ones.
+The Art of Money Getting|P. T. Barnum|1880|book|founder|money|https://www.gutenberg.org/files/8581/8581-h/8581-h.htm|The great showman gives his rules. Avoid debt, and work with all your strength.
+Optimism|Helen Keller|1903|book|writer|hard,courage|https://www.gutenberg.org/files/31622/31622-h/31622-h.htm|She could not see or hear. She explains why she believes that the world is good.
+The World As I See It|Albert Einstein|1931|essay|scientist|think,people|https://history.aip.org/exhibits/einstein/essay.htm|He says that he lives on the work of other people, and that he must give back as much.
+Habit|William James|1890|essay|scientist|focus|https://psychclassics.yorku.ca/James/Principles/prin4.htm|We are bundles of habits. James explains how to start a good one, and why a single slip matters.
+Darwin on Marriage|Charles Darwin|1838|story|scientist|people|https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage|He made two lists: to marry, or not to marry. A wife was better than a dog, he decided.

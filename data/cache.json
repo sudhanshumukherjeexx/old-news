@@ -41,6 +41,12 @@
 "points": 719,
 "words": 1689
 },
+"http://antirez.com/news/61": {
+"code": "200",
+"hn": "6314628",
+"points": 433,
+"words": 1611
+},
 "http://antirez.com/news/86": {
 "code": "200",
 "hn": "9112250",
@@ -142,6 +148,12 @@
 "hn": "10811822",
 "points": 631,
 "words": 5551
+},
+"http://hyperboleandahalf.blogspot.com/2013/05/depression-part-two.html": {
+"code": "200",
+"hn": "18893198",
+"points": 113,
+"words": 10289
 },
 "http://jacobian.org/writing/great-documentation/": {
 "code": "200",
@@ -461,6 +473,12 @@
 "points": 341,
 "words": 8
 },
+"http://prog21.dadgum.com/80.html": {
+"code": "200",
+"hn": "34981496",
+"points": 277,
+"words": 528
+},
 "http://rachelbythebay.com/w/2018/03/23/ducttape/": {
 "code": "000",
 "hn": "16666326",
@@ -533,6 +551,12 @@
 "points": 329,
 "words": 1500
 },
+"http://viniciusvacanti.com/2012/11/19/the-depressing-day-after-you-get-techcrunched/": {
+"code": "200",
+"hn": "4805564",
+"points": 148,
+"words": 923
+},
 "http://worrydream.com/2017-12-30-alan/": {
 "code": "200",
 "hn": "16040127",
@@ -569,6 +593,24 @@
 "points": 614,
 "words": 2468
 },
+"http://www.aaronsw.com/weblog/hatethenews": {
+"code": "200",
+"hn": "9224858",
+"points": 222,
+"words": 6132
+},
+"http://www.aaronsw.com/weblog/hiring": {
+"code": "200",
+"hn": "965982",
+"points": 276,
+"words": 8219
+},
+"http://www.aaronsw.com/weblog/offline2": {
+"code": "200",
+"hn": "721552",
+"points": 206,
+"words": 4508
+},
 "http://www.aaronsw.com/weblog/productivity": {
 "code": "200",
 "hn": "27399713",
@@ -580,6 +622,12 @@
 "hn": "5047285",
 "points": 195,
 "words": 119
+},
+"http://www.aaronsw.com/weblog/whowriteswikipedia": {
+"code": "200",
+"hn": "2035933",
+"points": 165,
+"words": 11657
 },
 "http://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html": {
 "code": "200",
@@ -719,6 +767,12 @@
 "points": 537,
 "words": 223
 },
+"http://www.paulgraham.com/fundraising.html": {
+"code": "200",
+"hn": "270809",
+"points": 145,
+"words": 4872
+},
 "http://www.paulgraham.com/hackernews.html": {
 "code": "200",
 "hn": "495053",
@@ -730,6 +784,12 @@
 "hn": "27417992",
 "points": 386,
 "words": 887
+},
+"http://www.paulgraham.com/organic.html": {
+"code": "200",
+"hn": "1266627",
+"points": 273,
+"words": 1021
 },
 "http://www.paulgraham.com/really.html": {
 "code": "200",
@@ -862,6 +922,12 @@
 "hn": "22062472",
 "points": 484,
 "words": 1427
+},
+"https://aeon.co/ideas/how-schopenhauers-thought-can-illuminate-a-midlife-crisis": {
+"code": "200",
+"hn": "16249975",
+"points": 268,
+"words": 1329
 },
 "https://aeon.co/ideas/opposition-to-galileo-was-scientific-not-just-religious": {
 "code": "200",
@@ -1097,6 +1163,12 @@
 "points": 1592,
 "words": 5
 },
+"https://bigthink.com/neuropsych/richard-feynman-emotional-intelligence/": {
+"code": "200",
+"hn": "3230826",
+"points": 293,
+"words": 2169
+},
 "https://bitcoin.org/bitcoin.pdf": {
 "code": "200",
 "hn": "15883186",
@@ -1114,6 +1186,12 @@
 "hn": "45399204",
 "points": 84,
 "words": 3108
+},
+"https://blog.cloudflare.com/tepd-disaggregation/": {
+"code": "200",
+"hn": "51052631",
+"points": 1,
+"words": 3205
 },
 "https://blog.cloudflare.com/vinext/": {
 "code": "200",
@@ -1241,6 +1319,18 @@
 "points": 17,
 "words": 47855
 },
+"https://brendangregg.com/blog/2021-06-04/an-unbelievable-demo.html": {
+"code": "200",
+"hn": "27390512",
+"points": 2339,
+"words": 2611
+},
+"https://calnewport.com/edsger-dijkstras-one-day-workweek/": {
+"code": "200",
+"hn": "37030027",
+"points": 195,
+"words": 648
+},
 "https://calnewport.com/on-the-slow-productivity-of-john-wick/": {
 "code": "200",
 "hn": "36335104",
@@ -1301,11 +1391,29 @@
 "points": 248,
 "words": 2830
 },
+"https://charity.wtf/2020/09/06/if-management-isnt-a-promotion-then-engineering-isnt-a-demotion/": {
+"code": "200",
+"hn": "24444644",
+"points": 186,
+"words": 2318
+},
+"https://charity.wtf/2023/08/17/how-to-communicate-when-trust-is-low-without-digging-yourself-into-a-deeper-hole/": {
+"code": "200",
+"hn": "37166946",
+"points": 629,
+"words": 1677
+},
 "https://charity.wtf/2025/06/08/on-how-long-it-takes-to-know-if-a-job-is-right-for-you-or-not/": {
 "code": "200",
 "hn": "44224729",
 "points": 283,
 "words": 1571
+},
+"https://charity.wtf/2025/06/19/in-praise-of-normal-engineers/": {
+"code": "200",
+"hn": "44320806",
+"points": 158,
+"words": 3097
 },
 "https://ciechanow.ski/airfoil/": {
 "code": "200",
@@ -1439,6 +1547,12 @@
 "points": 339,
 "words": 994
 },
+"https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/": {
+"code": "200",
+"hn": "34401459",
+"points": 48,
+"words": 2744
+},
 "https://collabfund.com/blog/how-i-think-about-debt/": {
 "code": "200",
 "hn": "40274158",
@@ -1457,17 +1571,47 @@
 "points": 233,
 "words": 1089
 },
+"https://collabfund.com/blog/mental-liquidity/": {
+"code": "200",
+"hn": "36280772",
+"points": 221,
+"words": 896
+},
+"https://collabfund.com/blog/risk-and-regret/": {
+"code": "200",
+"hn": "34743600",
+"points": 23,
+"words": 521
+},
+"https://collabfund.com/blog/selfish-writing/": {
+"code": "200",
+"hn": "34012796",
+"points": 65,
+"words": 675
+},
 "https://collabfund.com/blog/the-art-and-science-of-spending-money/": {
 "code": "200",
 "hn": "34396605",
 "points": 243,
 "words": 4025
 },
+"https://collabfund.com/blog/the-dumber-side-of-smart-people/": {
+"code": "200",
+"hn": "39626454",
+"points": 98,
+"words": 1242
+},
 "https://collabfund.com/blog/the-psychology-of-money/": {
 "code": "200",
 "hn": null,
 "points": 0,
 "words": 8017
+},
+"https://collabfund.com/blog/useful-and-overlooked-skills/": {
+"code": "200",
+"hn": "40690265",
+"points": 66,
+"words": 942
 },
 "https://courses.cs.umbc.edu/471/papers/turing.pdf": {
 "code": "200",
@@ -1480,6 +1624,12 @@
 "hn": "23738083",
 "points": 310,
 "words": 3174
+},
+"https://cslewisofficial.substack.com/p/advice-to-a-young-writer": {
+"code": "200",
+"hn": "3793141",
+"points": 249,
+"words": 646
 },
 "https://cursor.com/blog/composer": {
 "code": "200",
@@ -1559,6 +1709,12 @@
 "points": 1269,
 "words": 4334
 },
+"https://danwang.co/college-girardian-terror/": {
+"code": "200",
+"hn": "21955489",
+"points": 95,
+"words": 3153
+},
 "https://danwang.co/how-technology-grows/": {
 "code": "200",
 "hn": "21350423",
@@ -1582,6 +1738,12 @@
 "hn": "40130506",
 "points": 3,
 "words": 706
+},
+"https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong": {
+"code": "200",
+"hn": "50949582",
+"points": 5,
+"words": 3029
 },
 "https://discord.com/blog/how-discord-stores-trillions-of-messages": {
 "code": "200",
@@ -1655,11 +1817,35 @@
 "points": 0,
 "words": 8681
 },
+"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 623
+},
+"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_28": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1034
+},
+"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1757
+},
 "https://en.wikisource.org/wiki/Open_Letter_to_Hobbyists": {
 "code": "429",
 "hn": null,
 "points": 0,
 "words": 0
+},
+"https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2701
 },
 "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/": {
 "code": "200",
@@ -1714,6 +1900,12 @@
 "hn": "36965993",
 "points": 436,
 "words": 13595
+},
+"https://eugeneyan.com/writing/public-evals": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8324
 },
 "https://eugeneyan.com/writing/recsys-llm/": {
 "code": "200",
@@ -1805,6 +1997,12 @@
 "points": 260,
 "words": 747
 },
+"https://fs.blog/2021/01/mistrust/": {
+"code": "200",
+"hn": "25903576",
+"points": 351,
+"words": 2497
+},
 "https://fs.blog/2021/03/thinking-rate-fixed/": {
 "code": "200",
 "hn": "26302455",
@@ -1870,6 +2068,12 @@
 "hn": "43006847",
 "points": 2,
 "words": 1573
+},
+"https://fs.blog/kurt-vonneguts-letter-book-burning/": {
+"code": "200",
+"hn": "3776040",
+"points": 943,
+"words": 1106
 },
 "https://fs.blog/richard-feynman-what-problems-to-solve/": {
 "code": "200",
@@ -1955,6 +2159,12 @@
 "points": 3,
 "words": 10353
 },
+"https://hamel.dev/blog/posts/benchmarks/": {
+"code": "200",
+"hn": "50948647",
+"points": 553,
+"words": 5479
+},
 "https://hamel.dev/blog/posts/evals-faq/": {
 "code": "200",
 "hn": "44430117",
@@ -2014,6 +2224,12 @@
 "hn": "32628196",
 "points": 553,
 "words": 2089
+},
+"https://history.aip.org/exhibits/einstein/essay.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 845
 },
 "https://horace.io/brrr_intro.html": {
 "code": "200",
@@ -2375,11 +2591,29 @@
 "points": 266,
 "words": 620
 },
+"https://kk.org/thetechnium/amish-hackers-a/": {
+"code": "200",
+"hn": "29905288",
+"points": 129,
+"words": 3802
+},
+"https://kk.org/thetechnium/better-than-fre/": {
+"code": "200",
+"hn": "14431233",
+"points": 194,
+"words": 2817
+},
 "https://kk.org/thetechnium/how-will-the-miracle-happen-today/": {
 "code": "200",
 "hn": "46489514",
 "points": 542,
 "words": 2459
+},
+"https://kk.org/thetechnium/the-scarcity-of-the-long-term/": {
+"code": "200",
+"hn": "39313480",
+"points": 123,
+"words": 900
 },
 "https://kk.org/thetechnium/you-are-not-late/": {
 "code": "200",
@@ -2392,6 +2626,12 @@
 "hn": "30240428",
 "points": 293,
 "words": 1969
+},
+"https://kokorobot.ca/site/making_a_font.html": {
+"code": "200",
+"hn": "38421452",
+"points": 352,
+"words": 2027
 },
 "https://lawsofux.com/": {
 "code": "200",
@@ -2411,11 +2651,23 @@
 "points": 307,
 "words": 1368
 },
+"https://lethain.com/company-team-self/": {
+"code": "200",
+"hn": "33813754",
+"points": 106,
+"words": 1044
+},
 "https://lethain.com/eng-strategies/": {
 "code": "200",
 "hn": "34859979",
 "points": 305,
 "words": 6187
+},
+"https://lethain.com/forty-year-career/": {
+"code": "200",
+"hn": "21304568",
+"points": 168,
+"words": 2683
 },
 "https://lethain.com/hard-to-work-with/": {
 "code": "200",
@@ -2519,6 +2771,12 @@
 "points": 418,
 "words": 14320
 },
+"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
+"code": "200",
+"hn": "50506376",
+"points": 248,
+"words": 9357
+},
 "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms": {
 "code": "200",
 "hn": "42966720",
@@ -2602,6 +2860,12 @@
 "hn": "42671512",
 "points": 410,
 "words": 1096
+},
+"https://matt.might.net/articles/programmers-resolutions/": {
+"code": "200",
+"hn": "3419925",
+"points": 521,
+"words": 2733
 },
 "https://mcfunley.com/choose-boring-technology": {
 "code": "200",
@@ -2693,6 +2957,30 @@
 "points": 0,
 "words": 12317
 },
+"https://moretothat.com/being-poor-vs-feeling-poor/": {
+"code": "200",
+"hn": "37884514",
+"points": 38,
+"words": 1222
+},
+"https://moretothat.com/pointless-job/": {
+"code": "200",
+"hn": "36355820",
+"points": 40,
+"words": 2493
+},
+"https://moretothat.com/the-antidote-to-envy/": {
+"code": "200",
+"hn": "34752486",
+"points": 79,
+"words": 1453
+},
+"https://moretothat.com/travel-is-no-cure-for-the-mind/": {
+"code": "200",
+"hn": "30235262",
+"points": 339,
+"words": 3500
+},
 "https://nabeelqu.co/understanding": {
 "code": "429",
 "hn": "23802645",
@@ -2728,6 +3016,12 @@
 "hn": "44031535",
 "points": 449,
 "words": 59
+},
+"https://neilthanedar.com/we-need-a-middle-class-for-startups/": {
+"code": "200",
+"hn": "31327219",
+"points": 899,
+"words": 1192
 },
 "https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39": {
 "code": "403",
@@ -2771,6 +3065,12 @@
 "points": 442,
 "words": 2088
 },
+"https://news.lettersofnote.com/p/1984-v-a-brave-new-world": {
+"code": "200",
+"hn": "8498782",
+"points": 449,
+"words": 858
+},
 "https://news.lettersofnote.com/p/make-your-soul-grow": {
 "code": "200",
 "hn": null,
@@ -2782,6 +3082,12 @@
 "hn": "30892081",
 "points": 346,
 "words": 2049
+},
+"https://news.lettersofnote.com/p/nothing-fruitful-or-sincere-could": {
+"code": "200",
+"hn": "45264340",
+"points": 271,
+"words": 341
 },
 "https://news.lettersofnote.com/p/nothing-good-gets-away": {
 "code": "200",
@@ -3023,6 +3329,12 @@
 "points": 0,
 "words": 3400
 },
+"https://psychclassics.yorku.ca/James/Principles/prin4.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 10297
+},
 "https://rachelbythebay.com/w/2013/06/05/duck/": {
 "code": "000",
 "hn": "9137736",
@@ -3035,11 +3347,35 @@
 "points": 159,
 "words": 1900
 },
+"https://randsinrepose.com/archives/the-builders-high/": {
+"code": "200",
+"hn": "7009318",
+"points": 199,
+"words": 846
+},
+"https://randsinrepose.com/archives/the-rands-test/": {
+"code": "200",
+"hn": "24478102",
+"points": 1,
+"words": 3339
+},
 "https://randsinrepose.com/archives/the-seven-levels-of-busy/": {
 "code": "200",
 "hn": "33619610",
 "points": 306,
 "words": 1242
+},
+"https://randsinrepose.com/archives/the-wolf/": {
+"code": "200",
+"hn": "8253627",
+"points": 178,
+"words": 2121
+},
+"https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+"code": "200",
+"hn": "51009936",
+"points": 1,
+"words": 1708
 },
 "https://research.google/blog/looking-back-at-speculative-decoding/": {
 "code": "200",
@@ -3149,6 +3485,12 @@
 "points": 617,
 "words": 3850
 },
+"https://seths.blog/2011/05/hard-work-vs-long-work/": {
+"code": "200",
+"hn": "24293581",
+"points": 208,
+"words": 370
+},
 "https://seths.blog/2021/12/dont-waste-the-good-days/": {
 "code": "200",
 "hn": "29754120",
@@ -3215,17 +3557,47 @@
 "points": 849,
 "words": 3787
 },
+"https://sive.rs/2c": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 6252
+},
 "https://sive.rs/below-average": {
 "code": "200",
 "hn": "25426976",
 "points": 376,
 "words": 22265
 },
+"https://sive.rs/delegate": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 827
+},
+"https://sive.rs/full": {
+"code": "200",
+"hn": "30281205",
+"points": 17,
+"words": 66083
+},
 "https://sive.rs/hellyeah": {
 "code": "200",
 "hn": "48134533",
 "points": 3,
 "words": 37415
+},
+"https://sive.rs/itunes": {
+"code": "200",
+"hn": "30613967",
+"points": 683,
+"words": 1169
+},
+"https://sive.rs/jadr": {
+"code": "200",
+"hn": "40676963",
+"points": 114,
+"words": 4520
 },
 "https://sive.rs/kimo": {
 "code": "200",
@@ -3239,6 +3611,12 @@
 "points": 478,
 "words": 12506
 },
+"https://sive.rs/loss": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 23233
+},
 "https://sive.rs/plaintext": {
 "code": "200",
 "hn": "30521545",
@@ -3251,11 +3629,35 @@
 "points": 472,
 "words": 24225
 },
+"https://sive.rs/real": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 18519
+},
+"https://sive.rs/relax": {
+"code": "200",
+"hn": "32625253",
+"points": 194,
+"words": 26689
+},
 "https://sive.rs/slow": {
 "code": "200",
 "hn": "35039358",
 "points": 547,
 "words": 28042
+},
+"https://sive.rs/trust": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 55457
+},
+"https://sive.rs/xn": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 861
 },
 "https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/": {
 "code": "200",
@@ -3527,6 +3929,12 @@
 "points": 0,
 "words": 1
 },
+"https://varun.ch/server": {
+"code": "200",
+"hn": "38710318",
+"points": 615,
+"words": 1800
+},
 "https://vickiboykis.com/2026/06/15/running-local-models-is-good-now/": {
 "code": "200",
 "hn": "48555993",
@@ -3551,6 +3959,12 @@
 "points": 362,
 "words": 2613
 },
+"https://waitbutwhy.com/2014/05/fermi-paradox.html": {
+"code": "200",
+"hn": "8796270",
+"points": 223,
+"words": 4799
+},
 "https://waitbutwhy.com/2014/05/life-weeks.html": {
 "code": "200",
 "hn": "7729536",
@@ -3569,6 +3983,12 @@
 "points": 65,
 "words": 7979
 },
+"https://waitbutwhy.com/2015/03/procrastination-matrix.html": {
+"code": "200",
+"hn": "38833440",
+"points": 97,
+"words": 6312
+},
 "https://waitbutwhy.com/2015/11/the-cook-and-the-chef-musks-secret-sauce.html": {
 "code": "200",
 "hn": "10533837",
@@ -3580,6 +4000,12 @@
 "hn": "28239424",
 "points": 64,
 "words": 1181
+},
+"https://waitbutwhy.com/2016/09/marriage-decision.html": {
+"code": "200",
+"hn": "17958032",
+"points": 74,
+"words": 4551
 },
 "https://waitbutwhy.com/2018/04/picking-career.html": {
 "code": "200",
@@ -3652,6 +4078,12 @@
 "hn": "26819523",
 "points": 131,
 "words": 5667
+},
+"https://www.abrahamlincolnonline.org/lincoln/speeches/mccull.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 402
 },
 "https://www.aerogrammestudio.com/2013/03/07/pixars-22-rules-of-storytelling/": {
 "code": "200",
@@ -3749,6 +4181,12 @@
 "points": 3,
 "words": 3257
 },
+"https://www.anthropic.com/research/components-of-agent-memory": {
+"code": "200",
+"hn": "50402212",
+"points": 190,
+"words": 4113
+},
 "https://www.anthropic.com/research/small-samples-poison": {
 "code": "200",
 "hn": "45529587",
@@ -3779,17 +4217,47 @@
 "points": 309,
 "words": 2298
 },
+"https://www.benkuhn.net/11/": {
+"code": "200",
+"hn": "30152268",
+"points": 227,
+"words": 1190
+},
 "https://www.benkuhn.net/abyss/": {
 "code": "200",
 "hn": "34094627",
 "points": 368,
 "words": 3450
 },
+"https://www.benkuhn.net/attention/": {
+"code": "200",
+"hn": "24391686",
+"points": 674,
+"words": 1225
+},
+"https://www.benkuhn.net/hard/": {
+"code": "200",
+"hn": "28206991",
+"points": 415,
+"words": 1000
+},
 "https://www.benkuhn.net/impatient/": {
 "code": "200",
 "hn": "24028255",
 "points": 5,
 "words": 2129
+},
+"https://www.benkuhn.net/listen/": {
+"code": "200",
+"hn": "25403240",
+"points": 185,
+"words": 1365
+},
+"https://www.benkuhn.net/lux": {
+"code": "200",
+"hn": "21660718",
+"points": 740,
+"words": 1409
 },
 "https://www.berkshirehathaway.com/letters/1987.html": {
 "code": "200",
@@ -3880,6 +4348,12 @@
 "hn": "47605653",
 "points": 3,
 "words": 16147
+},
+"https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 4021
 },
 "https://www.databricks.com/blog/managing-ai-coding-costs-scale": {
 "code": "200",
@@ -4073,6 +4547,24 @@
 "points": 0,
 "words": 451
 },
+"https://www.gutenberg.org/files/2274/2274-h/2274-h.htm": {
+"code": "200",
+"hn": "5393142",
+"points": 135,
+"words": 15969
+},
+"https://www.gutenberg.org/files/31622/31622-h/31622-h.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 11878
+},
+"https://www.gutenberg.org/files/8581/8581-h/8581-h.htm": {
+"code": "200",
+"hn": "34447945",
+"points": 194,
+"words": 16720
+},
 "https://www.gwern.net/Complement#2": {
 "code": "200",
 "hn": "17047348",
@@ -4150,6 +4642,12 @@
 "hn": "29213064",
 "points": 368,
 "words": 1105
+},
+"https://www.isegoria.net/2010/06/you-don%e2%80%99t-understand-ordinary-people/": {
+"code": "200",
+"hn": "1417891",
+"points": 264,
+"words": 2268
 },
 "https://www.jefftk.com/p/accidentally-load-bearing": {
 "code": "200",
@@ -4444,6 +4942,12 @@
 "hn": "44146998",
 "points": 3,
 "words": 0
+},
+"https://www.oliverburkeman.com/onething": {
+"code": "200",
+"hn": "36253882",
+"points": 449,
+"words": 759
 },
 "https://www.openculture.com/2014/01/leonardo-da-vincis-handwritten-resume-1482.html": {
 "code": "200",
@@ -4745,6 +5249,12 @@
 "points": 0,
 "words": 1947
 },
+"https://www.penmachine.com/2011/05/the-last-post": {
+"code": "200",
+"hn": "2514270",
+"points": 604,
+"words": 4406
+},
 "https://www.perell.com/blog/50-ideas-that-changed-my-life": {
 "code": "200",
 "hn": "23445944",
@@ -4781,17 +5291,47 @@
 "points": 350,
 "words": 5376
 },
+"https://www.raptitude.com/2015/03/how-to-get-yourself-to-do-things/": {
+"code": "200",
+"hn": "27495535",
+"points": 229,
+"words": 7595
+},
 "https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/": {
 "code": "200",
 "hn": "30430041",
 "points": 1256,
 "words": 20247
 },
+"https://www.raptitude.com/2017/06/want-more-time-get-rid-of-the-easiest-way-to-spend-it/": {
+"code": "200",
+"hn": "17228480",
+"points": 85,
+"words": 8113
+},
 "https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/": {
 "code": "200",
 "hn": "30013025",
 "points": 406,
 "words": 10074
+},
+"https://www.raptitude.com/2022/06/the-rut-principle/": {
+"code": "200",
+"hn": "31699336",
+"points": 91,
+"words": 6032
+},
+"https://www.raptitude.com/2023/10/the-truth-is-always-made-of-details/": {
+"code": "200",
+"hn": "38276743",
+"points": 204,
+"words": 3734
+},
+"https://www.raptitude.com/2024/06/nobody-knows-whats-going-on/": {
+"code": "200",
+"hn": "40733615",
+"points": 225,
+"words": 5667
 },
 "https://www.raptitude.com/2024/08/do-quests-not-goals/": {
 "code": "200",
@@ -4816,6 +5356,12 @@
 "hn": "47286657",
 "points": 325,
 "words": 4296
+},
+"https://www.ribbonfarm.com/2010/07/26/a-big-little-idea-called-legibility/": {
+"code": "200",
+"hn": "21996377",
+"points": 146,
+"words": 2906
 },
 "https://www.ribbonfarm.com/2020/01/16/the-internet-of-beefs/": {
 "code": "200",
@@ -4949,11 +5495,29 @@
 "points": 0,
 "words": 2317
 },
+"https://www.themarginalian.org/2014/01/03/baloney-detection-kit-carl-sagan/": {
+"code": "200",
+"hn": "38060912",
+"points": 205,
+"words": 3432
+},
+"https://www.themarginalian.org/2014/08/21/leo-tolstoy-gandhi-letter-to-a-hindu/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3760
+},
 "https://www.themarginalian.org/2014/10/24/how-to-do-nothing-with-nobody-all-alone-by-yourself/": {
 "code": "200",
 "hn": "32053175",
 "points": 272,
 "words": 3249
+},
+"https://www.themarginalian.org/2015/09/21/bertrand-russell-nobel-prize-acceptance-speech/": {
+"code": "200",
+"hn": "29679611",
+"points": 210,
+"words": 2700
 },
 "https://www.themarginalian.org/2015/10/02/martha-graham-creativity-divine-dissatisfaction/": {
 "code": "200",
@@ -4972,6 +5536,18 @@
 "hn": "40521963",
 "points": 450,
 "words": 3726
+},
+"https://www.themarginalian.org/2018/01/24/ursula-k-le-guin-spare-time/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2310
+},
+"https://www.themarginalian.org/2024/04/12/dictionary-of-obscure-sorrows/": {
+"code": "200",
+"hn": "40067184",
+"points": 117,
+"words": 2353
 },
 "https://www.theredhandfiles.com/chat-gpt-what-do-you-think/": {
 "code": "200",
@@ -5074,5 +5650,11 @@
 "hn": "37592546",
 "points": 2,
 "words": 0
+},
+"https://zenhabits.net/38/": {
+"code": "200",
+"hn": "2500693",
+"points": 93,
+"words": 2104
 }
 }

@@ -8,7 +8,7 @@ cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 fixed = {k: int(v) for k, v in (l.rsplit('|', 1) for l in open('content/minutes.txt').read().split('\n') if '|' in l)}
 alias = dict(l.split('|') for l in open('content/hn-old-links.txt').read().split('\n') if '|' in l)
 rows = lambda f: [l.split('|') for l in open('content/' + f, encoding='utf8').read().split('\n') if '|' in l and l[0] != '#']
-PAID = {'hbr.org', 'newyorker.com', 'nytimes.com', 'wired.com', 'vulture.com', 'vogue.com'}   # these sites ask for money, so their texts do not go in the library
+from build_lists import PAID   # these sites ask for money, so their texts do not go in the library
 
 COMMENTS = {'gutenberg.org', 'slatestarcodex.com', 'nav.al', 'arxiv.org', 'sive.rs', 'solar.lowtechmagazine.com'}   # comments or a short summary make the word count wrong here
 
@@ -40,3 +40,8 @@ for x in L:
 assert len(L) > 700, 'Too few texts. Look at the files in content/.'
 json.dump(L, open('data/library.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'), indent=0)
 print(len(L), 'texts by', len({x['by'] for x in L}), 'authors on', len({x['site'] for x in L}), 'sites')
+# keep the numbers in the README correct
+import collections
+R = open('README.md', encoding='utf8').read(); c = collections.Counter(t for x in L for t in x['tags'])
+N = re.sub(r'(#on-(\w+)\) \| )\d+', lambda m: m[1] + str(c[m[2]]), re.sub(r'more than \d+00 essays', f'more than {len(L) // 100 * 100} essays', R))
+if N != R and len(N) > 1000: open('README.md', 'w', encoding='utf8').write(N)

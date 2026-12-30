@@ -6,7 +6,7 @@
 
 ### [Open Take Five](https://sudhanshumukherjeexx.github.io/old-news/)
 
-There is too much to read, and most of it is only new. Take Five gives you five texts that are still good. They come from a vault of more than 800 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
+There is too much to read, and most of it is only new. Take Five gives you five texts that are still good. They come from a vault of more than 900 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
 
 You can find Paul Graham, Warren Buffett, Steve Jobs, NASA memos, Nobel lectures, Seneca, Toni Morrison, Vincent van Gogh, and the engineers who write the best blogs.
 
@@ -26,17 +26,17 @@ On a computer, press `R` to shuffle. There is no account and no tracking. Your l
 
 | Topic | Texts | Contents |
 | --- | --- | --- |
-| [Think well](https://sudhanshumukherjeexx.github.io/old-news/#on-think) | 227 | How to see clearly and change your mind |
-| [Do good work](https://sudhanshumukherjeexx.github.io/old-news/#on-craft) | 226 | How careful people make things |
-| [AI engineering](https://sudhanshumukherjeexx.github.io/old-news/#on-ai) | 150 | How companies build AI systems |
-| [Start something](https://sudhanshumukherjeexx.github.io/old-news/#on-start) | 101 | How to begin, find an idea, and get the first customers |
-| [Courage](https://sudhanshumukherjeexx.github.io/old-news/#on-courage) | 80 | People who said or did the hard thing |
-| [People](https://sudhanshumukherjeexx.github.io/old-news/#on-people) | 70 | Friends, teams, and how to be kind |
-| [Focus](https://sudhanshumukherjeexx.github.io/old-news/#on-focus) | 59 | Attention and habits |
-| [Lead](https://sudhanshumukherjeexx.github.io/old-news/#on-lead) | 57 | How to guide a team |
-| [Money](https://sudhanshumukherjeexx.github.io/old-news/#on-money) | 45 | How to earn it and keep it |
-| [Time](https://sudhanshumukherjeexx.github.io/old-news/#on-time) | 44 | Life is short |
-| [Hard days](https://sudhanshumukherjeexx.github.io/old-news/#on-hard) | 38 | For the days when life hurts |
+| [Think well](https://sudhanshumukherjeexx.github.io/old-news/#on-think) | 237 | How to see clearly and change your mind |
+| [Do good work](https://sudhanshumukherjeexx.github.io/old-news/#on-craft) | 233 | How careful people make things |
+| [AI engineering](https://sudhanshumukherjeexx.github.io/old-news/#on-ai) | 157 | How companies build AI systems |
+| [Start something](https://sudhanshumukherjeexx.github.io/old-news/#on-start) | 106 | How to begin, find an idea, and get the first customers |
+| [Courage](https://sudhanshumukherjeexx.github.io/old-news/#on-courage) | 85 | People who said or did the hard thing |
+| [People](https://sudhanshumukherjeexx.github.io/old-news/#on-people) | 89 | Friends, teams, and how to be kind |
+| [Focus](https://sudhanshumukherjeexx.github.io/old-news/#on-focus) | 70 | Attention and habits |
+| [Lead](https://sudhanshumukherjeexx.github.io/old-news/#on-lead) | 70 | How to guide a team |
+| [Money](https://sudhanshumukherjeexx.github.io/old-news/#on-money) | 53 | How to earn it and keep it |
+| [Time](https://sudhanshumukherjeexx.github.io/old-news/#on-time) | 58 | Life is short |
+| [Hard days](https://sudhanshumukherjeexx.github.io/old-news/#on-hard) | 50 | For the days when life hurts |
 
 One text can have two topics.
 
@@ -55,6 +55,17 @@ To add it yourself:
 3. Send a pull request.
 
 If a link does not work, please open an issue too.
+
+## Grow the vault with Claude
+
+This repository has a [skill](.claude/skills/grow-take-five/SKILL.md) for Claude. Ask Claude to “grow the vault”. It finds new texts, reads them, writes the notes, and checks the links. The tools also work without Claude:
+
+| Tool | Use |
+| --- | --- |
+| `tools/find.py` | Makes a list of texts that are not in the vault. |
+| `tools/read.py` | Shows the title, the year, and a part of a page. |
+| `tools/add.py` | Checks new lines and adds the good ones. |
+| `tools/check_links.py` | Finds links that do not work. |
 
 ## Run it on your computer
 

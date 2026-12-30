@@ -6484,12 +6484,12 @@
 "kind":"letter",
 "who":"writer",
 "tags":[
-"think"
+"courage"
 ],
-"url":"http://www.lettersofnote.com/2012/03/i-am-very-real.html",
+"url":"https://fs.blog/kurt-vonneguts-letter-book-burning/",
 "note":"A school burned his novel. Vonnegut wrote to the man who did it.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"fs.blog",
+"min":5,
 "pts":943,
 "hn":"3776040"
 },
@@ -7007,7 +7007,7 @@
 "start"
 ],
 "url":"https://paulgraham.com/earn.html",
-"note":"He spoke at Oxford about how a person can earn a billion dollars honestly.",
+"note":"He spoke at Oxford about how a person can earn a billion dollars.",
 "site":"paulgraham.com",
 "min":10,
 "pts":739,
@@ -7089,7 +7089,7 @@
 "people"
 ],
 "url":"http://rachelbythebay.com/w/2021/01/17/woe/",
-"note":"Eight short facts about work that nobody tells you on the first day.",
+"note":"Short facts about work that nobody tells you on the first day.",
 "site":"rachelbythebay.com",
 "min":0,
 "pts":730,
@@ -8593,10 +8593,10 @@
 "tags":[
 "think"
 ],
-"url":"http://www.lettersofnote.com/2012/03/1984-v-brave-new-world.html",
+"url":"https://news.lettersofnote.com/p/1984-v-a-brave-new-world",
 "note":"Huxley wrote to his old student Orwell, and he said whose dark future will arrive.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"news.lettersofnote.com",
+"min":4,
 "pts":449,
 "hn":"8498782"
 },
@@ -9094,12 +9094,12 @@
 "tags":[
 "think"
 ],
-"url":"https://eugeneyan.com/writing/llm-lessons/",
+"url":"https://applied-llms.org/",
 "note":"Six people who build with language models share what worked and what did not.",
-"site":"eugeneyan.com",
+"site":"applied-llms.org",
 "min":62,
-"pts":401,
-"hn":"40534293"
+"pts":3,
+"hn":"40551803"
 },
 {
 "t":"Why It's Safe for Founders to Be Nice",
@@ -10208,15 +10208,15 @@
 "by":"J. Robert Oppenheimer",
 "y":1943,
 "kind":"letter",
-"who":"writer",
+"who":"scientist",
 "tags":[
-"start",
-"money"
+"people",
+"lead"
 ],
-"url":"http://www.lettersofnote.com/2009/12/he-is-second-dirac-only-this-time-human.html",
+"url":"https://bigthink.com/neuropsych/richard-feynman-emotional-intelligence/",
 "note":"He told a university to hire a young physicist, and he was not wrong.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"bigthink.com",
+"min":9,
 "pts":293,
 "hn":"3230826"
 },
@@ -10599,14 +10599,15 @@
 "by":"Bertrand Russell",
 "y":1962,
 "kind":"letter",
-"who":"writer",
+"who":"philosopher",
 "tags":[
-"think"
+"courage",
+"people"
 ],
-"url":"https://lettersofnote.com/2016/02/02/every-ounce-of-my-energy/",
+"url":"https://news.lettersofnote.com/p/nothing-fruitful-or-sincere-could",
 "note":"A philosopher explains, in one short letter, why he will not debate with a fascist.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"news.lettersofnote.com",
+"min":1,
 "pts":271,
 "hn":"45264340"
 },
@@ -10680,14 +10681,15 @@
 "by":"Richard Feynman",
 "y":1985,
 "kind":"letter",
-"who":"writer",
+"who":"scientist",
 "tags":[
-"people"
+"people",
+"lead"
 ],
-"url":"http://www.lettersofnote.com/2010/06/you-dont-understand-ordinary-people.html",
+"url":"https://www.isegoria.net/2010/06/you-don%e2%80%99t-understand-ordinary-people/",
 "note":"Feynman told a young genius to stay away from management.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"isegoria.net",
+"min":10,
 "pts":264,
 "hn":"1417891"
 },
@@ -10831,10 +10833,10 @@
 "tags":[
 "craft"
 ],
-"url":"http://www.lettersofnote.com/2012/04/c-s-lewis-on-writing.html",
+"url":"https://cslewisofficial.substack.com/p/advice-to-a-young-writer",
 "note":"A child asked Lewis how to write. He answered with five simple rules.",
-"site":"lettersofnote.com",
-"min":0,
+"site":"cslewisofficial.substack.com",
+"min":3,
 "pts":249,
 "hn":"3793141"
 },
@@ -11145,6 +11147,1353 @@
 "min":3,
 "pts":232,
 "hn":"9102110"
+},
+{
+"t":"Mental Liquidity",
+"by":"Morgan Housel",
+"y":2023,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"think"
+],
+"url":"https://collabfund.com/blog/mental-liquidity/",
+"note":"Can you drop an old belief quickly when the facts change? Einstein could not always do it.",
+"site":"collabfund.com",
+"min":4,
+"pts":221,
+"hn":"36280772"
+},
+{
+"t":"The Dumber Side of Smart People",
+"by":"Morgan Housel",
+"y":2024,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"think"
+],
+"url":"https://collabfund.com/blog/the-dumber-side-of-smart-people/",
+"note":"Too much water can kill you. Too much cleverness has its own dangers.",
+"site":"collabfund.com",
+"min":5,
+"pts":98,
+"hn":"39626454"
+},
+{
+"t":"Useful and Overlooked Skills",
+"by":"Morgan Housel",
+"y":2024,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"people"
+],
+"url":"https://collabfund.com/blog/useful-and-overlooked-skills/",
+"note":"One of these skills is to accept some nonsense. Roosevelt was very good at it.",
+"site":"collabfund.com",
+"min":4,
+"pts":66,
+"hn":"40690265"
+},
+{
+"t":"Getting Wealthy vs. Staying Wealthy",
+"by":"Morgan Housel",
+"y":2022,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"money"
+],
+"url":"https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
+"note":"The crash of 1929 made one man rich and destroyed a different man. Four years later, both had lost everything.",
+"site":"collabfund.com",
+"min":12,
+"pts":48,
+"hn":"34401459"
+},
+{
+"t":"Risk and Regret",
+"by":"Morgan Housel",
+"y":2023,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"time",
+"money"
+],
+"url":"https://collabfund.com/blog/risk-and-regret/",
+"note":"A choice that is easy today can cost you years. Ask what you will regret.",
+"site":"collabfund.com",
+"min":2,
+"pts":23,
+"hn":"34743600"
+},
+{
+"t":"Selfish Writing",
+"by":"Morgan Housel",
+"y":2018,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"craft"
+],
+"url":"https://collabfund.com/blog/selfish-writing/",
+"note":"Howard Marks wrote memos for ten years, and nobody answered. He continued.",
+"site":"collabfund.com",
+"min":3,
+"pts":65,
+"hn":"34012796"
+},
+{
+"t":"Relax for the Same Result",
+"by":"Derek Sivers",
+"y":2015,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"time",
+"focus"
+],
+"url":"https://sive.rs/relax",
+"note":"He rode his bicycle at full speed for 43 minutes. Then he relaxed, and it took 45.",
+"site":"sive.rs",
+"min":0,
+"pts":194,
+"hn":"32625253"
+},
+{
+"t":"The Day Steve Jobs Dissed Me in a Keynote",
+"by":"Derek Sivers",
+"y":2010,
+"kind":"story",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"https://sive.rs/itunes",
+"note":"A small music shop made a promise that only Apple could keep. He never did that again.",
+"site":"sive.rs",
+"min":0,
+"pts":683,
+"hn":"30613967"
+},
+{
+"t":"A Real Person, a Lot Like You",
+"by":"Derek Sivers",
+"y":2010,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"people"
+],
+"url":"https://sive.rs/real",
+"note":"A cruel message put his friend in bed for a weekend. Think of the person who reads your words.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"My Loss",
+"by":"Derek Sivers",
+"y":2010,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"hard"
+],
+"url":"https://sive.rs/loss",
+"note":"In one year he lost his wife, his money, and his company. He tells you what he learned.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"It's All Who You Know?",
+"by":"Derek Sivers",
+"y":2013,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"people"
+],
+"url":"https://sive.rs/xn",
+"note":"A student bought pizza for a hungry guest. That small act started his career in music.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Delegate or Die: The Self-Employed Trap",
+"by":"Derek Sivers",
+"y":2011,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"lead"
+],
+"url":"https://sive.rs/delegate",
+"note":"His employees asked him a question every five minutes. He answered each one to all of them.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"What If You Didn't Need Money or Attention?",
+"by":"Derek Sivers",
+"y":2014,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"money",
+"time"
+],
+"url":"https://sive.rs/full",
+"note":"Imagine that you are full, as after a large meal. What do you still want to do?",
+"site":"sive.rs",
+"min":0,
+"pts":17,
+"hn":"30281205"
+},
+{
+"t":"Why I Gave My Company to Charity",
+"by":"Derek Sivers",
+"y":2009,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"money"
+],
+"url":"https://sive.rs/trust",
+"note":"He sold his company, and he already had enough. The money went to music schools.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Don't Add Your Two Cents",
+"by":"Derek Sivers",
+"y":2016,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"lead"
+],
+"url":"https://sive.rs/2c",
+"note":"A small suggestion from the boss is an order. It takes the project away from its maker.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Japanese Addresses",
+"by":"Derek Sivers",
+"y":2009,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"think"
+],
+"url":"https://sive.rs/jadr",
+"note":"In Japan the blocks have names and the streets do not. What else do you see from one side only?",
+"site":"sive.rs",
+"min":0,
+"pts":114,
+"hn":"40676963"
+},
+{
+"t":"How to Get Yourself to Do Things",
+"by":"David Cain",
+"y":2015,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"focus"
+],
+"url":"https://www.raptitude.com/2015/03/how-to-get-yourself-to-do-things/",
+"note":"People who delay make their own trouble and then watch it grow. He is one of them, and he has a method.",
+"site":"raptitude.com",
+"min":33,
+"pts":229,
+"hn":"27495535"
+},
+{
+"t":"Nobody Knows What's Going On",
+"by":"David Cain",
+"y":2024,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://www.raptitude.com/2024/06/nobody-knows-whats-going-on/",
+"note":"A reporter wrote that he was rich, and thousands believed it. How much of your knowledge came that way?",
+"site":"raptitude.com",
+"min":25,
+"pts":225,
+"hn":"40733615"
+},
+{
+"t":"The Truth Is Always Made of Details",
+"by":"David Cain",
+"y":2023,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://www.raptitude.com/2023/10/the-truth-is-always-made-of-details/",
+"note":"Draw a leaf from memory. Then look at a real one. Your ideas are also simple drawings.",
+"site":"raptitude.com",
+"min":16,
+"pts":204,
+"hn":"38276743"
+},
+{
+"t":"The Rut Principle",
+"by":"David Cain",
+"y":2022,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"hard",
+"focus"
+],
+"url":"https://www.raptitude.com/2022/06/the-rut-principle/",
+"note":"He missed two runs, and then everything became worse. He explains how to get out of the ditch.",
+"site":"raptitude.com",
+"min":26,
+"pts":91,
+"hn":"31699336"
+},
+{
+"t":"Want More Time? Get Rid of the Easiest Way to Spend It",
+"by":"David Cain",
+"y":2017,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"time"
+],
+"url":"https://www.raptitude.com/2017/06/want-more-time-get-rid-of-the-easiest-way-to-spend-it/",
+"note":"He removed three apps from his phone for one month. He writes about the space that they left.",
+"site":"raptitude.com",
+"min":35,
+"pts":85,
+"hn":"17228480"
+},
+{
+"t":"How to Stop Doing to Start Making",
+"by":"Maria Popova",
+"y":2018,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"time"
+],
+"url":"https://www.themarginalian.org/2018/01/24/ursula-k-le-guin-spare-time/",
+"note":"A form asked Ursula K. Le Guin about her spare time. She answers that she has none.",
+"site":"themarginalian.org",
+"min":10,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Baloney Detection Kit",
+"by":"Maria Popova",
+"y":2014,
+"kind":"list",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://www.themarginalian.org/2014/01/03/baloney-detection-kit-carl-sagan/",
+"note":"Carl Sagan gives you a set of tools to find a false argument. Keep them near you.",
+"site":"themarginalian.org",
+"min":15,
+"pts":205,
+"hn":"38060912"
+},
+{
+"t":"The Four Desires Driving All Human Behavior",
+"by":"Maria Popova",
+"y":2015,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://www.themarginalian.org/2015/09/21/bertrand-russell-nobel-prize-acceptance-speech/",
+"note":"Bertrand Russell used his Nobel speech to explain what people want when they have enough food.",
+"site":"themarginalian.org",
+"min":12,
+"pts":210,
+"hn":"29679611"
+},
+{
+"t":"The Dictionary of Obscure Sorrows",
+"by":"Maria Popova",
+"y":2024,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"hard"
+],
+"url":"https://www.themarginalian.org/2024/04/12/dictionary-of-obscure-sorrows/",
+"note":"Some feelings have no name. One man made new words for them, and you will know the feelings.",
+"site":"themarginalian.org",
+"min":10,
+"pts":117,
+"hn":"40067184"
+},
+{
+"t":"Why We Hurt Each Other",
+"by":"Maria Popova",
+"y":2014,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"courage",
+"people"
+],
+"url":"https://www.themarginalian.org/2014/08/21/leo-tolstoy-gandhi-letter-to-a-hindu/",
+"note":"Tolstoy, near his death, wrote letters to a young Gandhi. They discuss love and violence.",
+"site":"themarginalian.org",
+"min":16,
+"pts":0,
+"hn":null
+},
+{
+"t":"Edsger Dijkstra's One-Day Workweek",
+"by":"Cal Newport",
+"y":2023,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"time",
+"focus"
+],
+"url":"https://calnewport.com/edsger-dijkstras-one-day-workweek/",
+"note":"A great scientist went to the office one day each week. On the other days he could think.",
+"site":"calnewport.com",
+"min":3,
+"pts":195,
+"hn":"37030027"
+},
+{
+"t":"Better Than Free",
+"by":"Kevin Kelly",
+"y":2008,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"money",
+"start"
+],
+"url":"https://kk.org/thetechnium/better-than-fre/",
+"note":"When copies cost nothing, what will people still pay for? He finds eight answers.",
+"site":"kk.org",
+"min":12,
+"pts":194,
+"hn":"14431233"
+},
+{
+"t":"Amish Hackers",
+"by":"Kevin Kelly",
+"y":2009,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://kk.org/thetechnium/amish-hackers-a/",
+"note":"The Amish do not refuse all technology. They test each tool, and they ask what it does to the group.",
+"site":"kk.org",
+"min":17,
+"pts":129,
+"hn":"29905288"
+},
+{
+"t":"The Scarcity of the Long-Term",
+"by":"Kevin Kelly",
+"y":2024,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"time"
+],
+"url":"https://kk.org/thetechnium/the-scarcity-of-the-long-term/",
+"note":"It takes centuries to build a Death Star. Can any group keep its attention for so long?",
+"site":"kk.org",
+"min":4,
+"pts":123,
+"hn":"39313480"
+},
+{
+"t":"How I Hire Programmers",
+"by":"Aaron Swartz",
+"y":2009,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"lead"
+],
+"url":"http://www.aaronsw.com/weblog/hiring",
+"note":"He wants to know three things about a person. A normal interview does not tell you.",
+"site":"aaronsw.com",
+"min":36,
+"pts":276,
+"hn":"965982"
+},
+{
+"t":"I Hate the News",
+"by":"Aaron Swartz",
+"y":2006,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"focus"
+],
+"url":"http://www.aaronsw.com/weblog/hatethenews",
+"note":"People say that a good citizen follows the news. He asks what it changes.",
+"site":"aaronsw.com",
+"min":27,
+"pts":222,
+"hn":"9224858"
+},
+{
+"t":"My Life Offline",
+"by":"Aaron Swartz",
+"y":2009,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"focus",
+"time"
+],
+"url":"http://www.aaronsw.com/weblog/offline2",
+"note":"He lived without the internet for a month. The 30 days felt like six months.",
+"site":"aaronsw.com",
+"min":20,
+"pts":206,
+"hn":"721552"
+},
+{
+"t":"Who Writes Wikipedia?",
+"by":"Aaron Swartz",
+"y":2006,
+"kind":"study",
+"who":"engineer",
+"tags":[
+"people"
+],
+"url":"http://www.aaronsw.com/weblog/whowriteswikipedia",
+"note":"Its founder said that a small group writes it. Swartz counted the letters and found something different.",
+"site":"aaronsw.com",
+"min":51,
+"pts":165,
+"hn":"2035933"
+},
+{
+"t":"The Fermi Paradox",
+"by":"Tim Urban",
+"y":2014,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://waitbutwhy.com/2014/05/fermi-paradox.html",
+"note":"The universe is large and old. Then where are all the other people?",
+"site":"waitbutwhy.com",
+"min":21,
+"pts":223,
+"hn":"8796270"
+},
+{
+"t":"The Procrastination Matrix",
+"by":"Tim Urban",
+"y":2015,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"focus"
+],
+"url":"https://waitbutwhy.com/2015/03/procrastination-matrix.html",
+"note":"Some tasks have no deadline, and they are often your dreams. He draws a map of the problem.",
+"site":"waitbutwhy.com",
+"min":27,
+"pts":97,
+"hn":"38833440"
+},
+{
+"t":"The Marriage Decision",
+"by":"Tim Urban",
+"y":2016,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://waitbutwhy.com/2016/09/marriage-decision.html",
+"note":"Is this the person for all your life? He gives a careful and funny test.",
+"site":"waitbutwhy.com",
+"min":20,
+"pts":74,
+"hn":"17958032"
+},
+{
+"t":"A Big Little Idea Called Legibility",
+"by":"Venkatesh Rao",
+"y":2010,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think",
+"lead"
+],
+"url":"https://www.ribbonfarm.com/2010/07/26/a-big-little-idea-called-legibility/",
+"note":"Leaders remove a mess that they do not understand, and then the system dies.",
+"site":"ribbonfarm.com",
+"min":13,
+"pts":146,
+"hn":"21996377"
+},
+{
+"t":"Attention Is Your Scarcest Resource",
+"by":"Ben Kuhn",
+"y":2020,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"focus",
+"lead"
+],
+"url":"https://www.benkuhn.net/attention/",
+"note":"He had his best ideas in the shower. Then he became a manager, and they were about the wrong work.",
+"site":"benkuhn.net",
+"min":5,
+"pts":674,
+"hn":"24391686"
+},
+{
+"t":"You Don't Need to Work on Hard Problems",
+"by":"Ben Kuhn",
+"y":2020,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"craft"
+],
+"url":"https://www.benkuhn.net/hard/",
+"note":"School rewards the hardest puzzle. Life rewards the problem that matters.",
+"site":"benkuhn.net",
+"min":4,
+"pts":415,
+"hn":"28206991"
+},
+{
+"t":"To Listen Well, Get Curious",
+"by":"Ben Kuhn",
+"y":2020,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"people"
+],
+"url":"https://www.benkuhn.net/listen/",
+"note":"Do not only act like a listener. There is much more in the story than you know.",
+"site":"benkuhn.net",
+"min":6,
+"pts":185,
+"hn":"25403240"
+},
+{
+"t":"The Unreasonable Effectiveness of One-on-Ones",
+"by":"Ben Kuhn",
+"y":2020,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"lead",
+"people"
+],
+"url":"https://www.benkuhn.net/11/",
+"note":"He had a weekly meeting with his partner about her studies, and it helped her very much.",
+"site":"benkuhn.net",
+"min":5,
+"pts":227,
+"hn":"30152268"
+},
+{
+"t":"Your Room Can Be as Bright as the Outdoors",
+"by":"Ben Kuhn",
+"y":2019,
+"kind":"post",
+"who":"engineer",
+"tags":[
+"focus"
+],
+"url":"https://www.benkuhn.net/lux",
+"note":"He could not work after dark in winter. One enormous lamp changed that.",
+"site":"benkuhn.net",
+"min":6,
+"pts":740,
+"hn":"21660718"
+},
+{
+"t":"Hard Work vs. Long Work",
+"by":"Seth Godin",
+"y":2011,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"courage"
+],
+"url":"https://seths.blog/2011/05/hard-work-vs-long-work/",
+"note":"You can do long work without fear. Hard work is different, because you can fail.",
+"site":"seths.blog",
+"min":2,
+"pts":208,
+"hn":"24293581"
+},
+{
+"t":"The Builder's High",
+"by":"Michael Lopp",
+"y":2014,
+"kind":"essay",
+"who":"leader",
+"tags":[
+"craft"
+],
+"url":"https://randsinrepose.com/archives/the-builders-high/",
+"note":"On a bad day, build something. The mood goes away while you work.",
+"site":"randsinrepose.com",
+"min":4,
+"pts":199,
+"hn":"7009318"
+},
+{
+"t":"The Wolf",
+"by":"Michael Lopp",
+"y":2014,
+"kind":"essay",
+"who":"leader",
+"tags":[
+"lead"
+],
+"url":"https://randsinrepose.com/archives/the-wolf/",
+"note":"One engineer works outside all the rules, and the team is better for it.",
+"site":"randsinrepose.com",
+"min":9,
+"pts":178,
+"hn":"8253627"
+},
+{
+"t":"The Rands Test",
+"by":"Michael Lopp",
+"y":2011,
+"kind":"list",
+"who":"leader",
+"tags":[
+"lead"
+],
+"url":"https://randsinrepose.com/archives/the-rands-test/",
+"note":"Answer some simple questions about your team, and you learn how healthy it is.",
+"site":"randsinrepose.com",
+"min":15,
+"pts":1,
+"hn":"24478102"
+},
+{
+"t":"A Forty-Year Career",
+"by":"Will Larson",
+"y":2019,
+"kind":"essay",
+"who":"leader",
+"tags":[
+"time"
+],
+"url":"https://lethain.com/forty-year-career/",
+"note":"You will probably work for forty years. Choose your speed, your friends, and your health for that.",
+"site":"lethain.com",
+"min":12,
+"pts":168,
+"hn":"21304568"
+},
+{
+"t":"Company, Team, Self",
+"by":"Will Larson",
+"y":2022,
+"kind":"essay",
+"who":"leader",
+"tags":[
+"lead"
+],
+"url":"https://lethain.com/company-team-self/",
+"note":"He told managers to put the company first and themselves last. Now he gives different advice.",
+"site":"lethain.com",
+"min":5,
+"pts":106,
+"hn":"33813754"
+},
+{
+"t":"In Praise of \"Normal\" Engineers",
+"by":"Charity Majors",
+"y":2025,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"lead"
+],
+"url":"https://charity.wtf/2025/06/19/in-praise-of-normal-engineers/",
+"note":"A great team does not need heroes. It lets ordinary people do excellent work each day.",
+"site":"charity.wtf",
+"min":13,
+"pts":158,
+"hn":"44320806"
+},
+{
+"t":"How to Communicate When Trust Is Low",
+"by":"Charity Majors",
+"y":2023,
+"kind":"guide",
+"who":"engineer",
+"tags":[
+"people"
+],
+"url":"https://charity.wtf/2023/08/17/how-to-communicate-when-trust-is-low-without-digging-yourself-into-a-deeper-hole/",
+"note":"She and her partner stopped trusting each other. Slow and careful words repaired it.",
+"site":"charity.wtf",
+"min":7,
+"pts":629,
+"hn":"37166946"
+},
+{
+"t":"If Management Isn't a Promotion, Then Engineering Isn't a Demotion",
+"by":"Charity Majors",
+"y":2020,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"lead"
+],
+"url":"https://charity.wtf/2020/09/06/if-management-isnt-a-promotion-then-engineering-isnt-a-demotion/",
+"note":"People stay in the wrong job because the way back looks like a defeat.",
+"site":"charity.wtf",
+"min":10,
+"pts":186,
+"hn":"24444644"
+},
+{
+"t":"English Has Been My Pain for 15 Years",
+"by":"Salvatore Sanfilippo",
+"y":2013,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"hard",
+"people"
+],
+"url":"http://antirez.com/news/61",
+"note":"The creator of Redis writes about a wall that English speakers never see.",
+"site":"antirez.com",
+"min":7,
+"pts":433,
+"hn":"6314628"
+},
+{
+"t":"Organic Startup Ideas",
+"by":"Paul Graham",
+"y":2010,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"http://www.paulgraham.com/organic.html",
+"note":"What do you want that nobody makes? Wozniak wanted a computer.",
+"site":"paulgraham.com",
+"min":4,
+"pts":273,
+"hn":"1266627"
+},
+{
+"t":"A Fundraising Survival Guide",
+"by":"Paul Graham",
+"y":2008,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start",
+"money"
+],
+"url":"http://www.paulgraham.com/fundraising.html",
+"note":"To raise money is a cruel process. These rules help you to continue your real work.",
+"site":"paulgraham.com",
+"min":21,
+"pts":145,
+"hn":"270809"
+},
+{
+"t":"We Need a Middle Class for Startups",
+"by":"Neil Thanedar",
+"y":2022,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"https://neilthanedar.com/we-need-a-middle-class-for-startups/",
+"note":"A company does not have to be tiny or enormous. He describes a good size between them.",
+"site":"neilthanedar.com",
+"min":5,
+"pts":899,
+"hn":"31327219"
+},
+{
+"t":"Advice to Aimless, Excited Programmers",
+"by":"James Hague",
+"y":2010,
+"kind":"essay",
+"who":"engineer",
+"tags":[
+"craft"
+],
+"url":"http://prog21.dadgum.com/80.html",
+"note":"You learned a new language, and now you look for a project. This is the wrong way around.",
+"site":"prog21.dadgum.com",
+"min":2,
+"pts":277,
+"hn":"34981496"
+},
+{
+"t":"12 Resolutions for Programmers",
+"by":"Matt Might",
+"y":2012,
+"kind":"list",
+"who":"scientist",
+"tags":[
+"craft"
+],
+"url":"https://matt.might.net/articles/programmers-resolutions/",
+"note":"One challenge for each month. Learn some theory, make backups, and stay healthy.",
+"site":"matt.might.net",
+"min":12,
+"pts":521,
+"hn":"3419925"
+},
+{
+"t":"An Unbelievable Demo",
+"by":"Brendan Gregg",
+"y":2021,
+"kind":"story",
+"who":"engineer",
+"tags":[
+"people"
+],
+"url":"https://brendangregg.com/blog/2021-06-04/an-unbelievable-demo.html",
+"note":"People from a large company showed him their new tool. He knew it very well.",
+"site":"brendangregg.com",
+"min":11,
+"pts":2339,
+"hn":"27390512"
+},
+{
+"t":"The Depressing Day After You Get TechCrunched",
+"by":"Vinicius Vacanti",
+"y":2012,
+"kind":"story",
+"who":"founder",
+"tags":[
+"start",
+"hard"
+],
+"url":"http://viniciusvacanti.com/2012/11/19/the-depressing-day-after-you-get-techcrunched/",
+"note":"The news writes about your company, and you feel famous. Then comes the next day.",
+"site":"viniciusvacanti.com",
+"min":4,
+"pts":148,
+"hn":"4805564"
+},
+{
+"t":"Most 16-Year-Olds Don't Have Servers in Their Rooms",
+"by":"Varun Biniwale",
+"y":2023,
+"kind":"story",
+"who":"engineer",
+"tags":[
+"craft"
+],
+"url":"https://varun.ch/server",
+"note":"A boy builds a small data center near his bed, and he learns more than school can teach.",
+"site":"varun.ch",
+"min":8,
+"pts":615,
+"hn":"38710318"
+},
+{
+"t":"Making a Font",
+"by":"Rek Bell",
+"y":2023,
+"kind":"guide",
+"who":"artist",
+"tags":[
+"craft"
+],
+"url":"https://kokorobot.ca/site/making_a_font.html",
+"note":"She turns her own handwriting into a typeface for her comic, step by step.",
+"site":"kokorobot.ca",
+"min":9,
+"pts":352,
+"hn":"38421452"
+},
+{
+"t":"Travel Is No Cure for the Mind",
+"by":"Lawrence Yeo",
+"y":2018,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://moretothat.com/travel-is-no-cure-for-the-mind/",
+"note":"A new place feels new for some days. Then you find that you brought yourself.",
+"site":"moretothat.com",
+"min":15,
+"pts":339,
+"hn":"30235262"
+},
+{
+"t":"The Riddle of the Well-Paying, Pointless Job",
+"by":"Lawrence Yeo",
+"y":2019,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"money"
+],
+"url":"https://moretothat.com/pointless-job/",
+"note":"The salary goes up and the interest goes down. He asks why we stay.",
+"site":"moretothat.com",
+"min":11,
+"pts":40,
+"hn":"36355820"
+},
+{
+"t":"Being Poor vs. Feeling Poor",
+"by":"Lawrence Yeo",
+"y":2023,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"money"
+],
+"url":"https://moretothat.com/being-poor-vs-feeling-poor/",
+"note":"His family had little money, but he never felt poor. Comparison is what makes you feel it.",
+"site":"moretothat.com",
+"min":5,
+"pts":38,
+"hn":"37884514"
+},
+{
+"t":"The Antidote to Envy",
+"by":"Lawrence Yeo",
+"y":2023,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://moretothat.com/the-antidote-to-envy/",
+"note":"You want the life of a different person. He looks for the place where that feeling starts.",
+"site":"moretothat.com",
+"min":6,
+"pts":79,
+"hn":"34752486"
+},
+{
+"t":"List One Task, Do It, Cross It Out",
+"by":"Oliver Burkeman",
+"y":2021,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"focus",
+"hard"
+],
+"url":"https://www.oliverburkeman.com/onething",
+"note":"On a bad day, make a list with only one item. Do it, and then write the next one.",
+"site":"oliverburkeman.com",
+"min":3,
+"pts":449,
+"hn":"36253882"
+},
+{
+"t":"The High Price of Mistrust",
+"by":"Farnam Street",
+"y":2021,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://fs.blog/2021/01/mistrust/",
+"note":"When neighbors do not know each other, everything costs more. Trust can come back.",
+"site":"fs.blog",
+"min":11,
+"pts":351,
+"hn":"25903576"
+},
+{
+"t":"38 Life Lessons I've Learned in 38 Years",
+"by":"Leo Babauta",
+"y":2011,
+"kind":"list",
+"who":"writer",
+"tags":[
+"time"
+],
+"url":"https://zenhabits.net/38/",
+"note":"A father writes to his children, who are far away on his birthday.",
+"site":"zenhabits.net",
+"min":9,
+"pts":93,
+"hn":"2500693"
+},
+{
+"t":"College as an Incubator of Girardian Terror",
+"by":"Dan Wang",
+"y":2017,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://danwang.co/college-girardian-terror/",
+"note":"We fight most with the people who are most like us. A college is full of such people.",
+"site":"danwang.co",
+"min":14,
+"pts":95,
+"hn":"21955489"
+},
+{
+"t":"How Schopenhauer's Thought Can Illuminate a Midlife Crisis",
+"by":"Kieran Setiya",
+"y":2018,
+"kind":"essay",
+"who":"philosopher",
+"tags":[
+"time",
+"hard"
+],
+"url":"https://aeon.co/ideas/how-schopenhauers-thought-can-illuminate-a-midlife-crisis",
+"note":"You complete one goal after another, and you still feel empty. Do things that have no end.",
+"site":"aeon.co",
+"min":6,
+"pts":268,
+"hn":"16249975"
+},
+{
+"t":"The Last Post",
+"by":"Derek K. Miller",
+"y":2011,
+"kind":"post",
+"who":"writer",
+"tags":[
+"hard",
+"time"
+],
+"url":"https://www.penmachine.com/2011/05/the-last-post",
+"note":"He had cancer, and he wrote this for his family to put online after his death. He says that he was lucky.",
+"site":"penmachine.com",
+"min":19,
+"pts":604,
+"hn":"2514270"
+},
+{
+"t":"Depression Part Two",
+"by":"Allie Brosh",
+"y":2013,
+"kind":"story",
+"who":"artist",
+"tags":[
+"hard"
+],
+"url":"http://hyperboleandahalf.blogspot.com/2013/05/depression-part-two.html",
+"note":"With simple drawings, she shows what it is like to feel nothing. Many readers saw themselves here.",
+"site":"hyperboleandahalf.blogspot.com",
+"min":45,
+"pts":113,
+"hn":"18893198"
+},
+{
+"t":"Letter to Fanny McCullough",
+"by":"Abraham Lincoln",
+"y":1862,
+"kind":"letter",
+"who":"leader",
+"tags":[
+"hard"
+],
+"url":"https://www.abrahamlincolnonline.org/lincoln/speeches/mccull.htm",
+"note":"Her father died in the war. The president wrote to her about sadness and time.",
+"site":"abrahamlincolnonline.org",
+"min":2,
+"pts":0,
+"hn":null
+},
+{
+"t":"Letter 1: On Saving Time",
+"by":"Seneca",
+"y":65,
+"kind":"letter",
+"who":"philosopher",
+"tags":[
+"time"
+],
+"url":"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+"note":"People guard their money and give away their hours. Start to count them today.",
+"site":"en.wikisource.org",
+"min":3,
+"pts":0,
+"hn":null
+},
+{
+"t":"Letter 28: On Travel as a Cure for Discontent",
+"by":"Seneca",
+"y":65,
+"kind":"letter",
+"who":"philosopher",
+"tags":[
+"think"
+],
+"url":"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_28",
+"note":"You travel to escape from your troubles, but they come with you. Change your mind, not the sky.",
+"site":"en.wikisource.org",
+"min":4,
+"pts":0,
+"hn":null
+},
+{
+"t":"Letter 63: On Grief for Lost Friends",
+"by":"Seneca",
+"y":65,
+"kind":"letter",
+"who":"philosopher",
+"tags":[
+"hard"
+],
+"url":"https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63",
+"note":"Cry, but do not drown. Love the friends that you still have.",
+"site":"en.wikisource.org",
+"min":8,
+"pts":0,
+"hn":null
+},
+{
+"t":"How to Live on 24 Hours a Day",
+"by":"Arnold Bennett",
+"y":1908,
+"kind":"book",
+"who":"writer",
+"tags":[
+"time"
+],
+"url":"https://www.gutenberg.org/files/2274/2274-h/2274-h.htm",
+"note":"Each person gets the same 24 hours each morning. Bennett shows where to find the lost ones.",
+"site":"gutenberg.org",
+"min":0,
+"pts":135,
+"hn":"5393142"
+},
+{
+"t":"The Art of Money Getting",
+"by":"P. T. Barnum",
+"y":1880,
+"kind":"book",
+"who":"founder",
+"tags":[
+"money"
+],
+"url":"https://www.gutenberg.org/files/8581/8581-h/8581-h.htm",
+"note":"The great showman gives his rules. Avoid debt, and work with all your strength.",
+"site":"gutenberg.org",
+"min":0,
+"pts":194,
+"hn":"34447945"
+},
+{
+"t":"Optimism",
+"by":"Helen Keller",
+"y":1903,
+"kind":"book",
+"who":"writer",
+"tags":[
+"hard",
+"courage"
+],
+"url":"https://www.gutenberg.org/files/31622/31622-h/31622-h.htm",
+"note":"She could not see or hear. She explains why she believes that the world is good.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"The World As I See It",
+"by":"Albert Einstein",
+"y":1931,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think",
+"people"
+],
+"url":"https://history.aip.org/exhibits/einstein/essay.htm",
+"note":"He says that he lives on the work of other people, and that he must give back as much.",
+"site":"history.aip.org",
+"min":4,
+"pts":0,
+"hn":null
+},
+{
+"t":"Habit",
+"by":"William James",
+"y":1890,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"focus"
+],
+"url":"https://psychclassics.yorku.ca/James/Principles/prin4.htm",
+"note":"We are bundles of habits. James explains how to start a good one, and why a single slip matters.",
+"site":"psychclassics.yorku.ca",
+"min":45,
+"pts":0,
+"hn":null
+},
+{
+"t":"Darwin on Marriage",
+"by":"Charles Darwin",
+"y":1838,
+"kind":"story",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage",
+"note":"He made two lists: to marry, or not to marry. A wife was better than a dog, he decided.",
+"site":"darwinproject.ac.uk",
+"min":17,
+"pts":0,
+"hn":null
 },
 {
 "t":"Building Effective AI Agents",
@@ -13371,22 +14720,6 @@
 "hn":"35588797"
 },
 {
-"t":"What We've Learned from a Year of Building with LLMs",
-"by":"Yan, Husain, and others",
-"y":2024,
-"kind":"guide",
-"who":"company",
-"tags":[
-"ai"
-],
-"url":"https://applied-llms.org/",
-"note":"Six engineers wrote down all the lessons from one year of real work. It is long and very practical.",
-"site":"applied-llms.org",
-"min":62,
-"pts":3,
-"hn":"40551803"
-},
-{
 "t":"The Rise of the AI Engineer",
 "by":"swyx",
 "y":2023,
@@ -13545,5 +14878,133 @@
 "min":0,
 "pts":1,
 "hn":"39934427"
+},
+{
+"t":"Lies, Damned Lies, and AI Benchmarks",
+"by":"Hamel Husain",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://hamel.dev/blog/posts/benchmarks/",
+"note":"Public scores tell people which model is best. The authors open the tests and find tasks and graders that are wrong.",
+"site":"hamel.dev",
+"min":24,
+"pts":553,
+"hn":"50948647"
+},
+{
+"t":"Lessons from 12 Evals",
+"by":"Eugene Yan",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://eugeneyan.com/writing/public-evals",
+"note":"In eight of twelve public tests, the grader failed good work. Read this before you trust a score or make your own test.",
+"site":"eugeneyan.com",
+"min":36,
+"pts":0,
+"hn":null
+},
+{
+"t":"When Can You Ship on Offline Evals Alone?",
+"by":"Spotify",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
+"note":"A test with real users is slow. Spotify calculates when a quick test on sample prompts can replace it.",
+"site":"engineering.atspotify.com",
+"min":12,
+"pts":0,
+"hn":null
+},
+{
+"t":"Understanding Positional Embeddings in Modern LLMs",
+"by":"Sebastian Raschka",
+"y":2026,
+"kind":"guide",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+"note":"How does a model know the sequence of the words? He explains RoPE and other methods with pictures and code.",
+"site":"magazine.sebastianraschka.com",
+"min":41,
+"pts":248,
+"hn":"50506376"
+},
+{
+"t":"The Components of Agent Memory",
+"by":"Anthropic",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://www.anthropic.com/research/components-of-agent-memory",
+"note":"An agent can read its old logs and correct its own notes. The author tests which parts of a memory system help.",
+"site":"anthropic.com",
+"min":18,
+"pts":190,
+"hn":"50402212"
+},
+{
+"t":"Beyond Prefill-Decode: Scaling Multimodal LLMs",
+"by":"Cloudflare",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://blog.cloudflare.com/tepd-disaggregation/",
+"note":"They moved two early steps to separate computers. The slowest requests got their first token in half the time.",
+"site":"blog.cloudflare.com",
+"min":14,
+"pts":1,
+"hn":"51052631"
+},
+{
+"t":"Embedding-Free Topic Discovery in Google Shopping",
+"by":"Google",
+"y":2026,
+"kind":"research",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+"note":"You can find groups in millions of searches without vectors. A language model does it with words only.",
+"site":"research.google",
+"min":7,
+"pts":1,
+"hn":"51009936"
+},
+{
+"t":"How Discord Sheds the Right Traffic When Things Go Wrong",
+"by":"Discord",
+"y":2026,
+"kind":"post",
+"who":"company",
+"tags":[
+"ai"
+],
+"url":"https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+"note":"When too many requests arrive, some must wait. Discord explains how to refuse the correct ones.",
+"site":"discord.com",
+"min":13,
+"pts":5,
+"hn":"50949582"
 }
 ]

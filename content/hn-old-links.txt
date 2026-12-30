@@ -9,3 +9,10 @@ https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/|htt
 https://hamel.dev/blog/posts/evals/|https://hamel.dev/blog/posts/evals
 https://www.uber.com/blog/michelangelo-machine-learning-platform/|https://eng.uber.com/michelangelo/
 https://www.wired.com/2012/02/zuck-letter/|http://www.wired.com/epicenter/2012/02/zuck-letter/
+https://fs.blog/kurt-vonneguts-letter-book-burning/|http://www.lettersofnote.com/2012/03/i-am-very-real.html
+https://news.lettersofnote.com/p/1984-v-a-brave-new-world|http://www.lettersofnote.com/2012/03/1984-v-brave-new-world.html
+https://applied-llms.org/|https://eugeneyan.com/writing/llm-lessons/
+https://bigthink.com/neuropsych/richard-feynman-emotional-intelligence/|http://www.lettersofnote.com/2009/12/he-is-second-dirac-only-this-time-human.html
+https://news.lettersofnote.com/p/nothing-fruitful-or-sincere-could|https://lettersofnote.com/2016/02/02/every-ounce-of-my-energy/
+https://www.isegoria.net/2010/06/you-don%e2%80%99t-understand-ordinary-people/|http://www.lettersofnote.com/2010/06/you-dont-understand-ordinary-people.html
+https://cslewisofficial.substack.com/p/advice-to-a-young-writer|http://www.lettersofnote.com/2012/04/c-s-lewis-on-writing.html
