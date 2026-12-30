@@ -54,7 +54,7 @@ skip https://site.com/a-text-that-is-not-good-enough
 - **title, author, year:** from the page, not from Hacker News, because titles there are often different. The year is the year of the text, not of the copy.
 - **type:** essay, post, letter, memo, speech, explainer, guide, book, list, paper, research, story, incident, study, interview
 - **who:** founder, investor, writer, artist, designer, scientist, engineer, philosopher, leader, company
-- **topics:** one or two of start, craft, think, courage, people, focus, lead, money, time, hard, ai. The first one gives the card its colour.
+- **topics:** one or two of start, craft, think, courage, people, focus, lead, money, time, hard, ai. The site shows the first one below the text.
 - **note:** one or two short sentences that make a person want to open the text. Do not start with "This essay". Say the surprising thing.
 - **skip lines** go to `content/skipped.txt`, and the finder does not show them again. Use them for good-looking candidates that you rejected.
 

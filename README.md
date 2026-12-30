@@ -2,7 +2,7 @@
 
 **Five good things to read. Then stop, or shuffle.**
 
-[![Take Five shows five cards. The Shuffle button turns them, and five new texts appear.](docs/shuffle.webp)](https://sudhanshumukherjeexx.github.io/old-news/)
+[![Take Five shows a list of five texts. The Shuffle button replaces them with five new ones.](docs/shuffle.webp)](https://sudhanshumukherjeexx.github.io/old-news/)
 
 ### [Open Take Five](https://sudhanshumukherjeexx.github.io/old-news/)
 
@@ -98,7 +98,7 @@ GitHub runs `.github/workflows/refresh.yml` each day. It collects new blog posts
 ## Credits
 
 - The “Most popular” sequence uses points from [Hacker News](https://news.ycombinator.com).
-- The typefaces are Bagel Fat One and Figtree, from Google Fonts.
+- The typefaces are Source Serif 4 and Inter, from Google Fonts.
 - The notes follow the main rules of ASD-STE100, Simplified Technical English. No official body checked them.
 - Made by [Sudhanshu Mukherjee](https://github.com/sudhanshumukherjeexx) with Claude.
 
