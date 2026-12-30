@@ -1,33 +1,93 @@
 # Old News
 
-Good writing does not go out of date. Old News is a front page for the best essays, memos, letters, speeches, and blog posts. It has more than 800 texts, and all are free to read.
+**Good writing does not go out of date.**
 
-- **Today:** 30 texts, and a different page each day.
-- **Best, past, topics, authors:** the full library, with filters for topic, type, author, age, and reading time.
-- **New:** recent posts from 33 engineering blogs.
-- **Saved:** your own list. It stays in your browser.
+[![The front page of Old News: a yellow bar above a ranked list of texts](docs/front-page.png)](https://sudhanshumukherjeexx.github.io/old-news/)
 
-The site uses the plain style of Hacker News. It is not a part of Hacker News or Y Combinator.
+### [Open Old News](https://sudhanshumukherjeexx.github.io/old-news/)
 
-## Publish the site
+Most websites show you what is new. This one shows you what is still good. It has more than 800 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
 
-1. Open **Settings**, then **Pages**.
-2. Set **Source** to *Deploy from a branch*.
-3. Select the branch `main` and the folder `/ (root)`. Press **Save**.
-4. Wait for two minutes. GitHub shows the address at the top of the page.
+You can find Paul Graham, Warren Buffett, Steve Jobs, NASA memos, Nobel lectures, Seneca, Toni Morrison, Vincent van Gogh, and the engineers who write the best blogs.
 
-## Add a text
+## What you can do
 
-1. Open `content/library.txt`. The other files are `essays.txt`, `classics.txt`, and `blogs.txt`.
-2. Add one line: `title|author|year|type|who|topics|url|note`. The note can be empty.
-3. Run `python3 tools/build.py`. The program finds the reading time and the Hacker News points.
+- **Today:** read a new front page each day. It has 30 texts, and all visitors see the same page.
+- **Best:** search the full library. Filter by topic, type, author, and reading time.
+- **Past:** select a period, from before 1800 to this decade. The year label becomes more yellow when a text is older, as paper does.
+- **New:** see recent posts from 33 engineering blogs.
+- **Saved:** press the triangle to keep a text for later.
+- **Random:** let the library select for you.
 
-Add only texts that people can read without payment.
+On a computer, press `J` and `K` to move, `O` to open, `S` to save, and `W` to see why to read a text.
 
-## The daily update
+There is no account and no tracking. Your list stays in your browser.
 
-`.github/workflows/refresh.yml` runs each day. It collects new blog posts and updates the points.
+## Topics
 
-## Rights
+| Topic | Texts | Contents |
+| --- | --- | --- |
+| [Think well](https://sudhanshumukherjeexx.github.io/old-news/#on-think) | 227 | How to see clearly and change your mind |
+| [Do good work](https://sudhanshumukherjeexx.github.io/old-news/#on-craft) | 226 | How careful people make things |
+| [AI engineering](https://sudhanshumukherjeexx.github.io/old-news/#on-ai) | 150 | How companies build AI systems |
+| [Start something](https://sudhanshumukherjeexx.github.io/old-news/#on-start) | 101 | How to begin, find an idea, and get the first customers |
+| [Courage](https://sudhanshumukherjeexx.github.io/old-news/#on-courage) | 80 | People who said or did the hard thing |
+| [People](https://sudhanshumukherjeexx.github.io/old-news/#on-people) | 70 | Friends, teams, and how to be kind |
+| [Focus](https://sudhanshumukherjeexx.github.io/old-news/#on-focus) | 59 | Attention and habits |
+| [Lead](https://sudhanshumukherjeexx.github.io/old-news/#on-lead) | 57 | How to guide a team |
+| [Money](https://sudhanshumukherjeexx.github.io/old-news/#on-money) | 45 | How to earn it and keep it |
+| [Time](https://sudhanshumukherjeexx.github.io/old-news/#on-time) | 44 | Life is short |
+| [Hard days](https://sudhanshumukherjeexx.github.io/old-news/#on-hard) | 38 | For the days when life hurts |
+
+One text can have two topics.
+
+## Suggest a text
+
+Do you know a text that belongs here? Please [open an issue](https://github.com/sudhanshumukherjeexx/old-news/issues) with the link and one sentence about it. A good text agrees with these rules:
+
+1. All people can read it without payment.
+2. It is still useful after many years, or it will be.
+3. The link goes to the author, or to a site that can show the text.
+
+To add it yourself:
+
+1. Add one line to `content/library.txt`: `title|author|year|type|who|topics|url|note`. The note can be empty.
+2. Run `python3 tools/build.py`. The program finds the reading time and the Hacker News points.
+3. Send a pull request.
+
+If a link does not work, please open an issue too.
+
+## Run it on your computer
+
+```
+git clone https://github.com/sudhanshumukherjeexx/old-news
+cd old-news
+python3 -m http.server
+```
+
+Then open `http://localhost:8000`.
+
+The site is plain HTML, CSS, and JavaScript. There is no framework, no build step, and no font to download.
+
+| File | Contents |
+| --- | --- |
+| `content/` | The lists of texts. Change these files. |
+| `data/library.json` | The library that the site reads. `tools/build.py` makes this file. |
+| `data/fresh.json` | The new blog posts. `tools/refresh.py` makes this file. |
+| `app.js`, `style.css` | The pages |
+
+## Daily update
+
+GitHub runs `.github/workflows/refresh.yml` each day. It collects new blog posts and updates the points.
+
+## Learn AI engineering
+
+[Topple](https://sudhanshumukherjeexx.github.io/topple/) is the course of this project. It explains the 14 parts of a language model with dominoes.
+
+## Credits
+
+- The points and the discussions come from [Hacker News](https://news.ycombinator.com). This site uses its plain style, but it is not a part of Hacker News or Y Combinator.
+- The notes follow the main rules of ASD-STE100, Simplified Technical English. No official body checked them.
+- Made by [Sudhanshu Mukherjee](https://github.com/sudhanshumukherjeexx) with Claude.
 
 Each author keeps all rights to the linked text. This repository has only links and our own notes.
