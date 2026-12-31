@@ -2,9 +2,9 @@
 
 **Five good things to read. Then stop, or shuffle.**
 
-[![Take Five shows a list of five texts. The Shuffle button replaces them with five new ones.](docs/shuffle.webp)](https://sudhanshumukherjeexx.github.io/old-news/)
+[![Take Five shows a list of five texts. The Shuffle button replaces them with five new ones.](docs/shuffle.webp)](https://sudhanshumukherjeexx.github.io/take-five/)
 
-### [Open Take Five](https://sudhanshumukherjeexx.github.io/old-news/)
+### [Open Take Five](https://sudhanshumukherjeexx.github.io/take-five/)
 
 There is too much to read, and most of it is only new. Take Five gives you five texts that are still good. They come from a vault of more than 900 essays, memos, letters, speeches, and blog posts, from 500 BC to today. All of them are free to read.
 
@@ -14,35 +14,35 @@ You can find Paul Graham, Warren Buffett, Steve Jobs, NASA memos, Nobel lectures
 
 - **Five:** read five random texts. Press **Shuffle** for five more. No text comes back until you have seen all the others.
 - **Filters:** select a topic, a type, a group of people, a length, or a period. Then the shuffle uses only those texts.
-- **[Top 100](https://sudhanshumukherjeexx.github.io/old-news/#top):** see the 100 texts that we think are the best for all people.
+- **[Top 100](https://sudhanshumukherjeexx.github.io/take-five/#top):** see the 100 texts that we think are the best for all people.
 - **Vault:** see the full list, and sort it.
 - **New:** see recent posts from 33 engineering blogs.
 
 On a computer, press `R` to shuffle. There is no account and no tracking.
 
-[![The vault: a list of all the texts with filters above it](docs/vault.png)](https://sudhanshumukherjeexx.github.io/old-news/#vault)
+[![The vault: a list of all the texts with filters above it](docs/vault.png)](https://sudhanshumukherjeexx.github.io/take-five/#vault)
 
 ## Topics
 
 | Topic | Texts | Contents |
 | --- | --- | --- |
-| [Think well](https://sudhanshumukherjeexx.github.io/old-news/#on-think) | 237 | How to see clearly and change your mind |
-| [Do good work](https://sudhanshumukherjeexx.github.io/old-news/#on-craft) | 233 | How careful people make things |
-| [AI engineering](https://sudhanshumukherjeexx.github.io/old-news/#on-ai) | 157 | How companies build AI systems |
-| [Start something](https://sudhanshumukherjeexx.github.io/old-news/#on-start) | 106 | How to begin, find an idea, and get the first customers |
-| [Courage](https://sudhanshumukherjeexx.github.io/old-news/#on-courage) | 85 | People who said or did the hard thing |
-| [People](https://sudhanshumukherjeexx.github.io/old-news/#on-people) | 89 | Friends, teams, and how to be kind |
-| [Focus](https://sudhanshumukherjeexx.github.io/old-news/#on-focus) | 70 | Attention and habits |
-| [Lead](https://sudhanshumukherjeexx.github.io/old-news/#on-lead) | 70 | How to guide a team |
-| [Money](https://sudhanshumukherjeexx.github.io/old-news/#on-money) | 53 | How to earn it and keep it |
-| [Time](https://sudhanshumukherjeexx.github.io/old-news/#on-time) | 58 | Life is short |
-| [Hard days](https://sudhanshumukherjeexx.github.io/old-news/#on-hard) | 50 | For the days when life hurts |
+| [Think well](https://sudhanshumukherjeexx.github.io/take-five/#on-think) | 237 | How to see clearly and change your mind |
+| [Do good work](https://sudhanshumukherjeexx.github.io/take-five/#on-craft) | 233 | How careful people make things |
+| [AI engineering](https://sudhanshumukherjeexx.github.io/take-five/#on-ai) | 157 | How companies build AI systems |
+| [Start something](https://sudhanshumukherjeexx.github.io/take-five/#on-start) | 106 | How to begin, find an idea, and get the first customers |
+| [Courage](https://sudhanshumukherjeexx.github.io/take-five/#on-courage) | 85 | People who said or did the hard thing |
+| [People](https://sudhanshumukherjeexx.github.io/take-five/#on-people) | 89 | Friends, teams, and how to be kind |
+| [Focus](https://sudhanshumukherjeexx.github.io/take-five/#on-focus) | 70 | Attention and habits |
+| [Lead](https://sudhanshumukherjeexx.github.io/take-five/#on-lead) | 70 | How to guide a team |
+| [Money](https://sudhanshumukherjeexx.github.io/take-five/#on-money) | 53 | How to earn it and keep it |
+| [Time](https://sudhanshumukherjeexx.github.io/take-five/#on-time) | 58 | Life is short |
+| [Hard days](https://sudhanshumukherjeexx.github.io/take-five/#on-hard) | 50 | For the days when life hurts |
 
 One text can have two topics.
 
 ## Suggest a text
 
-Do you know a text that belongs here? Please [open an issue](https://github.com/sudhanshumukherjeexx/old-news/issues) with the link and one sentence about it. A good text agrees with these rules:
+Do you know a text that belongs here? Please [open an issue](https://github.com/sudhanshumukherjeexx/take-five/issues) with the link and one sentence about it. A good text agrees with these rules:
 
 1. All people can read it without payment.
 2. It is still useful after many years, or it will be.
@@ -70,7 +70,7 @@ This repository has a [skill](.claude/skills/grow-take-five/SKILL.md) for Claude
 ## Run it on your computer
 
 ```
-git clone https://github.com/sudhanshumukherjeexx/old-news
+git clone https://github.com/sudhanshumukherjeexx/take-five
 cd old-news
 python3 -m http.server
 ```
