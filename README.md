@@ -26,17 +26,17 @@ On a computer, press `R` to shuffle. There is no account and no tracking.
 
 | Topic | Texts | Contents |
 | --- | --- | --- |
-| [Think well](https://sudhanshumukherjeexx.github.io/take-five/#on-think) | 237 | How to see clearly and change your mind |
-| [Do good work](https://sudhanshumukherjeexx.github.io/take-five/#on-craft) | 233 | How careful people make things |
+| [Think well](https://sudhanshumukherjeexx.github.io/take-five/#on-think) | 269 | How to see clearly and change your mind |
+| [Do good work](https://sudhanshumukherjeexx.github.io/take-five/#on-craft) | 240 | How careful people make things |
 | [AI engineering](https://sudhanshumukherjeexx.github.io/take-five/#on-ai) | 157 | How companies build AI systems |
-| [Start something](https://sudhanshumukherjeexx.github.io/take-five/#on-start) | 106 | How to begin, find an idea, and get the first customers |
-| [Courage](https://sudhanshumukherjeexx.github.io/take-five/#on-courage) | 85 | People who said or did the hard thing |
-| [People](https://sudhanshumukherjeexx.github.io/take-five/#on-people) | 89 | Friends, teams, and how to be kind |
-| [Focus](https://sudhanshumukherjeexx.github.io/take-five/#on-focus) | 70 | Attention and habits |
+| [Start something](https://sudhanshumukherjeexx.github.io/take-five/#on-start) | 126 | How to begin, find an idea, and get the first customers |
+| [Courage](https://sudhanshumukherjeexx.github.io/take-five/#on-courage) | 90 | People who said or did the hard thing |
+| [People](https://sudhanshumukherjeexx.github.io/take-five/#on-people) | 112 | Friends, teams, and how to be kind |
+| [Focus](https://sudhanshumukherjeexx.github.io/take-five/#on-focus) | 72 | Attention and habits |
 | [Lead](https://sudhanshumukherjeexx.github.io/take-five/#on-lead) | 70 | How to guide a team |
-| [Money](https://sudhanshumukherjeexx.github.io/take-five/#on-money) | 53 | How to earn it and keep it |
+| [Money](https://sudhanshumukherjeexx.github.io/take-five/#on-money) | 58 | How to earn it and keep it |
 | [Time](https://sudhanshumukherjeexx.github.io/take-five/#on-time) | 58 | Life is short |
-| [Hard days](https://sudhanshumukherjeexx.github.io/take-five/#on-hard) | 50 | For the days when life hurts |
+| [Hard days](https://sudhanshumukherjeexx.github.io/take-five/#on-hard) | 53 | For the days when life hurts |
 
 One text can have two topics.
 

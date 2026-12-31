@@ -12596,6 +12596,1228 @@
 "hn":null
 },
 {
+"t":"How to Get 7th Graders to Smoke",
+"by":"Adam Mastroianni",
+"y":2024,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://www.experimental-history.com/p/how-to-get-7th-graders-to-smoke",
+"note":"A school program tried to stop children from smoking. Afterward, the children in it smoked more.",
+"site":"experimental-history.com",
+"min":15,
+"pts":205,
+"hn":"40366137"
+},
+{
+"t":"Is Psychology Going to Cincinnati?",
+"by":"Adam Mastroianni",
+"y":2024,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://www.experimental-history.com/p/is-psychology-going-to-cincinnati",
+"note":"Psychology makes more papers each year. A psychologist asks if we learn anything from them.",
+"site":"experimental-history.com",
+"min":19,
+"pts":182,
+"hn":"41780328"
+},
+{
+"t":"Incentives Are for Losers",
+"by":"Adam Mastroianni",
+"y":2026,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"courage",
+"think"
+],
+"url":"https://www.experimental-history.com/p/incentives-are-for-losers",
+"note":"People blame bad rewards for everything. He asks how some people learn to ignore rewards.",
+"site":"experimental-history.com",
+"min":15,
+"pts":173,
+"hn":"49227652"
+},
+{
+"t":"I'm So Sorry for Psychology's Loss, Whatever It Is",
+"by":"Adam Mastroianni",
+"y":2023,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://www.experimental-history.com/p/im-so-sorry-for-psychologys-loss",
+"note":"Famous studies of the mind were false. He noticed that nothing changed, and this worried him more.",
+"site":"experimental-history.com",
+"min":16,
+"pts":165,
+"hn":"37315292"
+},
+{
+"t":"New Paradigm for Psychology Just Dropped",
+"by":"Adam Mastroianni",
+"y":2025,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://www.experimental-history.com/p/new-paradigm-for-psychology-just",
+"note":"What if your mind is a set of thermostats? One is for hunger, and others are for fear and for company.",
+"site":"experimental-history.com",
+"min":25,
+"pts":125,
+"hn":"43997932"
+},
+{
+"t":"Good Conversations Have Lots of Doorknobs",
+"by":"Adam Mastroianni",
+"y":2022,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://www.experimental-history.com/p/good-conversations-have-lots-of-doorknobs",
+"note":"Some people give and some people take. A good talk needs something that the other person can hold.",
+"site":"experimental-history.com",
+"min":7,
+"pts":100,
+"hn":"35874183"
+},
+{
+"t":"You Can't Reach the Brain Through the Ears",
+"by":"Adam Mastroianni",
+"y":2023,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"people",
+"think"
+],
+"url":"https://www.experimental-history.com/p/you-cant-reach-the-brain-through",
+"note":"He told students not to go to Oxford, and they went. Why does good advice fail?",
+"site":"experimental-history.com",
+"min":12,
+"pts":123,
+"hn":"36244509"
+},
+{
+"t":"The Magical Number Seven, Plus or Minus Two",
+"by":"George A. Miller",
+"y":1956,
+"kind":"paper",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Miller/",
+"note":"He says that a number followed him for seven years. It is the limit of what you can hold in your mind.",
+"site":"psychclassics.yorku.ca",
+"min":39,
+"pts":54,
+"hn":"22906667"
+},
+{
+"t":"A Theory of Human Motivation",
+"by":"A. H. Maslow",
+"y":1943,
+"kind":"paper",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://psychclassics.yorku.ca/Maslow/motivation.htm",
+"note":"A hungry person dreams of bread. When there is bread, new needs appear. This is where the famous pyramid started.",
+"site":"psychclassics.yorku.ca",
+"min":44,
+"pts":2,
+"hn":"6309091"
+},
+{
+"t":"The Nature of Love",
+"by":"Harry F. Harlow",
+"y":1958,
+"kind":"speech",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://psychclassics.yorku.ca/Harlow/love.htm",
+"note":"Baby monkeys could choose a wire mother with milk or a soft mother of cloth. Most of the time, they chose the soft one.",
+"site":"psychclassics.yorku.ca",
+"min":27,
+"pts":0,
+"hn":null
+},
+{
+"t":"Conditioned Emotional Reactions",
+"by":"John B. Watson and Rosalie Rayner",
+"y":1920,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Watson/emotion.htm",
+"note":"Two scientists taught a baby to fear a white rat. Read it to learn about fear, and about cruelty in science.",
+"site":"psychclassics.yorku.ca",
+"min":21,
+"pts":0,
+"hn":null
+},
+{
+"t":"Cognitive Maps in Rats and Men",
+"by":"Edward C. Tolman",
+"y":1948,
+"kind":"paper",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Tolman/Maps/maps.htm",
+"note":"A rat in a maze does not only learn turns. It makes a map in its head, and so do you.",
+"site":"psychclassics.yorku.ca",
+"min":27,
+"pts":0,
+"hn":null
+},
+{
+"t":"Transmission of Aggression Through Imitation",
+"by":"Albert Bandura",
+"y":1961,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://psychclassics.yorku.ca/Bandura/bobo.htm",
+"note":"Children watched an adult attack a doll. Then the scientists watched what the children did.",
+"site":"psychclassics.yorku.ca",
+"min":24,
+"pts":0,
+"hn":null
+},
+{
+"t":"\"Superstition\" in the Pigeon",
+"by":"B. F. Skinner",
+"y":1948,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Skinner/Pigeon/",
+"note":"Pigeons got food at fixed times. They began to turn in circles and to throw back their heads, as if this brought the food.",
+"site":"psychclassics.yorku.ca",
+"min":9,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Dynamogenic Factors in Pacemaking and Competition",
+"by":"Norman Triplett",
+"y":1898,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://psychclassics.yorku.ca/Triplett/",
+"note":"Bicycle racers go faster with other people near them. This is one of the first studies of that effect.",
+"site":"psychclassics.yorku.ca",
+"min":40,
+"pts":0,
+"hn":null
+},
+{
+"t":"Cognitive Consequences of Forced Compliance",
+"by":"Leon Festinger and James M. Carlsmith",
+"y":1959,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Festinger/index.htm",
+"note":"People told a lie for one dollar or for twenty dollars. The group that got less money began to believe the lie.",
+"site":"psychclassics.yorku.ca",
+"min":25,
+"pts":0,
+"hn":null
+},
+{
+"t":"Studies of Interference in Serial Verbal Reactions",
+"by":"J. Ridley Stroop",
+"y":1935,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"focus"
+],
+"url":"https://psychclassics.yorku.ca/Stroop/",
+"note":"Write the word red in blue ink, and then say the color of the ink. Your brain fights itself.",
+"site":"psychclassics.yorku.ca",
+"min":28,
+"pts":0,
+"hn":null
+},
+{
+"t":"What Is an Emotion?",
+"by":"William James",
+"y":1884,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/James/emotion.htm",
+"note":"He says that we do not cry because we are sad. We are sad because we cry.",
+"site":"psychclassics.yorku.ca",
+"min":37,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Energies of Men",
+"by":"William James",
+"y":1907,
+"kind":"speech",
+"who":"scientist",
+"tags":[
+"focus",
+"courage"
+],
+"url":"https://psychclassics.yorku.ca/James/energies.htm",
+"note":"You feel tired, you continue, and new strength arrives. James asks how much more is in us.",
+"site":"psychclassics.yorku.ca",
+"min":33,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Stream of Consciousness",
+"by":"William James",
+"y":1892,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/James/jimmy11.htm",
+"note":"Your thoughts are not a chain of pieces. James gave us the picture of a river.",
+"site":"psychclassics.yorku.ca",
+"min":37,
+"pts":0,
+"hn":null
+},
+{
+"t":"Memory: A Contribution to Experimental Psychology",
+"by":"Hermann Ebbinghaus",
+"y":1885,
+"kind":"book",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psychclassics.yorku.ca/Ebbinghaus/index.htm",
+"note":"He memorized long lists of nonsense for years, to measure how quickly a mind forgets.",
+"site":"psychclassics.yorku.ca",
+"min":0,
+"pts":1,
+"hn":"32056845"
+},
+{
+"t":"The Robbers Cave Experiment",
+"by":"Muzafer Sherif",
+"y":1954,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://psychclassics.yorku.ca/Sherif/",
+"note":"Two groups of boys at a camp became enemies in days. Then a shared problem made them friends.",
+"site":"psychclassics.yorku.ca",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Crony Beliefs",
+"by":"Kevin Simler",
+"y":2016,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://meltingasphalt.com/crony-beliefs/",
+"note":"Some beliefs do honest work for you. You keep others only because they please your friends.",
+"site":"meltingasphalt.com",
+"min":23,
+"pts":124,
+"hn":"25924750"
+},
+{
+"t":"Tears",
+"by":"Kevin Simler",
+"y":2014,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://meltingasphalt.com/tears/",
+"note":"Tears are the only body fluid that does not disgust us. Why do people cry, and what do tears do for us?",
+"site":"meltingasphalt.com",
+"min":26,
+"pts":417,
+"hn":"13917032"
+},
+{
+"t":"A Nihilist's Guide to Meaning",
+"by":"Kevin Simler",
+"y":2016,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://meltingasphalt.com/a-nihilists-guide-to-meaning/",
+"note":"He does not believe in a final purpose. He still finds a clear way to think about a life with meaning.",
+"site":"meltingasphalt.com",
+"min":22,
+"pts":325,
+"hn":"12078784"
+},
+{
+"t":"Social Status: Down the Rabbit Hole",
+"by":"Kevin Simler",
+"y":2015,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people"
+],
+"url":"https://meltingasphalt.com/social-status-down-the-rabbit-hole/",
+"note":"There are two roads to high status. On one, people fear you. On the other, people admire you.",
+"site":"meltingasphalt.com",
+"min":26,
+"pts":29,
+"hn":"14707067"
+},
+{
+"t":"The Scent of Bad Psychology",
+"by":"Jacob Falkovich",
+"y":2018,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://putanumonit.com/2018/09/07/the-scent-of-bad-psychology/",
+"note":"Can you tell a true study from a false one by its smell? He could, and he shows you how.",
+"site":"putanumonit.com",
+"min":13,
+"pts":79,
+"hn":"18007787"
+},
+{
+"t":"A Meta-Scientific Perspective on \"Thinking: Fast and Slow\"",
+"by":"Ulrich Schimmack",
+"y":2020,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://replicationindex.com/2020/12/30/a-meta-scientific-perspective-on-thinking-fast-and-slow/",
+"note":"Some studies in Kahneman's famous book failed later tests. This text shows which chapters are weak.",
+"site":"replicationindex.com",
+"min":10,
+"pts":130,
+"hn":"28917017"
+},
+{
+"t":"Why Facts Don't Change Our Minds",
+"by":"James Clear",
+"y":2018,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people",
+"think"
+],
+"url":"https://jamesclear.com/why-facts-dont-change-minds",
+"note":"To leave a belief can mean to leave your friends. Thus kindness changes more minds than facts do.",
+"site":"jamesclear.com",
+"min":11,
+"pts":168,
+"hn":"29493241"
+},
+{
+"t":"Biographical",
+"by":"Daniel Kahneman",
+"y":2002,
+"kind":"story",
+"who":"scientist",
+"tags":[
+"think",
+"people"
+],
+"url":"https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+"note":"As a Jewish boy in occupied Paris, he met a German soldier who hugged him. He studied people for the rest of his life.",
+"site":"nobelprize.org",
+"min":75,
+"pts":0,
+"hn":null
+},
+{
+"t":"Adventures With Anxiety",
+"by":"Nicky Case",
+"y":2019,
+"kind":"explainer",
+"who":"artist",
+"tags":[
+"hard"
+],
+"url":"https://ncase.me/anxiety/",
+"note":"In this small game, you play the fear and not the person. It is funny, and it can help.",
+"site":"ncase.me",
+"min":0,
+"pts":2,
+"hn":"21038679"
+},
+{
+"t":"The Wisdom and/or Madness of Crowds",
+"by":"Nicky Case",
+"y":2018,
+"kind":"explainer",
+"who":"artist",
+"tags":[
+"people"
+],
+"url":"https://ncase.me/crowds/",
+"note":"Why is one group clever and a different group cruel? Draw the lines between people and see.",
+"site":"ncase.me",
+"min":0,
+"pts":90,
+"hn":"17644222"
+},
+{
+"t":"We Are All Confident Idiots",
+"by":"David Dunning",
+"y":2014,
+"kind":"essay",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://psmag.com/social-justice/confident-idiots-92793",
+"note":"People gave opinions about bands that do not exist. The scientist of false confidence explains why we all do this.",
+"site":"psmag.com",
+"min":27,
+"pts":203,
+"hn":"21131704"
+},
+{
+"t":"The Problem With Facts",
+"by":"Tim Harford",
+"y":2017,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://timharford.com/2017/03/the-problem-with-facts/",
+"note":"Tobacco companies learned to fight the truth with doubt. He finds that curiosity is a better defense than facts.",
+"site":"timharford.com",
+"min":19,
+"pts":6,
+"hn":"13937939"
+},
+{
+"t":"You're Not Going to Believe What I'm About to Tell You",
+"by":"Matthew Inman",
+"y":2017,
+"kind":"story",
+"who":"artist",
+"tags":[
+"think"
+],
+"url":"https://theoatmeal.com/comics/believe",
+"note":"This comic tells you some facts and watches you become angry. Then it explains what your brain did.",
+"site":"theoatmeal.com",
+"min":1,
+"pts":13,
+"hn":"14263926"
+},
+{
+"t":"Making Beliefs Pay Rent",
+"by":"Eliezer Yudkowsky",
+"y":2007,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://www.lesswrong.com/posts/a7n8GdKiAZRX86T5A/making-beliefs-pay-rent-in-anticipated-experiences",
+"note":"Ask each belief what it tells you to expect. If it gives no answer, throw it out.",
+"site":"lesswrong.com",
+"min":56,
+"pts":1,
+"hn":"34939295"
+},
+{
+"t":"Why Happiness Is Overrated",
+"by":"Mark Manson",
+"y":2017,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"hard"
+],
+"url":"https://markmanson.net/happiness-is-not-enough",
+"note":"He knew a man who was always happy, and it was strange. Anger and sadness have work to do.",
+"site":"markmanson.net",
+"min":11,
+"pts":0,
+"hn":null
+},
+{
+"t":"Happiness",
+"by":"Naval Ravikant",
+"y":2021,
+"kind":"interview",
+"who":"investor",
+"tags":[
+"think"
+],
+"url":"https://nav.al/happiness",
+"note":"He treats a calm mind as a skill that you can learn. The path goes through truth.",
+"site":"nav.al",
+"min":0,
+"pts":1,
+"hn":"26455744"
+},
+{
+"t":"The Crowd: A Study of the Popular Mind",
+"by":"Gustave Le Bon",
+"y":1895,
+"kind":"book",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://www.gutenberg.org/cache/epub/445/pg445-images.html",
+"note":"A person in a crowd can do what he never does alone. Some ideas are old and unfair, so read with care.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Extraordinary Popular Delusions and the Madness of Crowds",
+"by":"Charles Mackay",
+"y":1841,
+"kind":"book",
+"who":"writer",
+"tags":[
+"money",
+"people"
+],
+"url":"https://www.gutenberg.org/files/24518/24518-h/24518-h.htm",
+"note":"People sold houses to buy tulips. Mackay collects the times when many people went mad together.",
+"site":"gutenberg.org",
+"min":0,
+"pts":3,
+"hn":"38123729"
+},
+{
+"t":"The Varieties of Religious Experience",
+"by":"William James",
+"y":1902,
+"kind":"book",
+"who":"scientist",
+"tags":[
+"think",
+"hard"
+],
+"url":"https://www.gutenberg.org/files/621/621-h/621-h.html",
+"note":"James does not ask if faith is true. He asks what it feels like, and what it does to a life.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Dream Psychology",
+"by":"Sigmund Freud",
+"y":1920,
+"kind":"book",
+"who":"scientist",
+"tags":[
+"think"
+],
+"url":"https://www.gutenberg.org/files/15489/15489-h/15489-h.htm",
+"note":"Freud explains his idea of dreams for beginners. Much of it is wrong, but it changed how we speak about ourselves.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Expression of the Emotions in Man and Animals",
+"by":"Charles Darwin",
+"y":1872,
+"kind":"book",
+"who":"scientist",
+"tags":[
+"people"
+],
+"url":"https://www.gutenberg.org/files/1227/1227-h/1227-h.htm",
+"note":"Why do we show our teeth when we are angry? Darwin looks at faces, dogs, and cats to find out.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Public Opinion",
+"by":"Walter Lippmann",
+"y":1922,
+"kind":"book",
+"who":"writer",
+"tags":[
+"think"
+],
+"url":"https://www.gutenberg.org/cache/epub/6456/pg6456-images.html",
+"note":"We do not react to the world. We react to the small picture of it in our heads.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Status as a Service",
+"by":"Eugene Wei",
+"y":2019,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"people",
+"start"
+],
+"url":"https://www.eugenewei.com/blog/2019/2/19/status-as-a-service",
+"note":"He calls us monkeys that look for status. With this one idea, he explains how social networks rise and fall.",
+"site":"eugenewei.com",
+"min":87,
+"pts":202,
+"hn":"19294564"
+},
+{
+"t":"Let Us Blaze New Trails",
+"by":"Bill Bernbach",
+"y":1947,
+"kind":"letter",
+"who":"leader",
+"tags":[
+"craft",
+"courage"
+],
+"url":"https://news.lettersofnote.com/p/let-us-blaze-new-trails",
+"note":"He told his bosses that advertising is an art and not a science. Two years later, he started his own agency.",
+"site":"news.lettersofnote.com",
+"min":3,
+"pts":0,
+"hn":null
+},
+{
+"t":"Propaganda",
+"by":"Edward L. Bernays",
+"y":1928,
+"kind":"book",
+"who":"leader",
+"tags":[
+"people"
+],
+"url":"https://www.gutenberg.org/ebooks/78634.html.images",
+"note":"He says calmly that a few people form the taste of all the others. He was one of them, so read with care.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Crystallizing Public Opinion",
+"by":"Edward L. Bernays",
+"y":1923,
+"kind":"book",
+"who":"leader",
+"tags":[
+"people"
+],
+"url":"https://www.gutenberg.org/files/61364/61364-h/61364-h.htm",
+"note":"This is one of the first books on public relations. Learn how a good story gets into the news.",
+"site":"gutenberg.org",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Submarine",
+"by":"Paul Graham",
+"y":2005,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start",
+"think"
+],
+"url":"http://www.paulgraham.com/submarine.html",
+"note":"Why does the news say that suits are back? A public relations company told it to.",
+"site":"paulgraham.com",
+"min":11,
+"pts":19,
+"hn":"40858844"
+},
+{
+"t":"Permission Marketing",
+"by":"Seth Godin",
+"y":2008,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"start",
+"people"
+],
+"url":"https://seths.blog/2008/01/permission-mark/",
+"note":"To speak to a person who wants to hear you is a privilege. Do not steal attention.",
+"site":"seths.blog",
+"min":3,
+"pts":0,
+"hn":null
+},
+{
+"t":"First, Ten",
+"by":"Seth Godin",
+"y":2009,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"start"
+],
+"url":"https://seths.blog/2009/04/first-ten/",
+"note":"Do not try to reach everybody. Find ten people who trust you, and see if they tell other people.",
+"site":"seths.blog",
+"min":2,
+"pts":1,
+"hn":"41846799"
+},
+{
+"t":"Define: Brand",
+"by":"Seth Godin",
+"y":2009,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"start"
+],
+"url":"https://seths.blog/2009/12/define-brand/",
+"note":"A brand is not a logo. It is the set of memories and hopes that makes a person choose you.",
+"site":"seths.blog",
+"min":2,
+"pts":0,
+"hn":null
+},
+{
+"t":"Trading Trust",
+"by":"Seth Godin",
+"y":2024,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"money"
+],
+"url":"https://seths.blog/2024/02/trading-trust/",
+"note":"Some companies sell their good name for a better quarter. This leaves an open door for you.",
+"site":"seths.blog",
+"min":2,
+"pts":124,
+"hn":"39394990"
+},
+{
+"t":"1,000 True Fans? Try 100",
+"by":"Li Jin",
+"y":2020,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"money",
+"start"
+],
+"url":"https://a16z.com/2020/02/06/100-true-fans/",
+"note":"A maker needs 1,000 fans who pay 100 dollars each. Or can 100 fans pay 1,000 dollars each?",
+"site":"a16z.com",
+"min":15,
+"pts":512,
+"hn":"22263274"
+},
+{
+"t":"A Quickstart Guide to Positioning",
+"by":"April Dunford",
+"y":2021,
+"kind":"guide",
+"who":"leader",
+"tags":[
+"start"
+],
+"url":"https://www.aprildunford.com/post/a-quickstart-guide-to-positioning",
+"note":"The first scene of a film tells you where you are. Your product needs the same help.",
+"site":"aprildunford.com",
+"min":16,
+"pts":0,
+"hn":null
+},
+{
+"t":"The Law of Shitty Clickthroughs",
+"by":"Andrew Chen",
+"y":2012,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"start"
+],
+"url":"https://andrewchen.com/the-law-of-shitty-clickthroughs/",
+"note":"In 1994, 78% of people clicked on the first web ad. Each marketing method works, and then it dies.",
+"site":"andrewchen.com",
+"min":10,
+"pts":62,
+"hn":"28866401"
+},
+{
+"t":"Growth Hacker Is the New VP Marketing",
+"by":"Andrew Chen",
+"y":2012,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"start"
+],
+"url":"https://andrewchen.com/how-to-be-a-growth-hacker-an-airbnbcraigslist-case-study/",
+"note":"Airbnb wrote code that put its homes on Craigslist, where millions of people were. The code was the marketing.",
+"site":"andrewchen.com",
+"min":11,
+"pts":1,
+"hn":"28876475"
+},
+{
+"t":"The Next Feature Fallacy",
+"by":"Andrew Chen",
+"y":2015,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"start"
+],
+"url":"https://andrewchen.com/the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product/",
+"note":"From 1,000 visitors, only 20 remain after a month. One more feature will not repair this.",
+"site":"andrewchen.com",
+"min":9,
+"pts":29,
+"hn":"37415587"
+},
+{
+"t":"Why the Worst Users Come from Referral Programs, Free Trials, Coupons, and Gamification",
+"by":"Andrew Chen",
+"y":2024,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"money",
+"start"
+],
+"url":"https://andrewchen.com/worst-users-referral-trials-coupons-gamification/",
+"note":"If you pay people to come, the wrong people come. Look at who stays.",
+"site":"andrewchen.com",
+"min":8,
+"pts":182,
+"hn":"39240232"
+},
+{
+"t":"How the Biggest Consumer Apps Got Their First 1,000 Users",
+"by":"Lenny Rachitsky",
+"y":2020,
+"kind":"post",
+"who":"writer",
+"tags":[
+"start"
+],
+"url":"https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got",
+"note":"He asked how Tinder, Uber, Netflix, and others started. They all used one of only seven methods.",
+"site":"lennysnewsletter.com",
+"min":19,
+"pts":280,
+"hn":"28819548"
+},
+{
+"t":"How Duolingo Reignited User Growth",
+"by":"Jorge Mazal",
+"y":2023,
+"kind":"post",
+"who":"leader",
+"tags":[
+"start",
+"craft"
+],
+"url":"https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth",
+"note":"He took an idea from a farm game and put it in a language app. Growth came back.",
+"site":"lennysnewsletter.com",
+"min":20,
+"pts":226,
+"hn":"34977435"
+},
+{
+"t":"The Most Successful Email I Ever Wrote",
+"by":"Derek Sivers",
+"y":2009,
+"kind":"story",
+"who":"founder",
+"tags":[
+"craft",
+"people"
+],
+"url":"https://sive.rs/cdbe",
+"note":"A dull message told buyers that their CD was on its way. He used twenty minutes to make it silly, and people loved it.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Barking",
+"by":"Derek Sivers",
+"y":2009,
+"kind":"story",
+"who":"founder",
+"tags":[
+"people"
+],
+"url":"https://sive.rs/barking",
+"note":"One man in New York shouts about coupons, and everyone moves away. There is a better way to be heard.",
+"site":"sive.rs",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"t":"Camels and Rubber Duckies",
+"by":"Joel Spolsky",
+"y":2004,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"money"
+],
+"url":"https://www.joelonsoftware.com/2004/12/15/camels-and-rubber-duckies/",
+"note":"What is the correct price for software? He explains the theory, and then he shows why it fails.",
+"site":"joelonsoftware.com",
+"min":23,
+"pts":5,
+"hn":"14238583"
+},
+{
+"t":"You're a Little Company, Now Act Like One",
+"by":"Jason Cohen",
+"y":2009,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"https://longform.asmartbear.com/little-company/",
+"note":"New companies pretend to be big, and they lose their best customers. Say who you are.",
+"site":"longform.asmartbear.com",
+"min":5,
+"pts":299,
+"hn":"44081494"
+},
+{
+"t":"Yes, but Who Said They'd Actually Buy the Damn Thing?",
+"by":"Jason Cohen",
+"y":2010,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"https://longform.asmartbear.com/customer-validation/",
+"note":"He heard hundreds of plans. Almost no founder had found ten people who agreed to pay.",
+"site":"longform.asmartbear.com",
+"min":6,
+"pts":3,
+"hn":"48347158"
+},
+{
+"t":"Excuse Me, Is There a Problem?",
+"by":"Jason Cohen",
+"y":2023,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"start"
+],
+"url":"https://longform.asmartbear.com/problem/",
+"note":"You found a real problem and you solved it. He shows why the company can still fail.",
+"site":"longform.asmartbear.com",
+"min":30,
+"pts":243,
+"hn":"36971003"
+},
+{
+"t":"Business Advice Plagued by Survivor Bias",
+"by":"Jason Cohen",
+"y":2009,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"think",
+"start"
+],
+"url":"https://longform.asmartbear.com/survivor-bias/",
+"note":"Engineers looked at bullet holes in the planes that came back. The important planes were the ones that did not.",
+"site":"longform.asmartbear.com",
+"min":7,
+"pts":122,
+"hn":"39273308"
+},
+{
+"t":"Invisible Asymptotes",
+"by":"Eugene Wei",
+"y":2018,
+"kind":"essay",
+"who":"writer",
+"tags":[
+"start",
+"think"
+],
+"url":"https://www.eugenewei.com/blog/2018/5/21/invisible-asymptotes",
+"note":"What stops a company before it sees the wall? At Amazon, it was that people hate to pay for shipping.",
+"site":"eugenewei.com",
+"min":51,
+"pts":184,
+"hn":"17175421"
+},
+{
+"t":"The Cluetrain Manifesto",
+"by":"Rick Levine, Christopher Locke, Doc Searls, and David Weinberger",
+"y":1999,
+"kind":"list",
+"who":"writer",
+"tags":[
+"people",
+"start"
+],
+"url":"https://www.cluetrain.com/book/95-theses.html",
+"note":"In 1999, four people told companies to stop their dead language. Markets are conversations.",
+"site":"cluetrain.com",
+"min":10,
+"pts":1,
+"hn":"9108224"
+},
+{
+"t":"1984",
+"by":"Andy Hertzfeld",
+"y":2004,
+"kind":"story",
+"who":"engineer",
+"tags":[
+"courage",
+"craft"
+],
+"url":"https://www.folklore.org/1984.html",
+"note":"The board of Apple hated the most famous ad in computer history. It almost did not appear.",
+"site":"folklore.org",
+"min":8,
+"pts":0,
+"hn":null
+},
+{
+"t":"Endure Long Enough to Get Noticed",
+"by":"Nathan Barry",
+"y":2019,
+"kind":"essay",
+"who":"founder",
+"tags":[
+"courage",
+"start"
+],
+"url":"https://nathanbarry.com/endure/",
+"note":"You found your favorite show in its third season. Other people will find you late too, so continue.",
+"site":"nathanbarry.com",
+"min":2,
+"pts":4,
+"hn":"38728761"
+},
+{
+"t":"Best Story Wins",
+"by":"Morgan Housel",
+"y":2021,
+"kind":"essay",
+"who":"investor",
+"tags":[
+"craft",
+"people"
+],
+"url":"https://collabfund.com/blog/story/",
+"note":"The best idea does not win, and the correct idea does not win. The person with the best story wins.",
+"site":"collabfund.com",
+"min":3,
+"pts":0,
+"hn":null
+},
+{
+"t":"How Users Read on the Web",
+"by":"Jakob Nielsen",
+"y":1997,
+"kind":"study",
+"who":"scientist",
+"tags":[
+"craft"
+],
+"url":"https://www.nngroup.com/articles/how-users-read-on-the-web/",
+"note":"They do not read. In a test, 79% of people only scanned the page, so write for them.",
+"site":"nngroup.com",
+"min":4,
+"pts":3,
+"hn":"5467487"
+},
+{
+"t":"106 Cognitive Biases & Principles That Affect Your UX",
+"by":"Growth.Design",
+"y":2023,
+"kind":"list",
+"who":"designer",
+"tags":[
+"craft",
+"think"
+],
+"url":"https://growth.design/psychology/",
+"note":"A designer needs to know how people filter, guess, and forget. This list has a small example for each rule.",
+"site":"growth.design",
+"min":18,
+"pts":107,
+"hn":"27004714"
+},
+{
 "t":"Building Effective AI Agents",
 "by":"Anthropic",
 "y":2024,

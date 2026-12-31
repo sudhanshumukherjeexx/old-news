@@ -797,6 +797,12 @@
 "points": 382,
 "words": 5123
 },
+"http://www.paulgraham.com/submarine.html": {
+"code": "200",
+"hn": "40858844",
+"points": 19,
+"words": 2485
+},
 "http://www.paulgraham.com/trolls.html": {
 "code": "200",
 "hn": "3353593",
@@ -856,6 +862,12 @@
 "hn": "37857544",
 "points": 381,
 "words": 425
+},
+"https://a16z.com/2020/02/06/100-true-fans/": {
+"code": "200",
+"hn": "22263274",
+"points": 512,
+"words": 3372
 },
 "https://a16z.com/good-product-manager-bad-product-manager/": {
 "code": "200",
@@ -952,6 +964,30 @@
 "hn": "41938473",
 "points": 508,
 "words": 0
+},
+"https://andrewchen.com/how-to-be-a-growth-hacker-an-airbnbcraigslist-case-study/": {
+"code": "200",
+"hn": "28876475",
+"points": 1,
+"words": 2618
+},
+"https://andrewchen.com/the-law-of-shitty-clickthroughs/": {
+"code": "200",
+"hn": "28866401",
+"points": 62,
+"words": 2273
+},
+"https://andrewchen.com/the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product/": {
+"code": "200",
+"hn": "37415587",
+"points": 29,
+"words": 2044
+},
+"https://andrewchen.com/worst-users-referral-trials-coupons-gamification/": {
+"code": "200",
+"hn": "39240232",
+"points": 182,
+"words": 1730
 },
 "https://andymatuschak.org/books/": {
 "code": "200",
@@ -1589,6 +1625,12 @@
 "points": 65,
 "words": 675
 },
+"https://collabfund.com/blog/story/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 655
+},
 "https://collabfund.com/blog/the-art-and-science-of-spending-money/": {
 "code": "200",
 "hn": "34396605",
@@ -2117,6 +2159,12 @@
 "points": 153,
 "words": 6417
 },
+"https://growth.design/psychology/": {
+"code": "200",
+"hn": "27004714",
+"points": 107,
+"words": 4138
+},
 "https://grugbrain.dev/": {
 "code": "200",
 "hn": "44303542",
@@ -2398,6 +2446,12 @@
 "hn": "25640764",
 "points": 2,
 "words": 2193
+},
+"https://jamesclear.com/why-facts-dont-change-minds": {
+"code": "200",
+"hn": "29493241",
+"points": 168,
+"words": 2601
 },
 "https://jax-ml.github.io/scaling-book/": {
 "code": "200",
@@ -2735,6 +2789,30 @@
 "points": 334,
 "words": 6749
 },
+"https://longform.asmartbear.com/customer-validation/": {
+"code": "200",
+"hn": "48347158",
+"points": 3,
+"words": 1468
+},
+"https://longform.asmartbear.com/little-company/": {
+"code": "200",
+"hn": "44081494",
+"points": 299,
+"words": 1082
+},
+"https://longform.asmartbear.com/problem/": {
+"code": "200",
+"hn": "36971003",
+"points": 243,
+"words": 6910
+},
+"https://longform.asmartbear.com/survivor-bias/": {
+"code": "200",
+"hn": "39273308",
+"points": 122,
+"words": 1625
+},
 "https://machinelearning.apple.com/research/core-ml-on-device-llama": {
 "code": "200",
 "hn": "42018859",
@@ -2800,6 +2878,12 @@
 "hn": "37358970",
 "points": 2,
 "words": 1532
+},
+"https://markmanson.net/happiness-is-not-enough": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2552
 },
 "https://markmanson.net/question": {
 "code": "200",
@@ -2933,11 +3017,35 @@
 "points": 5,
 "words": 0
 },
+"https://meltingasphalt.com/a-nihilists-guide-to-meaning/": {
+"code": "200",
+"hn": "12078784",
+"points": 325,
+"words": 5100
+},
 "https://meltingasphalt.com/ads-dont-work-that-way/": {
 "code": "200",
 "hn": "8344345",
 "points": 142,
 "words": 5404
+},
+"https://meltingasphalt.com/crony-beliefs/": {
+"code": "200",
+"hn": "25924750",
+"points": 124,
+"words": 5385
+},
+"https://meltingasphalt.com/social-status-down-the-rabbit-hole/": {
+"code": "200",
+"hn": "14707067",
+"points": 29,
+"words": 6004
+},
+"https://meltingasphalt.com/tears/": {
+"code": "200",
+"hn": "13917032",
+"points": 417,
+"words": 5906
 },
 "https://metarationality.com/how-to-think": {
 "code": "200",
@@ -2987,17 +3095,41 @@
 "points": 816,
 "words": 0
 },
+"https://nathanbarry.com/endure/": {
+"code": "200",
+"hn": "38728761",
+"points": 4,
+"words": 432
+},
 "https://nav.al/failure": {
 "code": "200",
 "hn": "29488641",
 "points": 485,
 "words": 474
 },
+"https://nav.al/happiness": {
+"code": "200",
+"hn": "26455744",
+"points": 1,
+"words": 5123
+},
 "https://nav.al/rich": {
 "code": "200",
 "hn": "27245680",
 "points": 339,
 "words": 43465
+},
+"https://ncase.me/anxiety/": {
+"code": "200",
+"hn": "21038679",
+"points": 2,
+"words": 224
+},
+"https://ncase.me/crowds/": {
+"code": "200",
+"hn": "17644222",
+"points": 90,
+"words": 4042
 },
 "https://ncase.me/polygons/": {
 "code": "200",
@@ -3070,6 +3202,12 @@
 "hn": "8498782",
 "points": 449,
 "words": 858
+},
+"https://news.lettersofnote.com/p/let-us-blaze-new-trails": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 665
 },
 "https://news.lettersofnote.com/p/make-your-soul-grow": {
 "code": "200",
@@ -3329,11 +3467,113 @@
 "points": 0,
 "words": 3400
 },
+"https://psmag.com/social-justice/confident-idiots-92793": {
+"code": "200",
+"hn": "21131704",
+"points": 203,
+"words": 6233
+},
+"https://psychclassics.yorku.ca/Bandura/bobo.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 5618
+},
+"https://psychclassics.yorku.ca/Ebbinghaus/index.htm": {
+"code": "200",
+"hn": "32056845",
+"points": 1,
+"words": 156
+},
+"https://psychclassics.yorku.ca/Festinger/index.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 5670
+},
+"https://psychclassics.yorku.ca/Harlow/love.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 6109
+},
 "https://psychclassics.yorku.ca/James/Principles/prin4.htm": {
 "code": "200",
 "hn": null,
 "points": 0,
 "words": 10297
+},
+"https://psychclassics.yorku.ca/James/emotion.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8587
+},
+"https://psychclassics.yorku.ca/James/energies.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 7490
+},
+"https://psychclassics.yorku.ca/James/jimmy11.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8529
+},
+"https://psychclassics.yorku.ca/Maslow/motivation.htm": {
+"code": "200",
+"hn": "6309091",
+"points": 2,
+"words": 10216
+},
+"https://psychclassics.yorku.ca/Miller/": {
+"code": "200",
+"hn": "22906667",
+"points": 54,
+"words": 8892
+},
+"https://psychclassics.yorku.ca/Sherif/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 165
+},
+"https://psychclassics.yorku.ca/Skinner/Pigeon/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2029
+},
+"https://psychclassics.yorku.ca/Stroop/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 6527
+},
+"https://psychclassics.yorku.ca/Tolman/Maps/maps.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 6182
+},
+"https://psychclassics.yorku.ca/Triplett/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 9154
+},
+"https://psychclassics.yorku.ca/Watson/emotion.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 4778
+},
+"https://putanumonit.com/2018/09/07/the-scent-of-bad-psychology/": {
+"code": "200",
+"hn": "18007787",
+"points": 79,
+"words": 2968
 },
 "https://rachelbythebay.com/w/2013/06/05/duck/": {
 "code": "000",
@@ -3370,6 +3610,12 @@
 "hn": "8253627",
 "points": 178,
 "words": 2121
+},
+"https://replicationindex.com/2020/12/30/a-meta-scientific-perspective-on-thinking-fast-and-slow/": {
+"code": "200",
+"hn": "28917017",
+"points": 130,
+"words": 2361
 },
 "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
 "code": "200",
@@ -3485,6 +3731,24 @@
 "points": 617,
 "words": 3850
 },
+"https://seths.blog/2008/01/permission-mark/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 792
+},
+"https://seths.blog/2009/04/first-ten/": {
+"code": "200",
+"hn": "41846799",
+"points": 1,
+"words": 378
+},
+"https://seths.blog/2009/12/define-brand/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 433
+},
 "https://seths.blog/2011/05/hard-work-vs-long-work/": {
 "code": "200",
 "hn": "24293581",
@@ -3496,6 +3760,12 @@
 "hn": "29754120",
 "points": 611,
 "words": 208
+},
+"https://seths.blog/2024/02/trading-trust/": {
+"code": "200",
+"hn": "39394990",
+"points": 124,
+"words": 351
 },
 "https://shapeofdesignbook.com/": {
 "code": "200",
@@ -3563,11 +3833,23 @@
 "points": 0,
 "words": 6252
 },
+"https://sive.rs/barking": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 17117
+},
 "https://sive.rs/below-average": {
 "code": "200",
 "hn": "25426976",
 "points": 376,
 "words": 22265
+},
+"https://sive.rs/cdbe": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1918
 },
 "https://sive.rs/delegate": {
 "code": "200",
@@ -3839,6 +4121,12 @@
 "points": 2,
 "words": 0
 },
+"https://theoatmeal.com/comics/believe": {
+"code": "200",
+"hn": "14263926",
+"points": 13,
+"words": 310
+},
 "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/": {
 "code": "200",
 "hn": "45200925",
@@ -3850,6 +4138,12 @@
 "hn": "45416706",
 "points": 184,
 "words": 7033
+},
+"https://timharford.com/2017/03/the-problem-with-facts/": {
+"code": "200",
+"hn": "13937939",
+"points": 6,
+"words": 4396
 },
 "https://tonsky.me/blog/disenchantment/": {
 "code": "200",
@@ -4199,6 +4493,12 @@
 "points": 1072,
 "words": 3176
 },
+"https://www.aprildunford.com/post/a-quickstart-guide-to-positioning": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3678
+},
 "https://www.archives.gov/files/presidential-libraries/events/centennials/nixon/images/exhibit/rn100-6-1-2.pdf": {
 "code": "200",
 "hn": "47559353",
@@ -4295,6 +4595,12 @@
 "points": 734,
 "words": 2364
 },
+"https://www.cluetrain.com/book/95-theses.html": {
+"code": "200",
+"hn": "9108224",
+"points": 1,
+"words": 2386
+},
 "https://www.crmvet.org/info/68mlkdrm.htm": {
 "code": "200",
 "hn": null,
@@ -4379,6 +4685,18 @@
 "points": 143,
 "words": 853
 },
+"https://www.eugenewei.com/blog/2018/5/21/invisible-asymptotes": {
+"code": "200",
+"hn": "17175421",
+"points": 184,
+"words": 11653
+},
+"https://www.eugenewei.com/blog/2019/2/19/status-as-a-service": {
+"code": "200",
+"hn": "19294564",
+"points": 202,
+"words": 20105
+},
 "https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat": {
 "code": "200",
 "hn": "24049676",
@@ -4397,17 +4715,53 @@
 "points": 760,
 "words": 3454
 },
+"https://www.experimental-history.com/p/good-conversations-have-lots-of-doorknobs": {
+"code": "200",
+"hn": "35874183",
+"points": 100,
+"words": 1598
+},
+"https://www.experimental-history.com/p/how-to-get-7th-graders-to-smoke": {
+"code": "200",
+"hn": "40366137",
+"points": 205,
+"words": 3473
+},
 "https://www.experimental-history.com/p/i-like-em-thick": {
 "code": "200",
 "hn": "49347543",
 "points": 873,
 "words": 3673
 },
+"https://www.experimental-history.com/p/im-so-sorry-for-psychologys-loss": {
+"code": "200",
+"hn": "37315292",
+"points": 165,
+"words": 3696
+},
+"https://www.experimental-history.com/p/incentives-are-for-losers": {
+"code": "200",
+"hn": "49227652",
+"points": 173,
+"words": 3555
+},
+"https://www.experimental-history.com/p/is-psychology-going-to-cincinnati": {
+"code": "200",
+"hn": "41780328",
+"points": 182,
+"words": 4323
+},
 "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": {
 "code": "200",
 "hn": "50810573",
 "points": 376,
 "words": 3893
+},
+"https://www.experimental-history.com/p/new-paradigm-for-psychology-just": {
+"code": "200",
+"hn": "43997932",
+"points": 125,
+"words": 5851
 },
 "https://www.experimental-history.com/p/so-you-wanna-de-bog-yourself": {
 "code": "200",
@@ -4427,6 +4781,12 @@
 "points": 273,
 "words": 3606
 },
+"https://www.experimental-history.com/p/you-cant-reach-the-brain-through": {
+"code": "200",
+"hn": "36244509",
+"points": 123,
+"words": 2864
+},
 "https://www.federalreserve.gov/newsevents/speech/bernanke20130602a.htm": {
 "code": "200",
 "hn": "5983209",
@@ -4438,6 +4798,12 @@
 "hn": "39706968",
 "points": 568,
 "words": 4224
+},
+"https://www.folklore.org/1984.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1887
 },
 "https://www.folklore.org/Negative_2000_Lines_Of_Code.html": {
 "code": "200",
@@ -4480,6 +4846,18 @@
 "hn": "14332257",
 "points": 234,
 "words": 0
+},
+"https://www.gutenberg.org/cache/epub/445/pg445-images.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 54956
+},
+"https://www.gutenberg.org/cache/epub/6456/pg6456-images.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 104438
 },
 "https://www.gutenberg.org/ebooks/1022": {
 "code": "200",
@@ -4547,17 +4925,53 @@
 "points": 0,
 "words": 451
 },
+"https://www.gutenberg.org/ebooks/78634.html.images": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 33704
+},
+"https://www.gutenberg.org/files/1227/1227-h/1227-h.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 110342
+},
+"https://www.gutenberg.org/files/15489/15489-h/15489-h.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 56970
+},
 "https://www.gutenberg.org/files/2274/2274-h/2274-h.htm": {
 "code": "200",
 "hn": "5393142",
 "points": 135,
 "words": 15969
 },
+"https://www.gutenberg.org/files/24518/24518-h/24518-h.htm": {
+"code": "200",
+"hn": "38123729",
+"points": 3,
+"words": 285084
+},
 "https://www.gutenberg.org/files/31622/31622-h/31622-h.htm": {
 "code": "200",
 "hn": null,
 "points": 0,
 "words": 11878
+},
+"https://www.gutenberg.org/files/61364/61364-h/61364-h.htm": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 42379
+},
+"https://www.gutenberg.org/files/621/621-h/621-h.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 193607
 },
 "https://www.gutenberg.org/files/8581/8581-h/8581-h.htm": {
 "code": "200",
@@ -4685,6 +5099,12 @@
 "points": 110,
 "words": 2185
 },
+"https://www.joelonsoftware.com/2004/12/15/camels-and-rubber-duckies/": {
+"code": "200",
+"hn": "14238583",
+"points": 5,
+"words": 5375
+},
 "https://www.joelonsoftware.com/2016/12/09/developers-side-projects/": {
 "code": "200",
 "hn": "13142327",
@@ -4733,11 +5153,29 @@
 "points": 219,
 "words": 2550
 },
+"https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth": {
+"code": "200",
+"hn": "34977435",
+"points": 226,
+"words": 4645
+},
+"https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got": {
+"code": "200",
+"hn": "28819548",
+"points": 280,
+"words": 4465
+},
 "https://www.lesswrong.com/posts/PBRWb2Em5SNeWYwwB/humans-are-not-automatically-strategic": {
 "code": "200",
 "hn": "38779059",
 "points": 60,
 "words": 15772
+},
+"https://www.lesswrong.com/posts/a7n8GdKiAZRX86T5A/making-beliefs-pay-rent-in-anticipated-experiences": {
+"code": "200",
+"hn": "34939295",
+"points": 1,
+"words": 12830
 },
 "https://www.lewissociety.org/innerring/": {
 "code": "200",
@@ -4805,11 +5243,23 @@
 "points": 532,
 "words": 6657
 },
+"https://www.nngroup.com/articles/how-users-read-on-the-web/": {
+"code": "200",
+"hn": "5467487",
+"points": 3,
+"words": 896
+},
 "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/": {
 "code": "200",
 "hn": "28010938",
 "points": 1,
 "words": 5100
+},
+"https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 17246
 },
 "https://www.nobelprize.org/prizes/literature/1949/faulkner/speech/": {
 "code": "200",
