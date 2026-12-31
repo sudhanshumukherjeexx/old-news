@@ -71,7 +71,7 @@ This repository has a [skill](.claude/skills/grow-take-five/SKILL.md) for Claude
 
 ```
 git clone https://github.com/sudhanshumukherjeexx/take-five
-cd old-news
+cd take-five
 python3 -m http.server
 ```
 
